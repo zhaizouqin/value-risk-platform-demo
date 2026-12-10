@@ -1,0 +1,346 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>系统参数 · 国有企业价值管理风控模型平台</title>
+  <link rel="stylesheet" href="static/css/app.css">
+
+    <style>
+      .notion-demo{position:sticky;top:0;z-index:99;padding:9px 16px;font-size:13px;
+        background:#eff6ff;color:#1e40af;border-bottom:1px solid #bfdbfe;text-align:center}
+      .demo-off{display:inline-block;padding:4px 10px;font-size:12px;color:#94a3b8;
+        background:#f1f5f9;border-radius:4px;border:1px dashed #cbd5e1}
+    </style>
+    </head>
+<body><div class="notion-demo">演示模式：本站在线展示的是预置数据的静态快照，模型执行、预警处置、配置修改等写操作已关闭。</div>
+
+
+
+
+  
+
+
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-name">国有企业价值管理<br>风控模型平台</div>
+      <div class="brand-sub">V1.0 · VALUE RISK MODEL</div>
+    </div>
+    <nav class="nav">
+      
+      
+        
+        
+        
+          <div class="nav-group">总览</div>
+          
+            <a href="index.html" class="" title="风险驾驶舱">
+              <i class="dot"></i><span>风险驾驶舱</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">监管对象</div>
+          
+            <a href="enterprises.html" class="" title="企业档案">
+              <i class="dot"></i><span>企业档案</span>
+            </a>
+          
+            <a href="equity.html" class="" title="股权穿透">
+              <i class="dot"></i><span>股权穿透</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">口径与模型</div>
+          
+            <a href="indicators.html" class="" title="价值指标">
+              <i class="dot"></i><span>价值指标</span>
+            </a>
+          
+            <a href="models.html" class="" title="风控模型">
+              <i class="dot"></i><span>风控模型</span>
+            </a>
+          
+            <a href="runs.html" class="" title="模型测算">
+              <i class="dot"></i><span>模型测算</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">预警与处置</div>
+          
+            <a href="alerts.html" class="" title="预警管理">
+              <i class="dot"></i><span>预警管理</span>
+            </a>
+          
+            <a href="disposals.html" class="" title="处置闭环">
+              <i class="dot"></i><span>处置闭环</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">评价与报告</div>
+          
+            <a href="value.html" class="" title="价值评估">
+              <i class="dot"></i><span>价值评估</span>
+            </a>
+          
+            <a href="reports.html" class="" title="报告中心">
+              <i class="dot"></i><span>报告中心</span>
+            </a>
+          
+            <a href="maturity.html" class="" title="成熟度评价">
+              <i class="dot"></i><span>成熟度评价</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">数据底座</div>
+          
+            <a href="themes.html" class="" title="数据主题">
+              <i class="dot"></i><span>数据主题</span>
+            </a>
+          
+            <a href="knowledge.html" class="" title="制度知识库">
+              <i class="dot"></i><span>制度知识库</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">系统</div>
+          
+            <a href="system-users.html" class="on" title="系统管理">
+              <i class="dot"></i><span>系统管理</span>
+            </a>
+          
+        
+      
+    </nav>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="page-title">系统参数</div>
+      <div class="spacer"></div>
+      <div class="meta">报告期 2025-09</div>
+      <div class="user">
+        <div class="avatar">系</div>
+        <div>
+          <div>系统管理员</div>
+          <div style="font-size:11px;color:var(--text-3)">
+            系统管理员
+          </div>
+        </div>
+        <a href="system-profile.html" style="margin-left:6px">个人中心</a>
+        <a href="index.html" style="color:var(--text-3);margin-left:4px">退出</a>
+      </div>
+    </div>
+    <div class="content">
+      
+
+<div class="card" style="margin-bottom:14px">
+  <div class="tabs">
+    
+    <a href="system-users.html" class="">用户管理</a>
+    
+    <a href="system-roles.html" class="">角色权限</a>
+    
+    <a href="system-params.html" class="on">系统参数</a>
+    
+    <a href="system-logs.html" class="">操作日志</a>
+    
+    <a href="system-data.html" class="">数据维护</a>
+    
+  </div>
+</div>
+
+<form method="post">
+  
+  <div class="card" style="margin-bottom:14px">
+    <div class="card-head"><h3>安全参数</h3><span class="sub">2 项参数</span></div>
+    <div class="card-body tight">
+      <table class="tbl">
+        <thead><tr><th style="width:240px">参数键</th><th style="width:140px">名称</th><th style="width:200px">取值</th><th>说明</th></tr></thead>
+        <tbody>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">security.login.max_fail</td>
+            <td>连续登录失败锁定阈值</td>
+            <td>
+              <input class="input" name="param_security.login.max_fail" value="5"
+                     style="width:180px" >
+            </td>
+            <td style="font-size:12px;color:var(--text-2)">—</td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">security.session.timeout</td>
+            <td>会话超时时间（分钟）</td>
+            <td>
+              <input class="input" name="param_security.session.timeout" value="60"
+                     style="width:180px" >
+            </td>
+            <td style="font-size:12px;color:var(--text-2)">—</td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </div>
+  
+  <div class="card" style="margin-bottom:14px">
+    <div class="card-head"><h3>报告参数</h3><span class="sub">1 项参数</span></div>
+    <div class="card-body tight">
+      <table class="tbl">
+        <thead><tr><th style="width:240px">参数键</th><th style="width:140px">名称</th><th style="width:200px">取值</th><th>说明</th></tr></thead>
+        <tbody>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">report.auto.generate</td>
+            <td>到期自动生成报告</td>
+            <td>
+              <input class="input" name="param_report.auto.generate" value="1"
+                     style="width:180px" >
+            </td>
+            <td style="font-size:12px;color:var(--text-2)">1 为开启</td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </div>
+  
+  <div class="card" style="margin-bottom:14px">
+    <div class="card-head"><h3>数据参数</h3><span class="sub">1 项参数</span></div>
+    <div class="card-body tight">
+      <table class="tbl">
+        <thead><tr><th style="width:240px">参数键</th><th style="width:140px">名称</th><th style="width:200px">取值</th><th>说明</th></tr></thead>
+        <tbody>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">data.import.max_rows</td>
+            <td>单次导入最大行数</td>
+            <td>
+              <input class="input" name="param_data.import.max_rows" value="20000"
+                     style="width:180px" >
+            </td>
+            <td style="font-size:12px;color:var(--text-2)">—</td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </div>
+  
+  <div class="card" style="margin-bottom:14px">
+    <div class="card-head"><h3>模型参数</h3><span class="sub">1 项参数</span></div>
+    <div class="card-body tight">
+      <table class="tbl">
+        <thead><tr><th style="width:240px">参数键</th><th style="width:140px">名称</th><th style="width:200px">取值</th><th>说明</th></tr></thead>
+        <tbody>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">model.grade.bands</td>
+            <td>分值判级下限</td>
+            <td>
+              <input class="input" name="param_model.grade.bands" value="85,70,50,25"
+                     style="width:180px" >
+            </td>
+            <td style="font-size:12px;color:var(--text-2)">红橙黄蓝依次对应</td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </div>
+  
+  <div class="card" style="margin-bottom:14px">
+    <div class="card-head"><h3>预警时限</h3><span class="sub">3 项参数</span></div>
+    <div class="card-body tight">
+      <table class="tbl">
+        <thead><tr><th style="width:240px">参数键</th><th style="width:140px">名称</th><th style="width:200px">取值</th><th>说明</th></tr></thead>
+        <tbody>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">alert.red.overdue</td>
+            <td>红色预警响应时限（工作日）</td>
+            <td>
+              <input class="input" name="param_alert.red.overdue" value="3"
+                     style="width:180px" >
+            </td>
+            <td style="font-size:12px;color:var(--text-2)">超期自动升级提示</td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">alert.orange.overdue</td>
+            <td>橙色预警响应时限（工作日）</td>
+            <td>
+              <input class="input" name="param_alert.orange.overdue" value="7"
+                     style="width:180px" >
+            </td>
+            <td style="font-size:12px;color:var(--text-2)">—</td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">alert.yellow.overdue</td>
+            <td>黄色预警响应时限（工作日）</td>
+            <td>
+              <input class="input" name="param_alert.yellow.overdue" value="15"
+                     style="width:180px" >
+            </td>
+            <td style="font-size:12px;color:var(--text-2)">—</td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </div>
+  
+
+  
+  <div style="display:flex;gap:10px">
+    <button class="btn primary" type="submit">保存全部参数</button>
+    <a class="btn" href="system-params.html">撤销修改</a>
+  </div>
+  
+</form>
+
+<div class="card" style="margin-top:14px">
+  <div class="card-head"><h3>参数说明</h3></div>
+  <div class="card-body" style="font-size:12.5px;line-height:2;color:var(--text-2)">
+    预警时限参数用于计算逾期提示，红色 3 个工作日、橙色 7 个工作日、黄色 15 个工作日；
+    模型判级下限决定分数到等级的映射关系，依次对应红橙黄蓝四档；
+    安全参数控制登录失败锁定阈值与会话超时时间。
+    参数修改经保存后立即生效，所有变更写入操作日志。
+  </div>
+</div>
+
+    </div>
+  </div>
+</div>
+<script src="static/js/app.js"></script>
+
+</body>
+</html>

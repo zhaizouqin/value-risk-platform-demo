@@ -1,0 +1,428 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>成熟度评价 · 国有企业价值管理风控模型平台</title>
+  <link rel="stylesheet" href="static/css/app.css">
+
+    <style>
+      .notion-demo{position:sticky;top:0;z-index:99;padding:9px 16px;font-size:13px;
+        background:#eff6ff;color:#1e40af;border-bottom:1px solid #bfdbfe;text-align:center}
+      .demo-off{display:inline-block;padding:4px 10px;font-size:12px;color:#94a3b8;
+        background:#f1f5f9;border-radius:4px;border:1px dashed #cbd5e1}
+    </style>
+    </head>
+<body><div class="notion-demo">演示模式：本站在线展示的是预置数据的静态快照，模型执行、预警处置、配置修改等写操作已关闭。</div>
+
+
+
+
+  
+
+
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-name">国有企业价值管理<br>风控模型平台</div>
+      <div class="brand-sub">V1.0 · VALUE RISK MODEL</div>
+    </div>
+    <nav class="nav">
+      
+      
+        
+        
+        
+          <div class="nav-group">总览</div>
+          
+            <a href="index.html" class="" title="风险驾驶舱">
+              <i class="dot"></i><span>风险驾驶舱</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">监管对象</div>
+          
+            <a href="enterprises.html" class="" title="企业档案">
+              <i class="dot"></i><span>企业档案</span>
+            </a>
+          
+            <a href="equity.html" class="" title="股权穿透">
+              <i class="dot"></i><span>股权穿透</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">口径与模型</div>
+          
+            <a href="indicators.html" class="" title="价值指标">
+              <i class="dot"></i><span>价值指标</span>
+            </a>
+          
+            <a href="models.html" class="" title="风控模型">
+              <i class="dot"></i><span>风控模型</span>
+            </a>
+          
+            <a href="runs.html" class="" title="模型测算">
+              <i class="dot"></i><span>模型测算</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">预警与处置</div>
+          
+            <a href="alerts.html" class="" title="预警管理">
+              <i class="dot"></i><span>预警管理</span>
+            </a>
+          
+            <a href="disposals.html" class="" title="处置闭环">
+              <i class="dot"></i><span>处置闭环</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">评价与报告</div>
+          
+            <a href="value.html" class="" title="价值评估">
+              <i class="dot"></i><span>价值评估</span>
+            </a>
+          
+            <a href="reports.html" class="" title="报告中心">
+              <i class="dot"></i><span>报告中心</span>
+            </a>
+          
+            <a href="maturity.html" class="on" title="成熟度评价">
+              <i class="dot"></i><span>成熟度评价</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">数据底座</div>
+          
+            <a href="themes.html" class="" title="数据主题">
+              <i class="dot"></i><span>数据主题</span>
+            </a>
+          
+            <a href="knowledge.html" class="" title="制度知识库">
+              <i class="dot"></i><span>制度知识库</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">系统</div>
+          
+            <a href="system-users.html" class="" title="系统管理">
+              <i class="dot"></i><span>系统管理</span>
+            </a>
+          
+        
+      
+    </nav>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="page-title">穿透式监管成熟度评价</div>
+      <div class="spacer"></div>
+      <div class="meta">报告期 2025-09</div>
+      <div class="user">
+        <div class="avatar">系</div>
+        <div>
+          <div>系统管理员</div>
+          <div style="font-size:11px;color:var(--text-3)">
+            系统管理员
+          </div>
+        </div>
+        <a href="system-profile.html" style="margin-left:6px">个人中心</a>
+        <a href="index.html" style="color:var(--text-3);margin-left:4px">退出</a>
+      </div>
+    </div>
+    <div class="content">
+      
+<div class="grid" style="grid-template-columns:1fr 1.5fr;margin-bottom:14px">
+  <div class="card">
+    <div class="card-body" style="text-align:center;padding:26px 20px">
+      <div style="font-size:12px;color:var(--text-3)">综合成熟度得分</div>
+      <div style="font-size:52px;font-weight:700;line-height:1.15;color:var(--blue)">75.89</div>
+      <div style="margin-top:8px">
+        <span class="badge blue" style="font-size:13px;padding:4px 14px">L4 智能级</span>
+      </div>
+      <div style="font-size:12px;color:var(--text-2);line-height:1.9;margin-top:14px;text-align:left">
+        规则、图谱与模型协同，线索可自动分级并闭环处置
+      </div>
+      <div class="bar" style="height:9px;margin-top:16px">
+        <i style="width:75.89%;background:linear-gradient(90deg,#3b82f6,#7c3aed)"></i>
+      </div>
+      <div style="display:flex;justify-content:space-between;font-size:10.5px;color:var(--text-3);margin-top:5px">
+        <span>L1</span><span>L2</span><span>L3</span><span>L4</span><span>L5</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>维度得分</h3><span class="sub">五维加权，权重见下表</span></div>
+    <div class="card-body tight">
+      <table class="tbl">
+        <thead><tr><th>评价维度</th><th class="num">权重</th><th class="num">得分</th><th class="num">加权贡献</th><th style="width:180px">水平</th><th>判断</th></tr></thead>
+        <tbody>
+          
+          <tr>
+            <td><b>数据底座</b></td>
+            <td class="num">25.0%</td>
+            <td class="num"><b>81.09</b></td>
+            <td class="num">20.27</td>
+            <td>
+              <div class="bar">
+                <i style="width:81.09%;background:var(--green)"></i>
+              </div>
+            </td>
+            <td>
+              <span class="badge green">良好</span>
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td><b>模型覆盖</b></td>
+            <td class="num">25.0%</td>
+            <td class="num"><b>98.15</b></td>
+            <td class="num">24.54</td>
+            <td>
+              <div class="bar">
+                <i style="width:98.15%;background:var(--green)"></i>
+              </div>
+            </td>
+            <td>
+              <span class="badge green">良好</span>
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td><b>闭环处置</b></td>
+            <td class="num">20.0%</td>
+            <td class="num"><b>33.16</b></td>
+            <td class="num">6.63</td>
+            <td>
+              <div class="bar">
+                <i style="width:33.16%;background:var(--red)"></i>
+              </div>
+            </td>
+            <td>
+              <span class="badge red">短板</span>
+            </td>
+          </tr>
+          
+          <tr>
+            <td><b>控制嵌入</b></td>
+            <td class="num">15.0%</td>
+            <td class="num"><b>80.0</b></td>
+            <td class="num">12.0</td>
+            <td>
+              <div class="bar">
+                <i style="width:80.0%;background:var(--green)"></i>
+              </div>
+            </td>
+            <td>
+              <span class="badge green">良好</span>
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td><b>组织治理</b></td>
+            <td class="num">15.0%</td>
+            <td class="num"><b>83.0</b></td>
+            <td class="num">12.45</td>
+            <td>
+              <div class="bar">
+                <i style="width:83.0%;background:var(--green)"></i>
+              </div>
+            </td>
+            <td>
+              <span class="badge green">良好</span>
+              
+            </td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="grid" style="grid-template-columns:1.4fr 1fr;margin-bottom:14px">
+  <div class="card">
+    <div class="card-head"><h3>考核指标达成情况</h3><span class="sub">约束性指标须刚性达成，预期性指标持续提升</span></div>
+    <div class="card-body tight">
+      <table class="tbl compact">
+        <thead><tr><th>指标名称</th><th>目标</th><th>实际</th><th>类型</th><th>判定</th></tr></thead>
+        <tbody>
+          
+          <tr>
+            <td>监管数字化标准体系</td>
+            <td style="font-size:12px;color:var(--text-2)">制定出台</td>
+            <td style="font-size:12px"><b>已建立指标与模型标准</b></td>
+            <td><span class="badge blue">约束性</span></td>
+            <td>
+              <span class="badge green">达成</span>
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td>重点领域业务全要素上线率</td>
+            <td style="font-size:12px;color:var(--text-2)">≥ 95%</td>
+            <td style="font-size:12px"><b>80.0%</b></td>
+            <td><span class="badge blue">约束性</span></td>
+            <td>
+              <span class="badge orange">待达</span>
+            </td>
+          </tr>
+          
+          <tr>
+            <td>重点领域模型覆盖率</td>
+            <td style="font-size:12px;color:var(--text-2)">100%</td>
+            <td style="font-size:12px"><b>26 个模型</b></td>
+            <td><span class="badge blue">约束性</span></td>
+            <td>
+              <span class="badge green">达成</span>
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td>模型预警准确率</td>
+            <td style="font-size:12px;color:var(--text-2)">≥ 60%</td>
+            <td style="font-size:12px"><b>100.0%</b></td>
+            <td><span class="badge blue">约束性</span></td>
+            <td>
+              <span class="badge green">达成</span>
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td>问题到期整改完成率</td>
+            <td style="font-size:12px;color:var(--text-2)">100%</td>
+            <td style="font-size:12px"><b>33.2%</b></td>
+            <td><span class="badge blue">约束性</span></td>
+            <td>
+              <span class="badge orange">待达</span>
+            </td>
+          </tr>
+          
+          <tr>
+            <td>预警处置销号率</td>
+            <td style="font-size:12px;color:var(--text-2)">持续提升</td>
+            <td style="font-size:12px"><b>16.5%</b></td>
+            <td><span class="badge gray">预期性</span></td>
+            <td>
+              <span class="badge green">达成</span>
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td>管理层级压缩</td>
+            <td style="font-size:12px;color:var(--text-2)">≤ 四级</td>
+            <td style="font-size:12px"><b>3 级</b></td>
+            <td><span class="badge blue">约束性</span></td>
+            <td>
+              <span class="badge green">达成</span>
+              
+            </td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>等级演进</h3><span class="sub">按报告期推算</span></div>
+    <div class="card-body">
+      <svg id="history" width="100%" height="180"></svg>
+      <div style="margin-top:12px;font-size:11.5px;color:var(--text-3);line-height:1.8">
+        等级按综合得分划分：L1 初始级（0—45）、L2 规范级（45—60）、
+        L3 集成级（60—75）、L4 智能级（75—88）、L5 引领级（88 以上）。
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="grid g2">
+  <div class="card">
+    <div class="card-head"><h3>短板诊断</h3></div>
+    <div class="card-body">
+      <div class="notice warn">
+        当前最薄弱维度为「闭环处置」，得分 33.16 分，
+        低于该维度的达标水平。
+      </div>
+      <div class="section-title">改进建议</div>
+      <div style="font-size:12.5px;line-height:2">明确线索分办、督办与销号责任，压缩处置周期，提升按期整改完成率。</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>提升路线</h3><span class="sub">面向下一等级的关键动作</span></div>
+    <div class="card-body">
+      <div class="timeline">
+        
+        <div class="node">
+          <div class="t">1. 规则与图谱协同建模</div>
+          <div class="m">按年度计划推进，完成后重新评价</div>
+        </div>
+        
+        <div class="node">
+          <div class="t">2. 实现线索自动分级</div>
+          <div class="m">按年度计划推进，完成后重新评价</div>
+        </div>
+        
+        <div class="node">
+          <div class="t">3. 建立成熟度年度评价</div>
+          <div class="m">按年度计划推进，完成后重新评价</div>
+        </div>
+        
+      </div>
+      <div style="margin-top:10px">
+        <a class="btn" href="index.html" target="_blank">查看评价接口数据</a>
+        <a class="btn" href="reports.html">生成自评报告</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+    </div>
+  </div>
+</div>
+<script src="static/js/app.js"></script>
+
+<script>
+  drawLine("history", [
+    { label: "24-06", value: 75.12 },{ label: "24-09", value: 74.7 },{ label: "24-12", value: 74.75 },{ label: "25-03", value: 74.32 },{ label: "25-06", value: 75.65 },{ label: "25-09", value: 74.83 },
+  ]);
+</script>
+
+</body>
+</html>

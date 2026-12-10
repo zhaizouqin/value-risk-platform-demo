@@ -1,0 +1,826 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>角色权限 · 国有企业价值管理风控模型平台</title>
+  <link rel="stylesheet" href="static/css/app.css">
+
+    <style>
+      .notion-demo{position:sticky;top:0;z-index:99;padding:9px 16px;font-size:13px;
+        background:#eff6ff;color:#1e40af;border-bottom:1px solid #bfdbfe;text-align:center}
+      .demo-off{display:inline-block;padding:4px 10px;font-size:12px;color:#94a3b8;
+        background:#f1f5f9;border-radius:4px;border:1px dashed #cbd5e1}
+    </style>
+    </head>
+<body><div class="notion-demo">演示模式：本站在线展示的是预置数据的静态快照，模型执行、预警处置、配置修改等写操作已关闭。</div>
+
+
+
+
+  
+
+
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-name">国有企业价值管理<br>风控模型平台</div>
+      <div class="brand-sub">V1.0 · VALUE RISK MODEL</div>
+    </div>
+    <nav class="nav">
+      
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+    </nav>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="page-title">角色与权限</div>
+      <div class="spacer"></div>
+      <div class="meta">报告期 2025-09</div>
+      <div class="user">
+        <div class="avatar">系</div>
+        <div>
+          <div>系统管理员</div>
+          <div style="font-size:11px;color:var(--text-3)">
+            系统管理员
+          </div>
+        </div>
+        <a href="system-profile.html" style="margin-left:6px">个人中心</a>
+        <a href="index.html" style="color:var(--text-3);margin-left:4px">退出</a>
+      </div>
+    </div>
+    <div class="content">
+      
+
+<div class="card" style="margin-bottom:14px">
+  <div class="tabs">
+    
+    <a href="system-users.html" class="">用户管理</a>
+    
+    <a href="system-roles.html" class="on">角色权限</a>
+    
+    <a href="system-params.html" class="">系统参数</a>
+    
+    <a href="system-logs.html" class="">操作日志</a>
+    
+    <a href="system-data.html" class="">数据维护</a>
+    
+  </div>
+</div>
+
+<div class="grid g3" style="margin-bottom:14px">
+  
+  <div class="card">
+    <div class="card-body">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px">
+        <b style="font-size:13.5px">系统管理员</b>
+        <div class="spacer" style="flex:1"></div>
+        <span class="mono" style="font-size:11px;color:var(--text-3)">ADMIN</span>
+        <span class="badge gray">内置</span>
+      </div>
+      <div style="font-size:12px;color:var(--text-2);line-height:1.8;min-height:38px">拥有全部功能与数据权限</div>
+      <div style="display:flex;gap:14px;margin-top:10px;font-size:11.5px;color:var(--text-3)">
+        <span>权限点 <b style="color:var(--text)">21</b></span>
+        <span>用户 <b style="color:var(--text)">1</b></span>
+        <span>数据范围 <b style="color:var(--text)">全部</b></span>
+      </div>
+      <div style="margin-top:9px;display:flex;gap:4px;flex-wrap:wrap">
+        <span class="chip">风险驾驶舱</span><span class="chip">企业档案</span><span class="chip">股权穿透</span><span class="chip">价值指标</span><span class="chip">风控模型</span><span class="chip">模型测算</span>
+        <span class="chip">等 14 项</span>
+      </div>
+    </div>
+  </div>
+  
+  <div class="card">
+    <div class="card-body">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px">
+        <b style="font-size:13.5px">价值管理专员</b>
+        <div class="spacer" style="flex:1"></div>
+        <span class="mono" style="font-size:11px;color:var(--text-3)">VALUE</span>
+        <span class="badge gray">内置</span>
+      </div>
+      <div style="font-size:12px;color:var(--text-2);line-height:1.8;min-height:38px">维护企业档案、指标体系与价值评估</div>
+      <div style="display:flex;gap:14px;margin-top:10px;font-size:11.5px;color:var(--text-3)">
+        <span>权限点 <b style="color:var(--text)">11</b></span>
+        <span>用户 <b style="color:var(--text)">2</b></span>
+        <span>数据范围 <b style="color:var(--text)">全部</b></span>
+      </div>
+      <div style="margin-top:9px;display:flex;gap:4px;flex-wrap:wrap">
+        <span class="chip">风险驾驶舱</span><span class="chip">企业档案</span><span class="chip">股权穿透</span><span class="chip">价值指标</span><span class="chip">风控模型</span><span class="chip">价值评估</span>
+        <span class="chip">等 9 项</span>
+      </div>
+    </div>
+  </div>
+  
+  <div class="card">
+    <div class="card-body">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px">
+        <b style="font-size:13.5px">风险审核员</b>
+        <div class="spacer" style="flex:1"></div>
+        <span class="mono" style="font-size:11px;color:var(--text-3)">AUDITOR</span>
+        <span class="badge gray">内置</span>
+      </div>
+      <div style="font-size:12px;color:var(--text-2);line-height:1.8;min-height:38px">审核预警事件、处置结果与成熟度评价</div>
+      <div style="display:flex;gap:14px;margin-top:10px;font-size:11.5px;color:var(--text-3)">
+        <span>权限点 <b style="color:var(--text)">13</b></span>
+        <span>用户 <b style="color:var(--text)">2</b></span>
+        <span>数据范围 <b style="color:var(--text)">全部</b></span>
+      </div>
+      <div style="margin-top:9px;display:flex;gap:4px;flex-wrap:wrap">
+        <span class="chip">风险驾驶舱</span><span class="chip">企业档案</span><span class="chip">股权穿透</span><span class="chip">价值指标</span><span class="chip">风控模型</span><span class="chip">预警管理</span>
+        <span class="chip">等 11 项</span>
+      </div>
+    </div>
+  </div>
+  
+  <div class="card">
+    <div class="card-body">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px">
+        <b style="font-size:13.5px">风险处置员</b>
+        <div class="spacer" style="flex:1"></div>
+        <span class="mono" style="font-size:11px;color:var(--text-3)">DISPOSER</span>
+        <span class="badge gray">内置</span>
+      </div>
+      <div style="font-size:12px;color:var(--text-2);line-height:1.8;min-height:38px">推进处置任务、上传整改材料</div>
+      <div style="display:flex;gap:14px;margin-top:10px;font-size:11.5px;color:var(--text-3)">
+        <span>权限点 <b style="color:var(--text)">6</b></span>
+        <span>用户 <b style="color:var(--text)">1</b></span>
+        <span>数据范围 <b style="color:var(--text)">本部门</b></span>
+      </div>
+      <div style="margin-top:9px;display:flex;gap:4px;flex-wrap:wrap">
+        <span class="chip">风险驾驶舱</span><span class="chip">企业档案</span><span class="chip">预警管理</span><span class="chip">处置闭环</span><span class="chip">报告中心</span>
+        
+      </div>
+    </div>
+  </div>
+  
+  <div class="card">
+    <div class="card-body">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px">
+        <b style="font-size:13.5px">数据维护员</b>
+        <div class="spacer" style="flex:1"></div>
+        <span class="mono" style="font-size:11px;color:var(--text-3)">DATA</span>
+        <span class="badge gray">内置</span>
+      </div>
+      <div style="font-size:12px;color:var(--text-2);line-height:1.8;min-height:38px">维护采集主题、报文数据与映射关系</div>
+      <div style="display:flex;gap:14px;margin-top:10px;font-size:11.5px;color:var(--text-3)">
+        <span>权限点 <b style="color:var(--text)">7</b></span>
+        <span>用户 <b style="color:var(--text)">1</b></span>
+        <span>数据范围 <b style="color:var(--text)">全部</b></span>
+      </div>
+      <div style="margin-top:9px;display:flex;gap:4px;flex-wrap:wrap">
+        <span class="chip">风险驾驶舱</span><span class="chip">企业档案</span><span class="chip">价值指标</span><span class="chip">风控模型</span><span class="chip">数据主题</span><span class="chip">报告中心</span>
+        
+      </div>
+    </div>
+  </div>
+  
+  <div class="card">
+    <div class="card-body">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px">
+        <b style="font-size:13.5px">只读用户</b>
+        <div class="spacer" style="flex:1"></div>
+        <span class="mono" style="font-size:11px;color:var(--text-3)">VIEWER</span>
+        <span class="badge gray">内置</span>
+      </div>
+      <div style="font-size:12px;color:var(--text-2);line-height:1.8;min-height:38px">仅可查看，不可修改任何数据</div>
+      <div style="display:flex;gap:14px;margin-top:10px;font-size:11.5px;color:var(--text-3)">
+        <span>权限点 <b style="color:var(--text)">9</b></span>
+        <span>用户 <b style="color:var(--text)">1</b></span>
+        <span>数据范围 <b style="color:var(--text)">全部</b></span>
+      </div>
+      <div style="margin-top:9px;display:flex;gap:4px;flex-wrap:wrap">
+        <span class="chip">风险驾驶舱</span><span class="chip">企业档案</span><span class="chip">股权穿透</span><span class="chip">价值指标</span><span class="chip">风控模型</span><span class="chip">预警管理</span>
+        <span class="chip">等 9 项</span>
+      </div>
+    </div>
+  </div>
+  
+</div>
+
+<div class="card">
+  <div class="card-head">
+    <h3>权限矩阵</h3>
+    <span class="sub">✓ 表示该角色拥有对应功能权限</span>
+  </div>
+  <div class="card-body tight">
+    <table class="tbl compact">
+      <thead>
+        <tr>
+          <th>功能模块</th>
+          <th>权限点</th>
+          <th style="text-align:center">ADMIN</th><th style="text-align:center">VALUE</th><th style="text-align:center">AUDITOR</th><th style="text-align:center">DISPOSER</th><th style="text-align:center">DATA</th><th style="text-align:center">VIEWER</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+        <tr>
+          <td><b>风险驾驶舱</b></td>
+          <td class="mono" style="font-size:11px;color:var(--text-3)">dashboard:view</td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+        </tr>
+        
+        <tr>
+          <td><b>企业档案</b></td>
+          <td class="mono" style="font-size:11px;color:var(--text-3)">enterprise:view</td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+        </tr>
+        
+        <tr>
+          <td><b>股权穿透</b></td>
+          <td class="mono" style="font-size:11px;color:var(--text-3)">equity:view</td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+        </tr>
+        
+        <tr>
+          <td><b>价值指标</b></td>
+          <td class="mono" style="font-size:11px;color:var(--text-3)">indicator:view</td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+        </tr>
+        
+        <tr>
+          <td><b>风控模型</b></td>
+          <td class="mono" style="font-size:11px;color:var(--text-3)">model:view</td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+        </tr>
+        
+        <tr>
+          <td><b>模型测算</b></td>
+          <td class="mono" style="font-size:11px;color:var(--text-3)">model:run</td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+        </tr>
+        
+        <tr>
+          <td><b>预警管理</b></td>
+          <td class="mono" style="font-size:11px;color:var(--text-3)">alert:view</td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+        </tr>
+        
+        <tr>
+          <td><b>处置闭环</b></td>
+          <td class="mono" style="font-size:11px;color:var(--text-3)">disposal:view</td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+        </tr>
+        
+        <tr>
+          <td><b>价值评估</b></td>
+          <td class="mono" style="font-size:11px;color:var(--text-3)">value:view</td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+        </tr>
+        
+        <tr>
+          <td><b>数据主题</b></td>
+          <td class="mono" style="font-size:11px;color:var(--text-3)">theme:view</td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+        </tr>
+        
+        <tr>
+          <td><b>制度知识库</b></td>
+          <td class="mono" style="font-size:11px;color:var(--text-3)">knowledge:view</td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+        </tr>
+        
+        <tr>
+          <td><b>报告中心</b></td>
+          <td class="mono" style="font-size:11px;color:var(--text-3)">report:view</td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+        </tr>
+        
+        <tr>
+          <td><b>成熟度评价</b></td>
+          <td class="mono" style="font-size:11px;color:var(--text-3)">maturity:view</td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+        </tr>
+        
+        <tr>
+          <td><b>系统管理</b></td>
+          <td class="mono" style="font-size:11px;color:var(--text-3)">system:view</td>
+          
+          <td style="text-align:center">
+            
+            <span style="color:var(--green);font-weight:700">✓</span>
+            
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+          <td style="text-align:center">
+            <span style="color:#d5dbe5">—</span>
+          </td>
+          
+        </tr>
+        
+        <tr style="background:#f8fafc">
+          <td colspan="2"><b>写操作权限</b></td>
+          
+          <td style="text-align:center;font-size:11.5px">
+            7
+          </td>
+          
+          <td style="text-align:center;font-size:11.5px">
+            2
+          </td>
+          
+          <td style="text-align:center;font-size:11.5px">
+            2
+          </td>
+          
+          <td style="text-align:center;font-size:11.5px">
+            1
+          </td>
+          
+          <td style="text-align:center;font-size:11.5px">
+            1
+          </td>
+          
+          <td style="text-align:center;font-size:11.5px">
+            0
+          </td>
+          
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card" style="margin-top:14px">
+  <div class="card-head"><h3>授权说明</h3></div>
+  <div class="card-body" style="font-size:12.5px;line-height:2;color:var(--text-2)">
+    平台采用基于角色的访问控制模型。角色决定可访问的功能菜单与可执行的操作，
+    数据范围决定可见的企业集合：选择「全部」时可查看集团内所有企业；
+    选择具体组织代码时，仅可查看该组织下的企业及其行业归属企业。
+    权限变更在用户下一次请求时即刻生效，无需重新登录。
+    所有授权变更均写入操作日志，保留操作人、时间与变更内容。
+  </div>
+</div>
+
+    </div>
+  </div>
+</div>
+<script src="static/js/app.js"></script>
+
+</body>
+</html>

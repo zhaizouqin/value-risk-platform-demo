@@ -1,0 +1,673 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>处置闭环 · 国有企业价值管理风控模型平台</title>
+  <link rel="stylesheet" href="static/css/app.css">
+
+    <style>
+      .notion-demo{position:sticky;top:0;z-index:99;padding:9px 16px;font-size:13px;
+        background:#eff6ff;color:#1e40af;border-bottom:1px solid #bfdbfe;text-align:center}
+      .demo-off{display:inline-block;padding:4px 10px;font-size:12px;color:#94a3b8;
+        background:#f1f5f9;border-radius:4px;border:1px dashed #cbd5e1}
+    </style>
+    </head>
+<body><div class="notion-demo">演示模式：本站在线展示的是预置数据的静态快照，模型执行、预警处置、配置修改等写操作已关闭。</div>
+
+
+
+
+  
+
+
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-name">国有企业价值管理<br>风控模型平台</div>
+      <div class="brand-sub">V1.0 · VALUE RISK MODEL</div>
+    </div>
+    <nav class="nav">
+      
+      
+        
+        
+        
+          <div class="nav-group">总览</div>
+          
+            <a href="index.html" class="" title="风险驾驶舱">
+              <i class="dot"></i><span>风险驾驶舱</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">监管对象</div>
+          
+            <a href="enterprises.html" class="" title="企业档案">
+              <i class="dot"></i><span>企业档案</span>
+            </a>
+          
+            <a href="equity.html" class="" title="股权穿透">
+              <i class="dot"></i><span>股权穿透</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">口径与模型</div>
+          
+            <a href="indicators.html" class="" title="价值指标">
+              <i class="dot"></i><span>价值指标</span>
+            </a>
+          
+            <a href="models.html" class="" title="风控模型">
+              <i class="dot"></i><span>风控模型</span>
+            </a>
+          
+            <a href="runs.html" class="" title="模型测算">
+              <i class="dot"></i><span>模型测算</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">预警与处置</div>
+          
+            <a href="alerts.html" class="" title="预警管理">
+              <i class="dot"></i><span>预警管理</span>
+            </a>
+          
+            <a href="disposals.html" class="on" title="处置闭环">
+              <i class="dot"></i><span>处置闭环</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">评价与报告</div>
+          
+            <a href="value.html" class="" title="价值评估">
+              <i class="dot"></i><span>价值评估</span>
+            </a>
+          
+            <a href="reports.html" class="" title="报告中心">
+              <i class="dot"></i><span>报告中心</span>
+            </a>
+          
+            <a href="maturity.html" class="" title="成熟度评价">
+              <i class="dot"></i><span>成熟度评价</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">数据底座</div>
+          
+            <a href="themes.html" class="" title="数据主题">
+              <i class="dot"></i><span>数据主题</span>
+            </a>
+          
+            <a href="knowledge.html" class="" title="制度知识库">
+              <i class="dot"></i><span>制度知识库</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">系统</div>
+          
+            <a href="system-users.html" class="" title="系统管理">
+              <i class="dot"></i><span>系统管理</span>
+            </a>
+          
+        
+      
+    </nav>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="page-title">处置闭环</div>
+      <div class="spacer"></div>
+      <div class="meta">报告期 2025-09</div>
+      <div class="user">
+        <div class="avatar">系</div>
+        <div>
+          <div>系统管理员</div>
+          <div style="font-size:11px;color:var(--text-3)">
+            系统管理员
+          </div>
+        </div>
+        <a href="system-profile.html" style="margin-left:6px">个人中心</a>
+        <a href="index.html" style="color:var(--text-3);margin-left:4px">退出</a>
+      </div>
+    </div>
+    <div class="content">
+      
+<div class="grid g5" style="margin-bottom:14px">
+  <div class="card kpi accent">
+    <div class="label">处置任务</div>
+    <div class="value">196<small>项</small></div>
+    <div class="foot">由预警转办生成</div>
+  </div>
+  
+  <div class="card kpi purple">
+    <div class="label">待处置</div>
+    <div class="value">66<small>项</small></div>
+    <div class="foot">占全部任务 33.7%</div>
+  </div>
+  
+  <div class="card kpi orange">
+    <div class="label">处置中</div>
+    <div class="value">65<small>项</small></div>
+    <div class="foot">占全部任务 33.2%</div>
+  </div>
+  
+  <div class="card kpi purple">
+    <div class="label">待复核</div>
+    <div class="value">0<small>项</small></div>
+    <div class="foot">占全部任务 0.0%</div>
+  </div>
+  
+  <div class="card kpi green">
+    <div class="label">按期办结率</div>
+    <div class="value">100.0<small>%</small></div>
+    <div class="foot">平均办理 -112.0 天</div>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-body">
+    <form class="form-row" method="get" data-autosubmit>
+      <input class="input" style="width:220px" name="kw" value="" placeholder="任务编号、企业或措施关键字">
+      <select class="input" name="status" style="width:130px">
+        <option value="">全部状态</option>
+        <option value="待处置" >待处置</option><option value="处置中" >处置中</option><option value="待复核" >待复核</option><option value="已关闭" >已关闭</option>
+      </select>
+      <input class="input" name="owner" value="" placeholder="责任人" style="width:120px">
+      <button class="btn primary" type="submit">查询</button>
+      <a class="btn" href="disposals.html">重置</a>
+      <span style="margin-left:auto;font-size:11.5px;color:var(--text-3)">
+        办结率 33.16%，共 65 项已关闭
+      </span>
+    </form>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-head">
+    <h3>任务台账</h3>
+    <span class="sub">按状态与建立时间排序</span>
+  </div>
+  <div class="card-body tight">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th style="width:140px">任务编号</th>
+          <th>企业</th>
+          <th>整改措施</th>
+          <th>责任人</th>
+          <th>状态</th>
+          <th style="width:140px">进度</th>
+          <th>计划完成</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px">
+            <a href="disposals.html">T202612092203C4</a>
+          </td>
+          <td><a href="enterprises.html">示范融资租赁有限公司</a></td>
+          <td style="font-size:12px;color:var(--text-2)">核查业务实质，补充台账与凭证，制定压降或整改方案</td>
+          <td>陈静</td>
+          <td>
+            <span class="badge gray">待处置</span>
+          </td>
+          <td>
+            <div class="bar">
+              <i class=""
+                 style="width:10%"></i>
+            </div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">10%</div>
+          </td>
+          <td style="font-size:12px">2026-12-24</td>
+          <td><a class="btn sm" href="disposals.html">办理</a></td>
+        </tr>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px">
+            <a href="disposals.html">T202612097C8FAD</a>
+          </td>
+          <td><a href="enterprises.html">示范股权投资有限公司</a></td>
+          <td style="font-size:12px;color:var(--text-2)">核查业务实质，补充台账与凭证，制定压降或整改方案</td>
+          <td>周强</td>
+          <td>
+            <span class="badge gray">待处置</span>
+          </td>
+          <td>
+            <div class="bar">
+              <i class=""
+                 style="width:10%"></i>
+            </div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">10%</div>
+          </td>
+          <td style="font-size:12px">2026-12-24</td>
+          <td><a class="btn sm" href="disposals.html">办理</a></td>
+        </tr>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px">
+            <a href="disposals.html">T20261209B7D4F5</a>
+          </td>
+          <td><a href="enterprises.html">燃气销售第五层投资平台有限公…</a></td>
+          <td style="font-size:12px;color:var(--text-2)">核查业务实质，补充台账与凭证，制定压降或整改方案</td>
+          <td>刘洋</td>
+          <td>
+            <span class="badge gray">待处置</span>
+          </td>
+          <td>
+            <div class="bar">
+              <i class=""
+                 style="width:10%"></i>
+            </div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">10%</div>
+          </td>
+          <td style="font-size:12px">2026-12-24</td>
+          <td><a class="btn sm" href="disposals.html">办理</a></td>
+        </tr>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px">
+            <a href="disposals.html">T202612092299E5</a>
+          </td>
+          <td><a href="enterprises.html">示范地产开发有限公司</a></td>
+          <td style="font-size:12px;color:var(--text-2)">核查业务实质，补充台账与凭证，制定压降或整改方案</td>
+          <td>陈静</td>
+          <td>
+            <span class="badge gray">待处置</span>
+          </td>
+          <td>
+            <div class="bar">
+              <i class=""
+                 style="width:10%"></i>
+            </div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">10%</div>
+          </td>
+          <td style="font-size:12px">2026-12-24</td>
+          <td><a class="btn sm" href="disposals.html">办理</a></td>
+        </tr>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px">
+            <a href="disposals.html">T202612098B7DA3</a>
+          </td>
+          <td><a href="enterprises.html">重工机械第五层投资平台有限公…</a></td>
+          <td style="font-size:12px;color:var(--text-2)">核查业务实质，补充台账与凭证，制定压降或整改方案</td>
+          <td>陈静</td>
+          <td>
+            <span class="badge gray">待处置</span>
+          </td>
+          <td>
+            <div class="bar">
+              <i class=""
+                 style="width:10%"></i>
+            </div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">10%</div>
+          </td>
+          <td style="font-size:12px">2026-12-24</td>
+          <td><a class="btn sm" href="disposals.html">办理</a></td>
+        </tr>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px">
+            <a href="disposals.html">T20261209CB8477</a>
+          </td>
+          <td><a href="enterprises.html">燃气销售第五层投资平台有限公…</a></td>
+          <td style="font-size:12px;color:var(--text-2)">核查业务实质，补充台账与凭证，制定压降或整改方案</td>
+          <td>陈静</td>
+          <td>
+            <span class="badge gray">待处置</span>
+          </td>
+          <td>
+            <div class="bar">
+              <i class=""
+                 style="width:10%"></i>
+            </div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">10%</div>
+          </td>
+          <td style="font-size:12px">2026-12-24</td>
+          <td><a class="btn sm" href="disposals.html">办理</a></td>
+        </tr>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px">
+            <a href="disposals.html">T202612096E8A3F</a>
+          </td>
+          <td><a href="enterprises.html">示范建筑安装有限公司</a></td>
+          <td style="font-size:12px;color:var(--text-2)">核查业务实质，补充台账与凭证，制定压降或整改方案</td>
+          <td>刘洋</td>
+          <td>
+            <span class="badge gray">待处置</span>
+          </td>
+          <td>
+            <div class="bar">
+              <i class=""
+                 style="width:10%"></i>
+            </div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">10%</div>
+          </td>
+          <td style="font-size:12px">2026-12-24</td>
+          <td><a class="btn sm" href="disposals.html">办理</a></td>
+        </tr>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px">
+            <a href="disposals.html">T202612093263FF</a>
+          </td>
+          <td><a href="enterprises.html">电力开发第四层投资平台有限公…</a></td>
+          <td style="font-size:12px;color:var(--text-2)">核查业务实质，补充台账与凭证，制定压降或整改方案</td>
+          <td>陈静</td>
+          <td>
+            <span class="badge gray">待处置</span>
+          </td>
+          <td>
+            <div class="bar">
+              <i class=""
+                 style="width:10%"></i>
+            </div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">10%</div>
+          </td>
+          <td style="font-size:12px">2026-12-24</td>
+          <td><a class="btn sm" href="disposals.html">办理</a></td>
+        </tr>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px">
+            <a href="disposals.html">T202612094F7BB0</a>
+          </td>
+          <td><a href="enterprises.html">电力开发第四层投资平台有限公…</a></td>
+          <td style="font-size:12px;color:var(--text-2)">核查业务实质，补充台账与凭证，制定压降或整改方案</td>
+          <td>周强</td>
+          <td>
+            <span class="badge gray">待处置</span>
+          </td>
+          <td>
+            <div class="bar">
+              <i class=""
+                 style="width:10%"></i>
+            </div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">10%</div>
+          </td>
+          <td style="font-size:12px">2026-12-24</td>
+          <td><a class="btn sm" href="disposals.html">办理</a></td>
+        </tr>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px">
+            <a href="disposals.html">T202612098C68A5</a>
+          </td>
+          <td><a href="enterprises.html">示范供应链管理有限公司</a></td>
+          <td style="font-size:12px;color:var(--text-2)">核查业务实质，补充台账与凭证，制定压降或整改方案</td>
+          <td>周强</td>
+          <td>
+            <span class="badge gray">待处置</span>
+          </td>
+          <td>
+            <div class="bar">
+              <i class=""
+                 style="width:10%"></i>
+            </div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">10%</div>
+          </td>
+          <td style="font-size:12px">2026-12-24</td>
+          <td><a class="btn sm" href="disposals.html">办理</a></td>
+        </tr>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px">
+            <a href="disposals.html">T20261209F4AFF9</a>
+          </td>
+          <td><a href="enterprise-SEG01-01.html">示范电力开发有限公司</a></td>
+          <td style="font-size:12px;color:var(--text-2)">核查业务实质，补充台账与凭证，制定压降或整改方案</td>
+          <td>刘洋</td>
+          <td>
+            <span class="badge gray">待处置</span>
+          </td>
+          <td>
+            <div class="bar">
+              <i class=""
+                 style="width:10%"></i>
+            </div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">10%</div>
+          </td>
+          <td style="font-size:12px">2026-12-24</td>
+          <td><a class="btn sm" href="disposals.html">办理</a></td>
+        </tr>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px">
+            <a href="disposals.html">T202612099DE162</a>
+          </td>
+          <td><a href="enterprises.html">示范海外能源有限公司</a></td>
+          <td style="font-size:12px;color:var(--text-2)">核查业务实质，补充台账与凭证，制定压降或整改方案</td>
+          <td>周强</td>
+          <td>
+            <span class="badge gray">待处置</span>
+          </td>
+          <td>
+            <div class="bar">
+              <i class=""
+                 style="width:10%"></i>
+            </div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">10%</div>
+          </td>
+          <td style="font-size:12px">2026-12-24</td>
+          <td><a class="btn sm" href="disposals.html">办理</a></td>
+        </tr>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px">
+            <a href="disposals.html">T2026120994616D</a>
+          </td>
+          <td><a href="enterprises.html">示范重工机械有限公司</a></td>
+          <td style="font-size:12px;color:var(--text-2)">核查业务实质，补充台账与凭证，制定压降或整改方案</td>
+          <td>周强</td>
+          <td>
+            <span class="badge gray">待处置</span>
+          </td>
+          <td>
+            <div class="bar">
+              <i class=""
+                 style="width:10%"></i>
+            </div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">10%</div>
+          </td>
+          <td style="font-size:12px">2026-12-24</td>
+          <td><a class="btn sm" href="disposals.html">办理</a></td>
+        </tr>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px">
+            <a href="disposals.html">T20261209310000</a>
+          </td>
+          <td><a href="enterprises.html">智能装备制造第二层投资平台有…</a></td>
+          <td style="font-size:12px;color:var(--text-2)">核查业务实质，补充台账与凭证，制定压降或整改方案</td>
+          <td>周强</td>
+          <td>
+            <span class="badge gray">待处置</span>
+          </td>
+          <td>
+            <div class="bar">
+              <i class=""
+                 style="width:10%"></i>
+            </div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">10%</div>
+          </td>
+          <td style="font-size:12px">2026-12-24</td>
+          <td><a class="btn sm" href="disposals.html">办理</a></td>
+        </tr>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px">
+            <a href="disposals.html">T202612096748E3</a>
+          </td>
+          <td><a href="enterprises.html">电力开发第三层投资平台有限公…</a></td>
+          <td style="font-size:12px;color:var(--text-2)">核查业务实质，补充台账与凭证，制定压降或整改方案</td>
+          <td>周强</td>
+          <td>
+            <span class="badge gray">待处置</span>
+          </td>
+          <td>
+            <div class="bar">
+              <i class=""
+                 style="width:10%"></i>
+            </div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">10%</div>
+          </td>
+          <td style="font-size:12px">2026-12-24</td>
+          <td><a class="btn sm" href="disposals.html">办理</a></td>
+        </tr>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px">
+            <a href="disposals.html">T20261209F829A7</a>
+          </td>
+          <td><a href="enterprises.html">示范建设投资有限公司</a></td>
+          <td style="font-size:12px;color:var(--text-2)">核查业务实质，补充台账与凭证，制定压降或整改方案</td>
+          <td>周强</td>
+          <td>
+            <span class="badge gray">待处置</span>
+          </td>
+          <td>
+            <div class="bar">
+              <i class=""
+                 style="width:10%"></i>
+            </div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">10%</div>
+          </td>
+          <td style="font-size:12px">2026-12-24</td>
+          <td><a class="btn sm" href="disposals.html">办理</a></td>
+        </tr>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px">
+            <a href="disposals.html">T20261209A1DF29</a>
+          </td>
+          <td><a href="enterprises.html">示范供应链管理有限公司</a></td>
+          <td style="font-size:12px;color:var(--text-2)">核查业务实质，补充台账与凭证，制定压降或整改方案</td>
+          <td>周强</td>
+          <td>
+            <span class="badge gray">待处置</span>
+          </td>
+          <td>
+            <div class="bar">
+              <i class=""
+                 style="width:10%"></i>
+            </div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">10%</div>
+          </td>
+          <td style="font-size:12px">2026-12-24</td>
+          <td><a class="btn sm" href="disposals.html">办理</a></td>
+        </tr>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px">
+            <a href="disposals.html">T202612096307CC</a>
+          </td>
+          <td><a href="enterprises.html">示范精细化工有限公司</a></td>
+          <td style="font-size:12px;color:var(--text-2)">核查业务实质，补充台账与凭证，制定压降或整改方案</td>
+          <td>周强</td>
+          <td>
+            <span class="badge gray">待处置</span>
+          </td>
+          <td>
+            <div class="bar">
+              <i class=""
+                 style="width:10%"></i>
+            </div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">10%</div>
+          </td>
+          <td style="font-size:12px">2026-12-24</td>
+          <td><a class="btn sm" href="disposals.html">办理</a></td>
+        </tr>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px">
+            <a href="disposals.html">T20261209E51524</a>
+          </td>
+          <td><a href="enterprises.html">精细化工第五层投资平台有限公…</a></td>
+          <td style="font-size:12px;color:var(--text-2)">核查业务实质，补充台账与凭证，制定压降或整改方案</td>
+          <td>陈静</td>
+          <td>
+            <span class="badge gray">待处置</span>
+          </td>
+          <td>
+            <div class="bar">
+              <i class=""
+                 style="width:10%"></i>
+            </div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">10%</div>
+          </td>
+          <td style="font-size:12px">2026-12-24</td>
+          <td><a class="btn sm" href="disposals.html">办理</a></td>
+        </tr>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px">
+            <a href="disposals.html">T2026120905127A</a>
+          </td>
+          <td><a href="enterprises.html">新能源投资第五层投资平台有限…</a></td>
+          <td style="font-size:12px;color:var(--text-2)">核查业务实质，补充台账与凭证，制定压降或整改方案</td>
+          <td>陈静</td>
+          <td>
+            <span class="badge gray">待处置</span>
+          </td>
+          <td>
+            <div class="bar">
+              <i class=""
+                 style="width:10%"></i>
+            </div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">10%</div>
+          </td>
+          <td style="font-size:12px">2026-12-24</td>
+          <td><a class="btn sm" href="disposals.html">办理</a></td>
+        </tr>
+        
+        
+      </tbody>
+    </table>
+  </div>
+  
+  <div class="pager">
+    <div class="info">第 1 / 10 页</div>
+    <span class="demo-off">上一页</span>
+    <span class="cur">1</span>
+    <span class="demo-off">下一页</span>
+  </div>
+  
+</div>
+
+    </div>
+  </div>
+</div>
+<script src="static/js/app.js"></script>
+
+</body>
+</html>

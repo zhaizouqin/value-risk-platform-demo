@@ -1,0 +1,394 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>示范电力开发有限公司 · 股权穿透</title>
+  <link rel="stylesheet" href="static/css/app.css">
+
+    <style>
+      .notion-demo{position:sticky;top:0;z-index:99;padding:9px 16px;font-size:13px;
+        background:#eff6ff;color:#1e40af;border-bottom:1px solid #bfdbfe;text-align:center}
+      .demo-off{display:inline-block;padding:4px 10px;font-size:12px;color:#94a3b8;
+        background:#f1f5f9;border-radius:4px;border:1px dashed #cbd5e1}
+    </style>
+    </head>
+<body><div class="notion-demo">演示模式：本站在线展示的是预置数据的静态快照，模型执行、预警处置、配置修改等写操作已关闭。</div>
+
+
+
+
+  
+
+
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-name">国有企业价值管理<br>风控模型平台</div>
+      <div class="brand-sub">V1.0 · VALUE RISK MODEL</div>
+    </div>
+    <nav class="nav">
+      
+      
+        
+        
+        
+          <div class="nav-group">总览</div>
+          
+            <a href="index.html" class="" title="风险驾驶舱">
+              <i class="dot"></i><span>风险驾驶舱</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">监管对象</div>
+          
+            <a href="enterprises.html" class="" title="企业档案">
+              <i class="dot"></i><span>企业档案</span>
+            </a>
+          
+            <a href="equity.html" class="on" title="股权穿透">
+              <i class="dot"></i><span>股权穿透</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">口径与模型</div>
+          
+            <a href="indicators.html" class="" title="价值指标">
+              <i class="dot"></i><span>价值指标</span>
+            </a>
+          
+            <a href="models.html" class="" title="风控模型">
+              <i class="dot"></i><span>风控模型</span>
+            </a>
+          
+            <a href="runs.html" class="" title="模型测算">
+              <i class="dot"></i><span>模型测算</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">预警与处置</div>
+          
+            <a href="alerts.html" class="" title="预警管理">
+              <i class="dot"></i><span>预警管理</span>
+            </a>
+          
+            <a href="disposals.html" class="" title="处置闭环">
+              <i class="dot"></i><span>处置闭环</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">评价与报告</div>
+          
+            <a href="value.html" class="" title="价值评估">
+              <i class="dot"></i><span>价值评估</span>
+            </a>
+          
+            <a href="reports.html" class="" title="报告中心">
+              <i class="dot"></i><span>报告中心</span>
+            </a>
+          
+            <a href="maturity.html" class="" title="成熟度评价">
+              <i class="dot"></i><span>成熟度评价</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">数据底座</div>
+          
+            <a href="themes.html" class="" title="数据主题">
+              <i class="dot"></i><span>数据主题</span>
+            </a>
+          
+            <a href="knowledge.html" class="" title="制度知识库">
+              <i class="dot"></i><span>制度知识库</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">系统</div>
+          
+            <a href="system-users.html" class="" title="系统管理">
+              <i class="dot"></i><span>系统管理</span>
+            </a>
+          
+        
+      
+    </nav>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="page-title">股权穿透分析</div>
+      <div class="spacer"></div>
+      <div class="meta">报告期 2025-09</div>
+      <div class="user">
+        <div class="avatar">系</div>
+        <div>
+          <div>系统管理员</div>
+          <div style="font-size:11px;color:var(--text-3)">
+            系统管理员
+          </div>
+        </div>
+        <a href="system-profile.html" style="margin-left:6px">个人中心</a>
+        <a href="index.html" style="color:var(--text-3);margin-left:4px">退出</a>
+      </div>
+    </div>
+    <div class="content">
+      
+<div class="card" style="margin-bottom:14px">
+  <div class="card-body" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap">
+    <div>
+      <div style="display:flex;align-items:center;gap:9px">
+        <h2 style="font-size:17px">示范电力开发有限公司</h2>
+        <span class="badge red">重大风险</span>
+      </div>
+      <div class="mono" style="font-size:12px;color:var(--text-3);margin-top:5px">SEG01-01　·　能源电力</div>
+    </div>
+    <div class="spacer" style="flex:1"></div>
+    <div style="text-align:right;font-size:12px;color:var(--text-2)">
+      <div>实际控制人：<b>GJ01</b></div>
+      <div style="margin-top:4px">向上追溯 3 级，向下展开 4 个节点</div>
+    </div>
+    <a class="btn" href="enterprise-SEG01-01.html">返回档案</a>
+  </div>
+</div>
+
+<div class="grid" style="grid-template-columns:1fr 1.3fr;margin-bottom:14px">
+  <div class="card">
+    <div class="card-head"><h3>控制权追溯链</h3><span class="sub">自本企业向上至最终控制主体</span></div>
+    <div class="card-body">
+      
+      <div class="timeline">
+        
+        <div class="node">
+          <div class="t"><b>GJ01</b> <span class="mono" style="font-size:11px;color:var(--text-3)">GJ01</span></div>
+          <div class="m">持有下级 100.0%　·　直接持股</div>
+        </div>
+        
+        <div class="node">
+          <div class="t"><b>GJ0101</b> <span class="mono" style="font-size:11px;color:var(--text-3)">GJ0101</span></div>
+          <div class="m">持有下级 100.0%　·　直接持股</div>
+        </div>
+        
+        <div class="node">
+          <div class="t"><b>SEG01</b> <span class="mono" style="font-size:11px;color:var(--text-3)">SEG01</span></div>
+          <div class="m">持有下级 100.0%　·　直接持股</div>
+        </div>
+        
+        <div class="node">
+          <div class="t"><b style="color:var(--blue)">示范电力开发有限公司</b></div>
+          <div class="m">本企业　·　持股 22.0%，控制权 100.0%</div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>结构异常识别</h3><span class="sub">基于股权链与治理数据的自动判断</span></div>
+    <div class="card-body">
+      
+      <div class="notice ok">未发现多层架构、名义持股、交叉持股或控股不控权等结构性异常。</div>
+      
+    </div>
+  </div>
+</div>
+
+<div class="grid" style="grid-template-columns:1.3fr 1fr;margin-bottom:14px">
+  <div class="card">
+    <div class="card-head">
+      <h3>向下股权穿透</h3>
+      <span class="sub">共 4 个节点，最深 4 级</span>
+    </div>
+    <div class="card-body tight">
+      <table class="tbl compact">
+        <thead>
+          <tr><th>层级</th><th>企业名称</th><th>代码</th><th class="num">直接持股</th><th class="num">累计穿透</th><th class="num">表决权</th><th>关系</th><th>等级</th></tr>
+        </thead>
+        <tbody>
+          
+          <tr>
+            <td><span class="badge gray">L1</span></td>
+            <td style="padding-left:10px">
+              <a href="equity.html">电力开发第二层投资平台有限公司</a>
+            </td>
+            <td class="mono" style="font-size:11px">SEG01-01-S2</td>
+            <td class="num">67.0%</td>
+            <td class="num"><b>67.0%</b></td>
+            <td class="num">51.0%</td>
+            <td>
+              <span style="font-size:12px;color:var(--text-2)">直接持股</span>
+            </td>
+            <td><span class="badge orange">较大风险</span></td>
+          </tr>
+          
+          <tr>
+            <td><span class="badge gray">L2</span></td>
+            <td style="padding-left:22px">
+              <a href="equity.html">电力开发第三层投资平台有限公司</a>
+            </td>
+            <td class="mono" style="font-size:11px">SEG01-01-S3</td>
+            <td class="num">51.0%</td>
+            <td class="num"><b>34.17%</b></td>
+            <td class="num">51.0%</td>
+            <td>
+              <span style="font-size:12px;color:var(--text-2)">直接持股</span>
+            </td>
+            <td><span class="badge red">重大风险</span></td>
+          </tr>
+          
+          <tr>
+            <td><span class="badge gray">L3</span></td>
+            <td style="padding-left:34px">
+              <a href="equity.html">电力开发第四层投资平台有限公司</a>
+            </td>
+            <td class="mono" style="font-size:11px">SEG01-01-S4</td>
+            <td class="num">80.0%</td>
+            <td class="num"><b>27.336%</b></td>
+            <td class="num">40.0%</td>
+            <td>
+              <span style="font-size:12px;color:var(--text-2)">直接持股</span>
+            </td>
+            <td><span class="badge red">重大风险</span></td>
+          </tr>
+          
+          <tr>
+            <td><span class="badge gray">L4</span></td>
+            <td style="padding-left:46px">
+              <a href="equity.html">电力开发第五层投资平台有限公司</a>
+            </td>
+            <td class="mono" style="font-size:11px">SEG01-01-S5</td>
+            <td class="num">80.0%</td>
+            <td class="num"><b>21.8688%</b></td>
+            <td class="num">51.0%</td>
+            <td>
+              <span style="font-size:12px;color:var(--text-2)">直接持股</span>
+            </td>
+            <td><span class="badge red">重大风险</span></td>
+          </tr>
+          
+          
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>四流合一交叉比对</h3><span class="sub">2025-09</span></div>
+    <div class="card-body">
+      <div class="notice danger">
+        多流偏离超过阈值，存在虚假贸易或资金空转风险
+      </div>
+      <table class="tbl compact" style="margin-top:12px">
+        <thead><tr><th>流类</th><th class="num">金额（万元）</th><th class="num">相对合同偏差</th><th>判定</th></tr></thead>
+        <tbody>
+          
+          <tr>
+            <td><b>合同流</b></td>
+            <td class="num">21,958.32</td>
+            <td class="num">
+              0.0%
+            </td>
+            <td>
+              <span class="badge green">匹配</span>
+            </td>
+          </tr>
+          
+          <tr>
+            <td><b>资金流</b></td>
+            <td class="num">40,426.05</td>
+            <td class="num">
+              <span style="color:var(--red)">84.1%</span>
+              
+            </td>
+            <td>
+              <span class="badge red">偏离</span>
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td><b>货物流</b></td>
+            <td class="num">31,726.19</td>
+            <td class="num">
+              <span style="color:var(--red)">44.48%</span>
+              
+            </td>
+            <td>
+              <span class="badge red">偏离</span>
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td><b>发票流</b></td>
+            <td class="num">23,035.12</td>
+            <td class="num">
+              4.9%
+            </td>
+            <td>
+              <span class="badge green">匹配</span>
+            </td>
+          </tr>
+          
+        </tbody>
+      </table>
+      <div style="margin-top:12px;font-size:11.5px;color:var(--text-3);line-height:1.8">
+        比对口径：以合同金额为基准，资金流取流入与流出合计，货物流取入库与出库合计，
+        发票流取当期开票金额。单流偏差超过 30% 判定为偏离，两流及以上偏离判定为存在虚假贸易风险。
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-head"><h3>集团合规提示</h3></div>
+  <div class="card-body">
+    <div class="grid g3">
+      <div style="padding:12px;background:#f8fafc;border-radius:6px">
+        <div style="font-size:12px;color:var(--text-3)">管理层级要求</div>
+        <div style="font-size:13px;margin-top:6px">管理层级原则上不超过四级，新增法人层级须履行专项报批</div>
+      </div>
+      <div style="padding:12px;background:#f8fafc;border-radius:6px">
+        <div style="font-size:12px;color:var(--text-3)">穿透深度要求</div>
+        <div style="font-size:13px;margin-top:6px">投资、金融、境外领域须穿透至底层真实项目资产，产权与采购穿透至关键环节操作</div>
+      </div>
+      <div style="padding:12px;background:#f8fafc;border-radius:6px">
+        <div style="font-size:12px;color:var(--text-3)">控制权要求</div>
+        <div style="font-size:13px;margin-top:6px">持股比例与实际控制权应保持一致，差异超过 20 个百分点须说明原因</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    </div>
+  </div>
+</div>
+<script src="static/js/app.js"></script>
+
+</body>
+</html>

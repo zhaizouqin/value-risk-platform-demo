@@ -1,0 +1,4 @@
+_serve.py
+_s.log
+*.pyc
+__pycache__/

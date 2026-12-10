@@ -1,0 +1,1118 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>风控模型库 · 国有企业价值管理风控模型平台</title>
+  <link rel="stylesheet" href="static/css/app.css">
+
+    <style>
+      .notion-demo{position:sticky;top:0;z-index:99;padding:9px 16px;font-size:13px;
+        background:#eff6ff;color:#1e40af;border-bottom:1px solid #bfdbfe;text-align:center}
+      .demo-off{display:inline-block;padding:4px 10px;font-size:12px;color:#94a3b8;
+        background:#f1f5f9;border-radius:4px;border:1px dashed #cbd5e1}
+    </style>
+    </head>
+<body><div class="notion-demo">演示模式：本站在线展示的是预置数据的静态快照，模型执行、预警处置、配置修改等写操作已关闭。</div>
+
+
+
+
+  
+
+
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-name">国有企业价值管理<br>风控模型平台</div>
+      <div class="brand-sub">V1.0 · VALUE RISK MODEL</div>
+    </div>
+    <nav class="nav">
+      
+      
+        
+        
+        
+          <div class="nav-group">总览</div>
+          
+            <a href="index.html" class="" title="风险驾驶舱">
+              <i class="dot"></i><span>风险驾驶舱</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">监管对象</div>
+          
+            <a href="enterprises.html" class="" title="企业档案">
+              <i class="dot"></i><span>企业档案</span>
+            </a>
+          
+            <a href="equity.html" class="" title="股权穿透">
+              <i class="dot"></i><span>股权穿透</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">口径与模型</div>
+          
+            <a href="indicators.html" class="" title="价值指标">
+              <i class="dot"></i><span>价值指标</span>
+            </a>
+          
+            <a href="models.html" class="on" title="风控模型">
+              <i class="dot"></i><span>风控模型</span>
+            </a>
+          
+            <a href="runs.html" class="" title="模型测算">
+              <i class="dot"></i><span>模型测算</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">预警与处置</div>
+          
+            <a href="alerts.html" class="" title="预警管理">
+              <i class="dot"></i><span>预警管理</span>
+            </a>
+          
+            <a href="disposals.html" class="" title="处置闭环">
+              <i class="dot"></i><span>处置闭环</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">评价与报告</div>
+          
+            <a href="value.html" class="" title="价值评估">
+              <i class="dot"></i><span>价值评估</span>
+            </a>
+          
+            <a href="reports.html" class="" title="报告中心">
+              <i class="dot"></i><span>报告中心</span>
+            </a>
+          
+            <a href="maturity.html" class="" title="成熟度评价">
+              <i class="dot"></i><span>成熟度评价</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">数据底座</div>
+          
+            <a href="themes.html" class="" title="数据主题">
+              <i class="dot"></i><span>数据主题</span>
+            </a>
+          
+            <a href="knowledge.html" class="" title="制度知识库">
+              <i class="dot"></i><span>制度知识库</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">系统</div>
+          
+            <a href="system-users.html" class="" title="系统管理">
+              <i class="dot"></i><span>系统管理</span>
+            </a>
+          
+        
+      
+    </nav>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="page-title">风控模型库</div>
+      <div class="spacer"></div>
+      <div class="meta">报告期 2025-09</div>
+      <div class="user">
+        <div class="avatar">系</div>
+        <div>
+          <div>系统管理员</div>
+          <div style="font-size:11px;color:var(--text-3)">
+            系统管理员
+          </div>
+        </div>
+        <a href="system-profile.html" style="margin-left:6px">个人中心</a>
+        <a href="index.html" style="color:var(--text-3);margin-left:4px">退出</a>
+      </div>
+    </div>
+    <div class="content">
+      
+<div class="grid g5" style="margin-bottom:14px">
+  <div class="card kpi accent">
+    <div class="label">模型数量</div>
+    <div class="value">26<small>个</small></div>
+    <div class="foot">覆盖十个重点监管领域</div>
+  </div>
+  <div class="card kpi purple">
+    <div class="label">规则总数</div>
+    <div class="value">84<small>条</small></div>
+    <div class="foot">启用中 84 条</div>
+  </div>
+  <div class="card kpi green">
+    <div class="label">运行批次</div>
+    <div class="value">54<small>次</small></div>
+    <div class="foot">每次运行留存批次与结果</div>
+  </div>
+  <div class="card kpi orange">
+    <div class="label">累计预警</div>
+    <div class="value">393<small>条</small></div>
+    <div class="foot">由模型命中自动生成</div>
+  </div>
+  <div class="card kpi blue" style="border-top:3px solid var(--cyan)">
+    <div class="label">穿透深度</div>
+    <div class="value">3<small>档</small></div>
+    <div class="foot">底层资产 / 关键环节 / 业务单元</div>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-body">
+    <form class="form-row" method="get" data-autosubmit>
+      <input class="input" style="width:240px" name="kw" value="" placeholder="模型名称、代码或风险类型">
+      <select class="input" name="domain" style="width:170px">
+        <option value="">全部领域</option>
+        
+        <option value="产权领域" >产权领域</option>
+        
+        <option value="会计领域" >会计领域</option>
+        
+        <option value="合同管理领域" >合同管理领域</option>
+        
+        <option value="境外经营领域" >境外经营领域</option>
+        
+        <option value="投资领域" >投资领域</option>
+        
+        <option value="薪酬分配领域" >薪酬分配领域</option>
+        
+        <option value="财务领域" >财务领域</option>
+        
+        <option value="采购与供应链领域" >采购与供应链领域</option>
+        
+        <option value="金融风险领域" >金融风险领域</option>
+        
+      </select>
+      <button class="btn primary" type="submit">查询</button>
+      <a class="btn" href="models.html">重置</a>
+      <a class="btn" href="runs.html" style="margin-left:auto">运行记录</a>
+    </form>
+  </div>
+</div>
+
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-head">
+    <h3>财务领域</h3>
+    <span class="sub">8 个模型</span>
+  </div>
+  <div class="card-body">
+    <div class="grid g3">
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:13px;background:#fff">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:8px">
+          <b style="font-size:13.5px">过度负债</b>
+          <span class="badge green">启用</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">M01</span>
+        </div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.7;min-height:40px">负债扩张脱离实体价值创造，易陷借新还旧</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:9px 0">
+          <span class="chip"><i class="sd" style="background:var(--blue)"></i>5 条规则</span>
+          <span class="chip"><i class="sd" style="background:var(--purple)"></i>过度负债</span>
+          <span class="chip"><i class="sd" style="background:var(--orange)"></i>业务单元</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-3);margin-bottom:10px">
+          <span>运行 4 次</span>
+          <span>·</span>
+          <span>累计命中 50 户次</span>
+          
+          <span>·</span>
+          <span>最高分 85.0</span>
+          
+        </div>
+        <div style="display:flex;gap:6px">
+          <a class="btn sm primary" href="model-M01.html">配置与执行</a>
+          
+          <span class="demo-off">演示环境不可操作</span>
+          
+        </div>
+      </div>
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:13px;background:#fff">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:8px">
+          <b style="font-size:13.5px">虚假贸易</b>
+          <span class="badge green">启用</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">M02</span>
+        </div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.7;min-height:40px">虚构交易背景、伪造单据，资金循环空转</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:9px 0">
+          <span class="chip"><i class="sd" style="background:var(--blue)"></i>5 条规则</span>
+          <span class="chip"><i class="sd" style="background:var(--purple)"></i>虚假贸易</span>
+          <span class="chip"><i class="sd" style="background:var(--orange)"></i>关键环节</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-3);margin-bottom:10px">
+          <span>运行 2 次</span>
+          <span>·</span>
+          <span>累计命中 0 户次</span>
+          
+          <span>·</span>
+          <span>最高分 45.0</span>
+          
+        </div>
+        <div style="display:flex;gap:6px">
+          <a class="btn sm primary" href="models.html">配置与执行</a>
+          
+          <span class="demo-off">演示环境不可操作</span>
+          
+        </div>
+      </div>
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:13px;background:#fff">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:8px">
+          <b style="font-size:13.5px">融资性贸易</b>
+          <span class="badge green">启用</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">M03</span>
+        </div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.7;min-height:40px">以贸易之名行资金融通之实，缺乏真实货物流转</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:9px 0">
+          <span class="chip"><i class="sd" style="background:var(--blue)"></i>4 条规则</span>
+          <span class="chip"><i class="sd" style="background:var(--purple)"></i>虚假贸易</span>
+          <span class="chip"><i class="sd" style="background:var(--orange)"></i>关键环节</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-3);margin-bottom:10px">
+          <span>运行 2 次</span>
+          <span>·</span>
+          <span>累计命中 4 户次</span>
+          
+          <span>·</span>
+          <span>最高分 75.0</span>
+          
+        </div>
+        <div style="display:flex;gap:6px">
+          <a class="btn sm primary" href="models.html">配置与执行</a>
+          
+          <span class="demo-off">演示环境不可操作</span>
+          
+        </div>
+      </div>
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:13px;background:#fff">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:8px">
+          <b style="font-size:13.5px">捞偏门</b>
+          <span class="badge green">启用</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">M10</span>
+        </div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.7;min-height:40px">脱离主责主业，利用国有资源或政策漏洞套利</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:9px 0">
+          <span class="chip"><i class="sd" style="background:var(--blue)"></i>3 条规则</span>
+          <span class="chip"><i class="sd" style="background:var(--purple)"></i>捞偏门</span>
+          <span class="chip"><i class="sd" style="background:var(--orange)"></i>业务单元</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-3);margin-bottom:10px">
+          <span>运行 2 次</span>
+          <span>·</span>
+          <span>累计命中 0 户次</span>
+          
+          <span>·</span>
+          <span>最高分 35.0</span>
+          
+        </div>
+        <div style="display:flex;gap:6px">
+          <a class="btn sm primary" href="models.html">配置与执行</a>
+          
+          <span class="demo-off">演示环境不可操作</span>
+          
+        </div>
+      </div>
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:13px;background:#fff">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:8px">
+          <b style="font-size:13.5px">资产闲置</b>
+          <span class="badge green">启用</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">M12</span>
+        </div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.7;min-height:40px">土地厂房设备长期闲置，价值持续折损</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:9px 0">
+          <span class="chip"><i class="sd" style="background:var(--blue)"></i>3 条规则</span>
+          <span class="chip"><i class="sd" style="background:var(--purple)"></i>资产闲置</span>
+          <span class="chip"><i class="sd" style="background:var(--orange)"></i>业务单元</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-3);margin-bottom:10px">
+          <span>运行 2 次</span>
+          <span>·</span>
+          <span>累计命中 21 户次</span>
+          
+          <span>·</span>
+          <span>最高分 70.0</span>
+          
+        </div>
+        <div style="display:flex;gap:6px">
+          <a class="btn sm primary" href="models.html">配置与执行</a>
+          
+          <span class="demo-off">演示环境不可操作</span>
+          
+        </div>
+      </div>
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:13px;background:#fff">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:8px">
+          <b style="font-size:13.5px">资金空转</b>
+          <span class="badge green">启用</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">M18</span>
+        </div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.7;min-height:40px">资金在关联方之间循环流转，未产生真实经营成果</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:9px 0">
+          <span class="chip"><i class="sd" style="background:var(--blue)"></i>3 条规则</span>
+          <span class="chip"><i class="sd" style="background:var(--purple)"></i>虚假贸易</span>
+          <span class="chip"><i class="sd" style="background:var(--orange)"></i>业务单元</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-3);margin-bottom:10px">
+          <span>运行 2 次</span>
+          <span>·</span>
+          <span>累计命中 37 户次</span>
+          
+          <span>·</span>
+          <span>最高分 100.0</span>
+          
+        </div>
+        <div style="display:flex;gap:6px">
+          <a class="btn sm primary" href="models.html">配置与执行</a>
+          
+          <span class="demo-off">演示环境不可操作</span>
+          
+        </div>
+      </div>
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:13px;background:#fff">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:8px">
+          <b style="font-size:13.5px">违规公款消费</b>
+          <span class="badge green">启用</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">M20</span>
+        </div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.7;min-height:40px">以业务招待、会议费等名义列支个人消费</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:9px 0">
+          <span class="chip"><i class="sd" style="background:var(--blue)"></i>3 条规则</span>
+          <span class="chip"><i class="sd" style="background:var(--purple)"></i>薪酬乱象</span>
+          <span class="chip"><i class="sd" style="background:var(--orange)"></i>业务单元</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-3);margin-bottom:10px">
+          <span>运行 2 次</span>
+          <span>·</span>
+          <span>累计命中 25 户次</span>
+          
+          <span>·</span>
+          <span>最高分 100.0</span>
+          
+        </div>
+        <div style="display:flex;gap:6px">
+          <a class="btn sm primary" href="models.html">配置与执行</a>
+          
+          <span class="demo-off">演示环境不可操作</span>
+          
+        </div>
+      </div>
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:13px;background:#fff">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:8px">
+          <b style="font-size:13.5px">两金占用</b>
+          <span class="badge green">启用</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">M22</span>
+        </div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.7;min-height:40px">应收账款与存货占用资金过高，周转效率下降</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:9px 0">
+          <span class="chip"><i class="sd" style="background:var(--blue)"></i>3 条规则</span>
+          <span class="chip"><i class="sd" style="background:var(--purple)"></i>资产闲置</span>
+          <span class="chip"><i class="sd" style="background:var(--orange)"></i>业务单元</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-3);margin-bottom:10px">
+          <span>运行 2 次</span>
+          <span>·</span>
+          <span>累计命中 0 户次</span>
+          
+          <span>·</span>
+          <span>最高分 35.0</span>
+          
+        </div>
+        <div style="display:flex;gap:6px">
+          <a class="btn sm primary" href="models.html">配置与执行</a>
+          
+          <span class="demo-off">演示环境不可操作</span>
+          
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-head">
+    <h3>投资领域</h3>
+    <span class="sub">4 个模型</span>
+  </div>
+  <div class="card-body">
+    <div class="grid g3">
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:13px;background:#fff">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:8px">
+          <b style="font-size:13.5px">无关多元</b>
+          <span class="badge green">启用</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">M04</span>
+        </div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.7;min-height:40px">脱离主业盲目多元化，资源分散、管理失控</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:9px 0">
+          <span class="chip"><i class="sd" style="background:var(--blue)"></i>4 条规则</span>
+          <span class="chip"><i class="sd" style="background:var(--purple)"></i>无关多元</span>
+          <span class="chip"><i class="sd" style="background:var(--orange)"></i>底层资产</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-3);margin-bottom:10px">
+          <span>运行 2 次</span>
+          <span>·</span>
+          <span>累计命中 17 户次</span>
+          
+          <span>·</span>
+          <span>最高分 70.0</span>
+          
+        </div>
+        <div style="display:flex;gap:6px">
+          <a class="btn sm primary" href="models.html">配置与执行</a>
+          
+          <span class="demo-off">演示环境不可操作</span>
+          
+        </div>
+      </div>
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:13px;background:#fff">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:8px">
+          <b style="font-size:13.5px">控股不控权</b>
+          <span class="badge green">启用</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">M06</span>
+        </div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.7;min-height:40px">股权上控股但未有效行使控制权，治理失效</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:9px 0">
+          <span class="chip"><i class="sd" style="background:var(--blue)"></i>3 条规则</span>
+          <span class="chip"><i class="sd" style="background:var(--purple)"></i>控股不控权</span>
+          <span class="chip"><i class="sd" style="background:var(--orange)"></i>底层资产</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-3);margin-bottom:10px">
+          <span>运行 2 次</span>
+          <span>·</span>
+          <span>累计命中 11 户次</span>
+          
+          <span>·</span>
+          <span>最高分 50.0</span>
+          
+        </div>
+        <div style="display:flex;gap:6px">
+          <a class="btn sm primary" href="models.html">配置与执行</a>
+          
+          <span class="demo-off">演示环境不可操作</span>
+          
+        </div>
+      </div>
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:13px;background:#fff">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:8px">
+          <b style="font-size:13.5px">虚假控股</b>
+          <span class="badge green">启用</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">M07</span>
+        </div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.7;min-height:40px">以代持或名股实债形式实现账面控股，实际控制权在外</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:9px 0">
+          <span class="chip"><i class="sd" style="background:var(--blue)"></i>3 条规则</span>
+          <span class="chip"><i class="sd" style="background:var(--purple)"></i>控股不控权</span>
+          <span class="chip"><i class="sd" style="background:var(--orange)"></i>底层资产</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-3);margin-bottom:10px">
+          <span>运行 2 次</span>
+          <span>·</span>
+          <span>累计命中 8 户次</span>
+          
+          <span>·</span>
+          <span>最高分 60.0</span>
+          
+        </div>
+        <div style="display:flex;gap:6px">
+          <a class="btn sm primary" href="models.html">配置与执行</a>
+          
+          <span class="demo-off">演示环境不可操作</span>
+          
+        </div>
+      </div>
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:13px;background:#fff">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:8px">
+          <b style="font-size:13.5px">非主业投资</b>
+          <span class="badge green">启用</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">M23</span>
+        </div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.7;min-height:40px">投资方向偏离主责主业，形成低效无效资产</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:9px 0">
+          <span class="chip"><i class="sd" style="background:var(--blue)"></i>3 条规则</span>
+          <span class="chip"><i class="sd" style="background:var(--purple)"></i>无关多元</span>
+          <span class="chip"><i class="sd" style="background:var(--orange)"></i>底层资产</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-3);margin-bottom:10px">
+          <span>运行 2 次</span>
+          <span>·</span>
+          <span>累计命中 44 户次</span>
+          
+          <span>·</span>
+          <span>最高分 70.0</span>
+          
+        </div>
+        <div style="display:flex;gap:6px">
+          <a class="btn sm primary" href="models.html">配置与执行</a>
+          
+          <span class="demo-off">演示环境不可操作</span>
+          
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-head">
+    <h3>产权领域</h3>
+    <span class="sub">2 个模型</span>
+  </div>
+  <div class="card-body">
+    <div class="grid g3">
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:13px;background:#fff">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:8px">
+          <b style="font-size:13.5px">多层架构</b>
+          <span class="badge green">启用</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">M05</span>
+        </div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.7;min-height:40px">多级子公司与交叉持股拉长链条、隐藏风险</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:9px 0">
+          <span class="chip"><i class="sd" style="background:var(--blue)"></i>3 条规则</span>
+          <span class="chip"><i class="sd" style="background:var(--purple)"></i>多层架构</span>
+          <span class="chip"><i class="sd" style="background:var(--orange)"></i>底层资产</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-3);margin-bottom:10px">
+          <span>运行 2 次</span>
+          <span>·</span>
+          <span>累计命中 0 户次</span>
+          
+          <span>·</span>
+          <span>最高分 40.0</span>
+          
+        </div>
+        <div style="display:flex;gap:6px">
+          <a class="btn sm primary" href="models.html">配置与执行</a>
+          
+          <span class="demo-off">演示环境不可操作</span>
+          
+        </div>
+      </div>
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:13px;background:#fff">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:8px">
+          <b style="font-size:13.5px">违规挂靠</b>
+          <span class="badge green">启用</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">M17</span>
+        </div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.7;min-height:40px">假冒国企名义开展经营，损害国有品牌与信用</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:9px 0">
+          <span class="chip"><i class="sd" style="background:var(--blue)"></i>2 条规则</span>
+          <span class="chip"><i class="sd" style="background:var(--purple)"></i>违规挂靠</span>
+          <span class="chip"><i class="sd" style="background:var(--orange)"></i>底层资产</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-3);margin-bottom:10px">
+          <span>运行 2 次</span>
+          <span>·</span>
+          <span>累计命中 0 户次</span>
+          
+        </div>
+        <div style="display:flex;gap:6px">
+          <a class="btn sm primary" href="models.html">配置与执行</a>
+          
+          <span class="demo-off">演示环境不可操作</span>
+          
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-head">
+    <h3>薪酬分配领域</h3>
+    <span class="sub">1 个模型</span>
+  </div>
+  <div class="card-body">
+    <div class="grid g3">
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:13px;background:#fff">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:8px">
+          <b style="font-size:13.5px">薪酬乱象</b>
+          <span class="badge green">启用</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">M08</span>
+        </div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.7;min-height:40px">薪酬分配制度执行偏差、分配不公</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:9px 0">
+          <span class="chip"><i class="sd" style="background:var(--blue)"></i>3 条规则</span>
+          <span class="chip"><i class="sd" style="background:var(--purple)"></i>薪酬乱象</span>
+          <span class="chip"><i class="sd" style="background:var(--orange)"></i>业务单元</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-3);margin-bottom:10px">
+          <span>运行 2 次</span>
+          <span>·</span>
+          <span>累计命中 1 户次</span>
+          
+          <span>·</span>
+          <span>最高分 65.0</span>
+          
+        </div>
+        <div style="display:flex;gap:6px">
+          <a class="btn sm primary" href="models.html">配置与执行</a>
+          
+          <span class="demo-off">演示环境不可操作</span>
+          
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-head">
+    <h3>金融风险领域</h3>
+    <span class="sub">2 个模型</span>
+  </div>
+  <div class="card-body">
+    <div class="grid g3">
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:13px;background:#fff">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:8px">
+          <b style="font-size:13.5px">财务金融风险</b>
+          <span class="badge green">启用</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">M09</span>
+        </div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.7;min-height:40px">负债结构、流动性与投资决策引发的损失</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:9px 0">
+          <span class="chip"><i class="sd" style="background:var(--blue)"></i>4 条规则</span>
+          <span class="chip"><i class="sd" style="background:var(--purple)"></i>财务金融风险</span>
+          <span class="chip"><i class="sd" style="background:var(--orange)"></i>底层资产</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-3);margin-bottom:10px">
+          <span>运行 2 次</span>
+          <span>·</span>
+          <span>累计命中 3 户次</span>
+          
+          <span>·</span>
+          <span>最高分 75.0</span>
+          
+        </div>
+        <div style="display:flex;gap:6px">
+          <a class="btn sm primary" href="models.html">配置与执行</a>
+          
+          <span class="demo-off">演示环境不可操作</span>
+          
+        </div>
+      </div>
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:13px;background:#fff">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:8px">
+          <b style="font-size:13.5px">担保风险</b>
+          <span class="badge green">启用</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">M21</span>
+        </div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.7;min-height:40px">对外担保规模过大或形成互保链，或有负债失控</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:9px 0">
+          <span class="chip"><i class="sd" style="background:var(--blue)"></i>3 条规则</span>
+          <span class="chip"><i class="sd" style="background:var(--purple)"></i>财务金融风险</span>
+          <span class="chip"><i class="sd" style="background:var(--orange)"></i>关键环节</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-3);margin-bottom:10px">
+          <span>运行 2 次</span>
+          <span>·</span>
+          <span>累计命中 0 户次</span>
+          
+          <span>·</span>
+          <span>最高分 35.0</span>
+          
+        </div>
+        <div style="display:flex;gap:6px">
+          <a class="btn sm primary" href="models.html">配置与执行</a>
+          
+          <span class="demo-off">演示环境不可操作</span>
+          
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-head">
+    <h3>采购与供应链领域</h3>
+    <span class="sub">3 个模型</span>
+  </div>
+  <div class="card-body">
+    <div class="grid g3">
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:13px;background:#fff">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:8px">
+          <b style="font-size:13.5px">靠企吃企</b>
+          <span class="badge green">启用</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">M11</span>
+        </div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.7;min-height:40px">利用职权通过侵占、关联交易蚕食国有资产</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:9px 0">
+          <span class="chip"><i class="sd" style="background:var(--blue)"></i>3 条规则</span>
+          <span class="chip"><i class="sd" style="background:var(--purple)"></i>靠企吃企</span>
+          <span class="chip"><i class="sd" style="background:var(--orange)"></i>关键环节</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-3);margin-bottom:10px">
+          <span>运行 2 次</span>
+          <span>·</span>
+          <span>累计命中 25 户次</span>
+          
+          <span>·</span>
+          <span>最高分 100.0</span>
+          
+        </div>
+        <div style="display:flex;gap:6px">
+          <a class="btn sm primary" href="models.html">配置与执行</a>
+          
+          <span class="demo-off">演示环境不可操作</span>
+          
+        </div>
+      </div>
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:13px;background:#fff">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:8px">
+          <b style="font-size:13.5px">围标串标</b>
+          <span class="badge green">启用</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">M14</span>
+        </div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.7;min-height:40px">投标人之间存在关联关系或轮流中标，扰乱招标秩序</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:9px 0">
+          <span class="chip"><i class="sd" style="background:var(--blue)"></i>3 条规则</span>
+          <span class="chip"><i class="sd" style="background:var(--purple)"></i>虚假投标</span>
+          <span class="chip"><i class="sd" style="background:var(--orange)"></i>关键环节</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-3);margin-bottom:10px">
+          <span>运行 2 次</span>
+          <span>·</span>
+          <span>累计命中 23 户次</span>
+          
+          <span>·</span>
+          <span>最高分 65.0</span>
+          
+        </div>
+        <div style="display:flex;gap:6px">
+          <a class="btn sm primary" href="models.html">配置与执行</a>
+          
+          <span class="demo-off">演示环境不可操作</span>
+          
+        </div>
+      </div>
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:13px;background:#fff">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:8px">
+          <b style="font-size:13.5px">采购价格异常</b>
+          <span class="badge green">启用</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">M24</span>
+        </div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.7;min-height:40px">采购单价明显高于市场价，存在利益输送嫌疑</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:9px 0">
+          <span class="chip"><i class="sd" style="background:var(--blue)"></i>3 条规则</span>
+          <span class="chip"><i class="sd" style="background:var(--purple)"></i>靠企吃企</span>
+          <span class="chip"><i class="sd" style="background:var(--orange)"></i>关键环节</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-3);margin-bottom:10px">
+          <span>运行 2 次</span>
+          <span>·</span>
+          <span>累计命中 25 户次</span>
+          
+          <span>·</span>
+          <span>最高分 100.0</span>
+          
+        </div>
+        <div style="display:flex;gap:6px">
+          <a class="btn sm primary" href="models.html">配置与执行</a>
+          
+          <span class="demo-off">演示环境不可操作</span>
+          
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-head">
+    <h3>境外经营领域</h3>
+    <span class="sub">1 个模型</span>
+  </div>
+  <div class="card-body">
+    <div class="grid g3">
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:13px;background:#fff">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:8px">
+          <b style="font-size:13.5px">境外风险</b>
+          <span class="badge green">启用</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">M13</span>
+        </div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.7;min-height:40px">绕开审批、虚构背景，境外资产脱离监管</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:9px 0">
+          <span class="chip"><i class="sd" style="background:var(--blue)"></i>3 条规则</span>
+          <span class="chip"><i class="sd" style="background:var(--purple)"></i>境外风险</span>
+          <span class="chip"><i class="sd" style="background:var(--orange)"></i>底层资产</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-3);margin-bottom:10px">
+          <span>运行 2 次</span>
+          <span>·</span>
+          <span>累计命中 1 户次</span>
+          
+          <span>·</span>
+          <span>最高分 60.0</span>
+          
+        </div>
+        <div style="display:flex;gap:6px">
+          <a class="btn sm primary" href="models.html">配置与执行</a>
+          
+          <span class="demo-off">演示环境不可操作</span>
+          
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-head">
+    <h3>会计领域</h3>
+    <span class="sub">4 个模型</span>
+  </div>
+  <div class="card-body">
+    <div class="grid g3">
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:13px;background:#fff">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:8px">
+          <b style="font-size:13.5px">虚开发票</b>
+          <span class="badge green">启用</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">M15</span>
+        </div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.7;min-height:40px">发票开具与实际业务不符，调节收入或虚增成本</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:9px 0">
+          <span class="chip"><i class="sd" style="background:var(--blue)"></i>3 条规则</span>
+          <span class="chip"><i class="sd" style="background:var(--purple)"></i>经营业绩造假</span>
+          <span class="chip"><i class="sd" style="background:var(--orange)"></i>业务单元</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-3);margin-bottom:10px">
+          <span>运行 2 次</span>
+          <span>·</span>
+          <span>累计命中 22 户次</span>
+          
+          <span>·</span>
+          <span>最高分 60.0</span>
+          
+        </div>
+        <div style="display:flex;gap:6px">
+          <a class="btn sm primary" href="models.html">配置与执行</a>
+          
+          <span class="demo-off">演示环境不可操作</span>
+          
+        </div>
+      </div>
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:13px;background:#fff">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:8px">
+          <b style="font-size:13.5px">经营业绩造假</b>
+          <span class="badge green">启用</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">M16</span>
+        </div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.7;min-height:40px">通过提前确认收入、递延成本等方式调节业绩</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:9px 0">
+          <span class="chip"><i class="sd" style="background:var(--blue)"></i>3 条规则</span>
+          <span class="chip"><i class="sd" style="background:var(--purple)"></i>经营业绩造假</span>
+          <span class="chip"><i class="sd" style="background:var(--orange)"></i>业务单元</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-3);margin-bottom:10px">
+          <span>运行 2 次</span>
+          <span>·</span>
+          <span>累计命中 52 户次</span>
+          
+          <span>·</span>
+          <span>最高分 100.0</span>
+          
+        </div>
+        <div style="display:flex;gap:6px">
+          <a class="btn sm primary" href="models.html">配置与执行</a>
+          
+          <span class="demo-off">演示环境不可操作</span>
+          
+        </div>
+      </div>
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:13px;background:#fff">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:8px">
+          <b style="font-size:13.5px">永续债名股实债</b>
+          <span class="badge green">启用</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">M19</span>
+        </div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.7;min-height:40px">以永续债计入权益掩盖债务实质，虚降杠杆</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:9px 0">
+          <span class="chip"><i class="sd" style="background:var(--blue)"></i>3 条规则</span>
+          <span class="chip"><i class="sd" style="background:var(--purple)"></i>财务金融风险</span>
+          <span class="chip"><i class="sd" style="background:var(--orange)"></i>业务单元</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-3);margin-bottom:10px">
+          <span>运行 2 次</span>
+          <span>·</span>
+          <span>累计命中 22 户次</span>
+          
+          <span>·</span>
+          <span>最高分 65.0</span>
+          
+        </div>
+        <div style="display:flex;gap:6px">
+          <a class="btn sm primary" href="models.html">配置与执行</a>
+          
+          <span class="demo-off">演示环境不可操作</span>
+          
+        </div>
+      </div>
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:13px;background:#fff">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:8px">
+          <b style="font-size:13.5px">收入成本不匹配</b>
+          <span class="badge green">启用</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">M26</span>
+        </div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.7;min-height:40px">收入与成本配比失衡，毛利率显著偏离行业水平</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:9px 0">
+          <span class="chip"><i class="sd" style="background:var(--blue)"></i>3 条规则</span>
+          <span class="chip"><i class="sd" style="background:var(--purple)"></i>经营业绩造假</span>
+          <span class="chip"><i class="sd" style="background:var(--orange)"></i>业务单元</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-3);margin-bottom:10px">
+          <span>运行 2 次</span>
+          <span>·</span>
+          <span>累计命中 19 户次</span>
+          
+          <span>·</span>
+          <span>最高分 70.0</span>
+          
+        </div>
+        <div style="display:flex;gap:6px">
+          <a class="btn sm primary" href="models.html">配置与执行</a>
+          
+          <span class="demo-off">演示环境不可操作</span>
+          
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-head">
+    <h3>合同管理领域</h3>
+    <span class="sub">1 个模型</span>
+  </div>
+  <div class="card-body">
+    <div class="grid g3">
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:13px;background:#fff">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:8px">
+          <b style="font-size:13.5px">合同履约异常</b>
+          <span class="badge green">启用</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">M25</span>
+        </div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.7;min-height:40px">合同签订后长期不履约或频繁变更，实质为空转</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:9px 0">
+          <span class="chip"><i class="sd" style="background:var(--blue)"></i>3 条规则</span>
+          <span class="chip"><i class="sd" style="background:var(--purple)"></i>虚假贸易</span>
+          <span class="chip"><i class="sd" style="background:var(--orange)"></i>关键环节</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--text-3);margin-bottom:10px">
+          <span>运行 2 次</span>
+          <span>·</span>
+          <span>累计命中 7 户次</span>
+          
+          <span>·</span>
+          <span>最高分 60.0</span>
+          
+        </div>
+        <div style="display:flex;gap:6px">
+          <a class="btn sm primary" href="models.html">配置与执行</a>
+          
+          <span class="demo-off">演示环境不可操作</span>
+          
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+
+
+
+    </div>
+  </div>
+</div>
+<script src="static/js/app.js"></script>
+
+</body>
+</html>

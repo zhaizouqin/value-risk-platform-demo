@@ -1,0 +1,838 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>价值评估 · 国有企业价值管理风控模型平台</title>
+  <link rel="stylesheet" href="static/css/app.css">
+
+    <style>
+      .notion-demo{position:sticky;top:0;z-index:99;padding:9px 16px;font-size:13px;
+        background:#eff6ff;color:#1e40af;border-bottom:1px solid #bfdbfe;text-align:center}
+      .demo-off{display:inline-block;padding:4px 10px;font-size:12px;color:#94a3b8;
+        background:#f1f5f9;border-radius:4px;border:1px dashed #cbd5e1}
+    </style>
+    </head>
+<body><div class="notion-demo">演示模式：本站在线展示的是预置数据的静态快照，模型执行、预警处置、配置修改等写操作已关闭。</div>
+
+
+
+
+  
+
+
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-name">国有企业价值管理<br>风控模型平台</div>
+      <div class="brand-sub">V1.0 · VALUE RISK MODEL</div>
+    </div>
+    <nav class="nav">
+      
+      
+        
+        
+        
+          <div class="nav-group">总览</div>
+          
+            <a href="index.html" class="" title="风险驾驶舱">
+              <i class="dot"></i><span>风险驾驶舱</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">监管对象</div>
+          
+            <a href="enterprises.html" class="" title="企业档案">
+              <i class="dot"></i><span>企业档案</span>
+            </a>
+          
+            <a href="equity.html" class="" title="股权穿透">
+              <i class="dot"></i><span>股权穿透</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">口径与模型</div>
+          
+            <a href="indicators.html" class="" title="价值指标">
+              <i class="dot"></i><span>价值指标</span>
+            </a>
+          
+            <a href="models.html" class="" title="风控模型">
+              <i class="dot"></i><span>风控模型</span>
+            </a>
+          
+            <a href="runs.html" class="" title="模型测算">
+              <i class="dot"></i><span>模型测算</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">预警与处置</div>
+          
+            <a href="alerts.html" class="" title="预警管理">
+              <i class="dot"></i><span>预警管理</span>
+            </a>
+          
+            <a href="disposals.html" class="" title="处置闭环">
+              <i class="dot"></i><span>处置闭环</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">评价与报告</div>
+          
+            <a href="value.html" class="on" title="价值评估">
+              <i class="dot"></i><span>价值评估</span>
+            </a>
+          
+            <a href="reports.html" class="" title="报告中心">
+              <i class="dot"></i><span>报告中心</span>
+            </a>
+          
+            <a href="maturity.html" class="" title="成熟度评价">
+              <i class="dot"></i><span>成熟度评价</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">数据底座</div>
+          
+            <a href="themes.html" class="" title="数据主题">
+              <i class="dot"></i><span>数据主题</span>
+            </a>
+          
+            <a href="knowledge.html" class="" title="制度知识库">
+              <i class="dot"></i><span>制度知识库</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">系统</div>
+          
+            <a href="system-users.html" class="" title="系统管理">
+              <i class="dot"></i><span>系统管理</span>
+            </a>
+          
+        
+      
+    </nav>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="page-title">价值评估</div>
+      <div class="spacer"></div>
+      <div class="meta">报告期 2025-09</div>
+      <div class="user">
+        <div class="avatar">系</div>
+        <div>
+          <div>系统管理员</div>
+          <div style="font-size:11px;color:var(--text-3)">
+            系统管理员
+          </div>
+        </div>
+        <a href="system-profile.html" style="margin-left:6px">个人中心</a>
+        <a href="index.html" style="color:var(--text-3);margin-left:4px">退出</a>
+      </div>
+    </div>
+    <div class="content">
+      
+<div class="card" style="margin-bottom:14px">
+  <div class="card-body" style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
+    <form class="form-row" method="get" data-autosubmit>
+      <label style="font-size:12px;color:var(--text-2)">报告期</label>
+      <select class="input" name="period" style="width:120px">
+        <option value="2024-06" >2024-06</option><option value="2024-09" >2024-09</option><option value="2024-12" >2024-12</option><option value="2025-03" >2025-03</option><option value="2025-06" >2025-06</option><option value="2025-09" selected>2025-09</option>
+      </select>
+    </form>
+    <div class="spacer" style="flex:1"></div>
+    <span class="chip"><i class="sd" style="background:var(--blue)"></i>评价方法：六维加权</span>
+    <span class="chip"><i class="sd" style="background:var(--purple)"></i>权重：偿债 22% / 盈利 22% / 价值创造 20%</span>
+    <a class="btn" href="reports.html">生成价值分析报告</a>
+  </div>
+</div>
+
+<div class="grid g3" style="margin-bottom:14px">
+  <div class="card">
+    <div class="card-head"><h3>得分区间分布</h3><span class="sub">2025-09</span></div>
+    <div class="card-body">
+      
+      <div class="cols" style="height:170px">
+        
+        <div class="col">
+          <div class="v">0</div>
+          <i style="height:0.0%"></i>
+          <div class="lab">0—20</div>
+        </div>
+        
+        <div class="col">
+          <div class="v">0</div>
+          <i style="height:0.0%"></i>
+          <div class="lab">20—30</div>
+        </div>
+        
+        <div class="col">
+          <div class="v">0</div>
+          <i style="height:0.0%"></i>
+          <div class="lab">30—40</div>
+        </div>
+        
+        <div class="col">
+          <div class="v">44</div>
+          <i style="height:100.0%"></i>
+          <div class="lab">40—50</div>
+        </div>
+        
+        <div class="col">
+          <div class="v">16</div>
+          <i style="height:36.4%"></i>
+          <div class="lab">50—60</div>
+        </div>
+        
+        <div class="col">
+          <div class="v">7</div>
+          <i style="height:15.9%"></i>
+          <div class="lab">60—70</div>
+        </div>
+        
+        <div class="col">
+          <div class="v">0</div>
+          <i style="height:0.0%"></i>
+          <div class="lab">70—80</div>
+        </div>
+        
+        <div class="col">
+          <div class="v">0</div>
+          <i style="height:0.0%"></i>
+          <div class="lab">80 以上</div>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>维度平均取值</h3><span class="sub">全集团口径</span></div>
+    <div class="card-body">
+      
+      
+      <div class="hbar">
+        <div class="name">价值创造</div>
+        <div class="track"><i style="width:13.3%"></i></div>
+        <div class="val">-669.2</div>
+      </div>
+      
+      <div class="hbar">
+        <div class="name">偿债能力</div>
+        <div class="track"><i style="width:0.5%"></i></div>
+        <div class="val">24.3</div>
+      </div>
+      
+      <div class="hbar">
+        <div class="name">创新驱动</div>
+        <div class="track"><i style="width:0.1%"></i></div>
+        <div class="val">3.0</div>
+      </div>
+      
+      <div class="hbar">
+        <div class="name">合规风控</div>
+        <div class="track"><i style="width:0.3%"></i></div>
+        <div class="val">15.8</div>
+      </div>
+      
+      <div class="hbar">
+        <div class="name">成长潜力</div>
+        <div class="track"><i style="width:0.7%"></i></div>
+        <div class="val">33.1</div>
+      </div>
+      
+      <div class="hbar">
+        <div class="name">盈利能力</div>
+        <div class="track"><i style="width:0.4%"></i></div>
+        <div class="val">20.5</div>
+      </div>
+      
+      <div class="hbar">
+        <div class="name">盈利质量</div>
+        <div class="track"><i style="width:0.1%"></i></div>
+        <div class="val">-5.0</div>
+      </div>
+      
+      <div class="hbar">
+        <div class="name">经营效益</div>
+        <div class="track"><i style="width:66.6%"></i></div>
+        <div class="val">3,349.9</div>
+      </div>
+      
+      <div class="hbar">
+        <div class="name">营运效率</div>
+        <div class="track"><i style="width:0.2%"></i></div>
+        <div class="val">9.6</div>
+      </div>
+      
+      <div class="hbar">
+        <div class="name">规模实力</div>
+        <div class="track"><i style="width:100.0%"></i></div>
+        <div class="val">5,033.0</div>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>环比改善</h3><span class="sub">价值得分提升最快</span></div>
+    <div class="card-body tight">
+      <table class="tbl compact">
+        <thead><tr><th>企业</th><th class="num">本期</th><th class="num">变动</th></tr></thead>
+        <tbody>
+          
+          <tr>
+            <td><a href="value.html">燃气销售第四层投资平台有…</a></td>
+            <td class="num">55.54</td>
+            <td class="num"><span style="color:var(--green)">+7.49</span></td>
+          </tr>
+          
+          <tr>
+            <td><a href="value.html">示范重工机械有限公司</a></td>
+            <td class="num">48.64</td>
+            <td class="num"><span style="color:var(--green)">+5.77</span></td>
+          </tr>
+          
+          <tr>
+            <td><a href="value.html">示范信息科技有限公司</a></td>
+            <td class="num">50.89</td>
+            <td class="num"><span style="color:var(--green)">+5.47</span></td>
+          </tr>
+          
+          <tr>
+            <td><a href="value.html">重工机械第五层投资平台有…</a></td>
+            <td class="num">48.98</td>
+            <td class="num"><span style="color:var(--green)">+5.17</span></td>
+          </tr>
+          
+          <tr>
+            <td><a href="value.html">重工机械第二层投资平台有…</a></td>
+            <td class="num">52.47</td>
+            <td class="num"><span style="color:var(--green)">+4.81</span></td>
+          </tr>
+          
+        </tbody>
+      </table>
+      <div style="padding:10px 12px;border-top:1px solid var(--border)">
+        <div style="font-size:11.5px;color:var(--text-3);margin-bottom:6px">环比下降</div>
+        
+        <div style="display:flex;justify-content:space-between;font-size:12px;padding:3px 0">
+          <a href="value.html">示范化工贸易有限公司</a>
+          <span style="color:var(--red)">-14.73</span>
+        </div>
+        
+        <div style="display:flex;justify-content:space-between;font-size:12px;padding:3px 0">
+          <a href="value.html">示范燃气销售有限公司</a>
+          <span style="color:var(--red)">-12.94</span>
+        </div>
+        
+        <div style="display:flex;justify-content:space-between;font-size:12px;padding:3px 0">
+          <a href="value.html">新能源投资第五层投资平台…</a>
+          <span style="color:var(--red)">-11.87</span>
+        </div>
+        
+        <div style="display:flex;justify-content:space-between;font-size:12px;padding:3px 0">
+          <a href="value.html">示范商业运营有限公司</a>
+          <span style="color:var(--red)">-9.72</span>
+        </div>
+        
+        <div style="display:flex;justify-content:space-between;font-size:12px;padding:3px 0">
+          <a href="value.html">示范智慧物流有限公司</a>
+          <span style="color:var(--red)">-9.2</span>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="grid" style="grid-template-columns:1.45fr 1fr">
+  <div class="card">
+    <div class="card-head">
+      <h3>价值得分排行</h3>
+      <span class="sub">前 20 位，点击进入评估详情</span>
+    </div>
+    <div class="card-body tight">
+      <table class="tbl">
+        <thead>
+          <tr><th style="width:44px">排名</th><th>企业</th><th>行业</th><th class="num">资产负债率</th><th class="num">价值得分</th><th class="num">环比</th><th>等级</th><th></th></tr>
+        </thead>
+        <tbody>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">
+              <b style="color:var(--blue)">1</b>
+            </td>
+            <td><a href="value.html">示范建筑安装有限公司</a></td>
+            <td><span class="badge gray">建筑施工</span></td>
+            <td class="num">81.93%</td>
+            <td class="num"><b style="font-size:13.5px">64.92</b></td>
+            <td class="num">
+              <span style="color:var(--green)">+0.29</span>
+              
+            </td>
+            <td><span class="badge red">重大风险</span></td>
+            <td><a class="btn sm" href="value.html">评估</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">
+              <b style="color:var(--blue)">2</b>
+            </td>
+            <td><a href="value.html">示范工程服务有限公司</a></td>
+            <td><span class="badge gray">建筑施工</span></td>
+            <td class="num">64.84%</td>
+            <td class="num"><b style="font-size:13.5px">64.7</b></td>
+            <td class="num">
+              <span style="color:var(--green)">+1.79</span>
+              
+            </td>
+            <td><span class="badge orange">较大风险</span></td>
+            <td><a class="btn sm" href="value.html">评估</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">
+              <b style="color:var(--blue)">3</b>
+            </td>
+            <td><a href="value.html">示范金属制品有限公司</a></td>
+            <td><span class="badge gray">材料冶金</span></td>
+            <td class="num">78.54%</td>
+            <td class="num"><b style="font-size:13.5px">64.68</b></td>
+            <td class="num">
+              <span style="color:var(--green)">+2.46</span>
+              
+            </td>
+            <td><span class="badge red">重大风险</span></td>
+            <td><a class="btn sm" href="value.html">评估</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">
+              4
+            </td>
+            <td><a href="value.html">示范新材料科技有限公司</a></td>
+            <td><span class="badge gray">石油化工</span></td>
+            <td class="num">45.19%</td>
+            <td class="num"><b style="font-size:13.5px">63.11</b></td>
+            <td class="num">
+              <span style="color:var(--green)">+2.16</span>
+              
+            </td>
+            <td><span class="badge orange">较大风险</span></td>
+            <td><a class="btn sm" href="value.html">评估</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">
+              5
+            </td>
+            <td><a href="value.html">燃气销售第二层投资平台有限公司</a></td>
+            <td><span class="badge gray">能源电力</span></td>
+            <td class="num">80.53%</td>
+            <td class="num"><b style="font-size:13.5px">61.26</b></td>
+            <td class="num">
+              <span style="color:var(--red)">-4.85</span>
+              
+            </td>
+            <td><span class="badge red">重大风险</span></td>
+            <td><a class="btn sm" href="value.html">评估</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">
+              6
+            </td>
+            <td><a href="value.html">示范水务集团有限公司</a></td>
+            <td><span class="badge gray">环保水务</span></td>
+            <td class="num">62.45%</td>
+            <td class="num"><b style="font-size:13.5px">60.91</b></td>
+            <td class="num">
+              <span style="color:var(--green)">+2.58</span>
+              
+            </td>
+            <td><span class="badge red">重大风险</span></td>
+            <td><a class="btn sm" href="value.html">评估</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">
+              7
+            </td>
+            <td><a href="value.html">示范建设投资有限公司</a></td>
+            <td><span class="badge gray">建筑施工</span></td>
+            <td class="num">59.09%</td>
+            <td class="num"><b style="font-size:13.5px">60.88</b></td>
+            <td class="num">
+              <span style="color:var(--green)">+0.86</span>
+              
+            </td>
+            <td><span class="badge red">重大风险</span></td>
+            <td><a class="btn sm" href="value.html">评估</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">
+              8
+            </td>
+            <td><a href="value.html">新能源投资第六层投资平台有限公司</a></td>
+            <td><span class="badge gray">能源电力</span></td>
+            <td class="num">64.22%</td>
+            <td class="num"><b style="font-size:13.5px">57.4</b></td>
+            <td class="num">
+              <span style="color:var(--red)">-3.13</span>
+              
+            </td>
+            <td><span class="badge yellow">一般风险</span></td>
+            <td><a class="btn sm" href="value.html">评估</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">
+              9
+            </td>
+            <td><a href="value.html">电力开发第四层投资平台有限公司</a></td>
+            <td><span class="badge gray">能源电力</span></td>
+            <td class="num">57.86%</td>
+            <td class="num"><b style="font-size:13.5px">56.98</b></td>
+            <td class="num">
+              <span style="color:var(--red)">-4.28</span>
+              
+            </td>
+            <td><span class="badge red">重大风险</span></td>
+            <td><a class="btn sm" href="value.html">评估</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">
+              10
+            </td>
+            <td><a href="value.html">示范文化传媒有限公司</a></td>
+            <td><span class="badge gray">文化旅游</span></td>
+            <td class="num">42.27%</td>
+            <td class="num"><b style="font-size:13.5px">56.91</b></td>
+            <td class="num">
+              <span style="color:var(--green)">+2.82</span>
+              
+            </td>
+            <td><span class="badge yellow">一般风险</span></td>
+            <td><a class="btn sm" href="value.html">评估</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">
+              11
+            </td>
+            <td><a href="value.html">示范国际工程有限公司</a></td>
+            <td><span class="badge gray">建筑施工</span></td>
+            <td class="num">80.05%</td>
+            <td class="num"><b style="font-size:13.5px">56.55</b></td>
+            <td class="num">
+              <span style="color:var(--green)">+3.21</span>
+              
+            </td>
+            <td><span class="badge orange">较大风险</span></td>
+            <td><a class="btn sm" href="value.html">评估</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">
+              12
+            </td>
+            <td><a href="value.html">重工机械第三层投资平台有限公司</a></td>
+            <td><span class="badge gray">建筑施工</span></td>
+            <td class="num">59.04%</td>
+            <td class="num"><b style="font-size:13.5px">55.83</b></td>
+            <td class="num">
+              <span style="color:var(--red)">-5.26</span>
+              
+            </td>
+            <td><span class="badge yellow">一般风险</span></td>
+            <td><a class="btn sm" href="value.html">评估</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">
+              13
+            </td>
+            <td><a href="value.html">燃气销售第四层投资平台有限公司</a></td>
+            <td><span class="badge gray">能源电力</span></td>
+            <td class="num">58.59%</td>
+            <td class="num"><b style="font-size:13.5px">55.54</b></td>
+            <td class="num">
+              <span style="color:var(--green)">+7.49</span>
+              
+            </td>
+            <td><span class="badge red">重大风险</span></td>
+            <td><a class="btn sm" href="value.html">评估</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">
+              14
+            </td>
+            <td><a href="value.html">新能源投资第四层投资平台有限公司</a></td>
+            <td><span class="badge gray">能源电力</span></td>
+            <td class="num">74.9%</td>
+            <td class="num"><b style="font-size:13.5px">55.46</b></td>
+            <td class="num">
+              <span style="color:var(--red)">-2.45</span>
+              
+            </td>
+            <td><span class="badge orange">较大风险</span></td>
+            <td><a class="btn sm" href="value.html">评估</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">
+              15
+            </td>
+            <td><a href="value.html">新能源投资第三层投资平台有限公司</a></td>
+            <td><span class="badge gray">能源电力</span></td>
+            <td class="num">54.19%</td>
+            <td class="num"><b style="font-size:13.5px">55.13</b></td>
+            <td class="num">
+              <span style="color:var(--red)">-7.95</span>
+              
+            </td>
+            <td><span class="badge yellow">一般风险</span></td>
+            <td><a class="btn sm" href="value.html">评估</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">
+              16
+            </td>
+            <td><a href="value.html">示范智慧物流有限公司</a></td>
+            <td><span class="badge gray">商贸物流</span></td>
+            <td class="num">68.51%</td>
+            <td class="num"><b style="font-size:13.5px">53.01</b></td>
+            <td class="num">
+              <span style="color:var(--red)">-9.2</span>
+              
+            </td>
+            <td><span class="badge orange">较大风险</span></td>
+            <td><a class="btn sm" href="value.html">评估</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">
+              17
+            </td>
+            <td><a href="value.html">重工机械第二层投资平台有限公司</a></td>
+            <td><span class="badge gray">建筑施工</span></td>
+            <td class="num">74.13%</td>
+            <td class="num"><b style="font-size:13.5px">52.47</b></td>
+            <td class="num">
+              <span style="color:var(--green)">+4.81</span>
+              
+            </td>
+            <td><span class="badge red">重大风险</span></td>
+            <td><a class="btn sm" href="value.html">评估</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">
+              18
+            </td>
+            <td><a href="value.html">示范医药科技有限公司</a></td>
+            <td><span class="badge gray">医药健康</span></td>
+            <td class="num">56.69%</td>
+            <td class="num"><b style="font-size:13.5px">52.46</b></td>
+            <td class="num">
+              <span style="color:var(--green)">+4.27</span>
+              
+            </td>
+            <td><span class="badge yellow">一般风险</span></td>
+            <td><a class="btn sm" href="value.html">评估</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">
+              19
+            </td>
+            <td><a href="value.html">示范检验检测有限公司</a></td>
+            <td><span class="badge gray">科研服务</span></td>
+            <td class="num">31.83%</td>
+            <td class="num"><b style="font-size:13.5px">52.14</b></td>
+            <td class="num">
+              <span style="color:var(--green)">+2.86</span>
+              
+            </td>
+            <td><span class="badge orange">较大风险</span></td>
+            <td><a class="btn sm" href="value.html">评估</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">
+              20
+            </td>
+            <td><a href="value.html">示范信息科技有限公司</a></td>
+            <td><span class="badge gray">信息通信</span></td>
+            <td class="num">55.68%</td>
+            <td class="num"><b style="font-size:13.5px">50.89</b></td>
+            <td class="num">
+              <span style="color:var(--green)">+5.47</span>
+              
+            </td>
+            <td><span class="badge yellow">一般风险</span></td>
+            <td><a class="btn sm" href="value.html">评估</a></td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>行业价值水平</h3><span class="sub">企业数与平均得分</span></div>
+    <div class="card-body tight">
+      <table class="tbl compact">
+        <thead><tr><th>行业</th><th class="num">企业数</th><th class="num">平均得分</th><th style="width:90px"></th></tr></thead>
+        <tbody>
+          
+          <tr>
+            <td>能源电力</td>
+            <td class="num">18</td>
+            <td class="num"><b>49.67</b></td>
+            <td><div class="bar"><i style="width:49.67%"></i></div></td>
+          </tr>
+          
+          <tr>
+            <td>建筑施工</td>
+            <td class="num">10</td>
+            <td class="num"><b>54.31</b></td>
+            <td><div class="bar"><i style="width:54.31%"></i></div></td>
+          </tr>
+          
+          <tr>
+            <td>石油化工</td>
+            <td class="num">8</td>
+            <td class="num"><b>48.89</b></td>
+            <td><div class="bar"><i style="width:48.89%"></i></div></td>
+          </tr>
+          
+          <tr>
+            <td>装备制造</td>
+            <td class="num">6</td>
+            <td class="num"><b>46.93</b></td>
+            <td><div class="bar"><i style="width:46.93%"></i></div></td>
+          </tr>
+          
+          <tr>
+            <td>金融服务</td>
+            <td class="num">3</td>
+            <td class="num"><b>47.76</b></td>
+            <td><div class="bar"><i style="width:47.76%"></i></div></td>
+          </tr>
+          
+          <tr>
+            <td>环保水务</td>
+            <td class="num">3</td>
+            <td class="num"><b>51.45</b></td>
+            <td><div class="bar"><i style="width:51.45%"></i></div></td>
+          </tr>
+          
+          <tr>
+            <td>文化旅游</td>
+            <td class="num">3</td>
+            <td class="num"><b>50.11</b></td>
+            <td><div class="bar"><i style="width:50.11%"></i></div></td>
+          </tr>
+          
+          <tr>
+            <td>商贸物流</td>
+            <td class="num">3</td>
+            <td class="num"><b>47.81</b></td>
+            <td><div class="bar"><i style="width:47.81%"></i></div></td>
+          </tr>
+          
+          <tr>
+            <td>信息通信</td>
+            <td class="num">3</td>
+            <td class="num"><b>47.17</b></td>
+            <td><div class="bar"><i style="width:47.17%"></i></div></td>
+          </tr>
+          
+          <tr>
+            <td>科研服务</td>
+            <td class="num">2</td>
+            <td class="num"><b>48.65</b></td>
+            <td><div class="bar"><i style="width:48.65%"></i></div></td>
+          </tr>
+          
+          <tr>
+            <td>材料冶金</td>
+            <td class="num">2</td>
+            <td class="num"><b>55.31</b></td>
+            <td><div class="bar"><i style="width:55.31%"></i></div></td>
+          </tr>
+          
+          <tr>
+            <td>医药健康</td>
+            <td class="num">2</td>
+            <td class="num"><b>47.84</b></td>
+            <td><div class="bar"><i style="width:47.84%"></i></div></td>
+          </tr>
+          
+          <tr>
+            <td>交通运输</td>
+            <td class="num">2</td>
+            <td class="num"><b>46.33</b></td>
+            <td><div class="bar"><i style="width:46.33%"></i></div></td>
+          </tr>
+          
+          <tr>
+            <td>房地产开发</td>
+            <td class="num">1</td>
+            <td class="num"><b>48.0</b></td>
+            <td><div class="bar"><i style="width:48.0%"></i></div></td>
+          </tr>
+          
+          <tr>
+            <td>农业食品</td>
+            <td class="num">1</td>
+            <td class="num"><b>50.2</b></td>
+            <td><div class="bar"><i style="width:50.2%"></i></div></td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+    </div>
+  </div>
+</div>
+<script src="static/js/app.js"></script>
+
+</body>
+</html>

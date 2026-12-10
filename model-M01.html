@@ -1,0 +1,746 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>过度负债 · 风控模型</title>
+  <link rel="stylesheet" href="static/css/app.css">
+
+    <style>
+      .notion-demo{position:sticky;top:0;z-index:99;padding:9px 16px;font-size:13px;
+        background:#eff6ff;color:#1e40af;border-bottom:1px solid #bfdbfe;text-align:center}
+      .demo-off{display:inline-block;padding:4px 10px;font-size:12px;color:#94a3b8;
+        background:#f1f5f9;border-radius:4px;border:1px dashed #cbd5e1}
+    </style>
+    </head>
+<body><div class="notion-demo">演示模式：本站在线展示的是预置数据的静态快照，模型执行、预警处置、配置修改等写操作已关闭。</div>
+
+
+
+
+  
+
+
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-name">国有企业价值管理<br>风控模型平台</div>
+      <div class="brand-sub">V1.0 · VALUE RISK MODEL</div>
+    </div>
+    <nav class="nav">
+      
+      
+        
+        
+        
+          <div class="nav-group">总览</div>
+          
+            <a href="index.html" class="" title="风险驾驶舱">
+              <i class="dot"></i><span>风险驾驶舱</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">监管对象</div>
+          
+            <a href="enterprises.html" class="" title="企业档案">
+              <i class="dot"></i><span>企业档案</span>
+            </a>
+          
+            <a href="equity.html" class="" title="股权穿透">
+              <i class="dot"></i><span>股权穿透</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">口径与模型</div>
+          
+            <a href="indicators.html" class="" title="价值指标">
+              <i class="dot"></i><span>价值指标</span>
+            </a>
+          
+            <a href="models.html" class="on" title="风控模型">
+              <i class="dot"></i><span>风控模型</span>
+            </a>
+          
+            <a href="runs.html" class="" title="模型测算">
+              <i class="dot"></i><span>模型测算</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">预警与处置</div>
+          
+            <a href="alerts.html" class="" title="预警管理">
+              <i class="dot"></i><span>预警管理</span>
+            </a>
+          
+            <a href="disposals.html" class="" title="处置闭环">
+              <i class="dot"></i><span>处置闭环</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">评价与报告</div>
+          
+            <a href="value.html" class="" title="价值评估">
+              <i class="dot"></i><span>价值评估</span>
+            </a>
+          
+            <a href="reports.html" class="" title="报告中心">
+              <i class="dot"></i><span>报告中心</span>
+            </a>
+          
+            <a href="maturity.html" class="" title="成熟度评价">
+              <i class="dot"></i><span>成熟度评价</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">数据底座</div>
+          
+            <a href="themes.html" class="" title="数据主题">
+              <i class="dot"></i><span>数据主题</span>
+            </a>
+          
+            <a href="knowledge.html" class="" title="制度知识库">
+              <i class="dot"></i><span>制度知识库</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">系统</div>
+          
+            <a href="system-users.html" class="" title="系统管理">
+              <i class="dot"></i><span>系统管理</span>
+            </a>
+          
+        
+      
+    </nav>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="page-title">模型配置与执行</div>
+      <div class="spacer"></div>
+      <div class="meta">报告期 2025-09</div>
+      <div class="user">
+        <div class="avatar">系</div>
+        <div>
+          <div>系统管理员</div>
+          <div style="font-size:11px;color:var(--text-3)">
+            系统管理员
+          </div>
+        </div>
+        <a href="system-profile.html" style="margin-left:6px">个人中心</a>
+        <a href="index.html" style="color:var(--text-3);margin-left:4px">退出</a>
+      </div>
+    </div>
+    <div class="content">
+      
+<div class="card" style="margin-bottom:14px">
+  <div class="card-body" style="display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap">
+    <div style="flex:1;min-width:360px">
+      <div style="display:flex;align-items:center;gap:9px;flex-wrap:wrap">
+        <h2 style="font-size:17px">过度负债</h2>
+        <span class="mono" style="font-size:12px;color:var(--text-3)">M01 · V1.0</span>
+        <span class="badge green">启用</span>
+        <span class="badge purple">财务领域</span>
+        <span class="badge blue">穿透至基础业务单元</span>
+      </div>
+      <div class="grid g4" style="margin-top:14px;gap:10px">
+        <div style="padding:10px;background:#f8fafc;border-radius:5px">
+          <div style="font-size:11.5px;color:var(--text-3);margin-bottom:4px">① 风险本质</div>
+          <div style="font-size:12.5px">负债扩张脱离实体价值创造，易陷借新还旧</div>
+        </div>
+        <div style="padding:10px;background:#f8fafc;border-radius:5px">
+          <div style="font-size:11.5px;color:var(--text-3);margin-bottom:4px">② 控制点</div>
+          <div style="font-size:12.5px">融资审批与债务规模管控</div>
+        </div>
+        <div style="padding:10px;background:#f8fafc;border-radius:5px">
+          <div style="font-size:11.5px;color:var(--text-3);margin-bottom:4px">③ 数据路径</div>
+          <div style="font-size:12.5px">股权链→担保链→资金流水</div>
+        </div>
+        <div style="padding:10px;background:#f8fafc;border-radius:5px">
+          <div style="font-size:11.5px;color:var(--text-3);margin-bottom:4px">④ 报表落点</div>
+          <div style="font-size:12.5px">资产负债表·利润表·现金流</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="grid" style="grid-template-columns:1.5fr 1fr;margin-bottom:14px">
+  
+  <div class="card">
+    <div class="card-head">
+      <h3>模型执行</h3>
+      <span class="sub">按报告期对在营企业全量测算，结果自动生成预警</span>
+    </div>
+    <div class="card-body">
+      <form id="run-form" class="form-row" method="post">
+        <label style="font-size:12px;color:var(--text-2)">报告期</label>
+        <select class="input" name="period" style="width:120px">
+          <option value="2024-06" >2024-06</option><option value="2024-09" >2024-09</option><option value="2024-12" >2024-12</option><option value="2025-03" >2025-03</option><option value="2025-06" >2025-06</option><option value="2025-09" selected>2025-09</option>
+        </select>
+        <label style="font-size:12px;color:var(--text-2)">范围</label>
+        <select class="input" name="scope" style="width:130px">
+          <option value="all">全部在营企业</option>
+          <option value="level">按风险等级</option>
+          <option value="single">指定企业</option>
+        </select>
+        <input class="input" name="ent_code" placeholder="企业代码（指定时填写）" style="width:180px">
+        <select class="input" name="level" style="width:120px">
+          <option value="">风险等级</option>
+          <option value="RED">重大风险</option><option value="ORANGE">较大风险</option><option value="YELLOW">一般风险</option><option value="BLUE">关注提示</option><option value="GREEN">正常</option>
+        </select>
+        
+        <button class="btn primary" type="button" id="run-btn" onclick="runModel('M01')">执行模型</button>
+        
+      </form>
+      <div id="run-result" style="display:none;margin-top:12px"></div>
+
+      <div class="section-title">等级判定口径</div>
+      <table class="tbl compact">
+        <thead><tr><th>等级</th><th class="num">分值区间</th><th>处置要求</th></tr></thead>
+        <tbody>
+          
+          <tr>
+            <td><span class="badge red">重大风险</span></td>
+            <td class="num">
+              ≥ 85
+              
+            </td>
+            <td style="font-size:12px;color:var(--text-2)">
+              3 个工作日内反馈核查情况
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td><span class="badge orange">较大风险</span></td>
+            <td class="num">
+              70 — 85
+              
+            </td>
+            <td style="font-size:12px;color:var(--text-2)">
+              7 个工作日内制定整改方案
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td><span class="badge yellow">一般风险</span></td>
+            <td class="num">
+              50 — 70
+              
+            </td>
+            <td style="font-size:12px;color:var(--text-2)">
+              15 个工作日内完成核查
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td><span class="badge blue">关注提示</span></td>
+            <td class="num">
+              25 — 50
+              
+            </td>
+            <td style="font-size:12px;color:var(--text-2)">
+              纳入常规监测
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td><span class="badge green">正常</span></td>
+            <td class="num">
+              ＜ 25
+            </td>
+            <td style="font-size:12px;color:var(--text-2)">
+              无需处置
+            </td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  
+  <div class="card">
+    <div class="card-head"><h3>单企业试算</h3><span class="sub">不落库，用于调试参数与阈值</span></div>
+    <div class="card-body">
+      <form id="trial-form" class="form-row">
+        <input class="input" name="ent_code" placeholder="企业代码，如 SEG01-01" style="flex:1" required>
+        <select class="input" name="period" style="width:110px">
+          <option value="2024-06" >2024-06</option><option value="2024-09" >2024-09</option><option value="2024-12" >2024-12</option><option value="2025-03" >2025-03</option><option value="2025-06" >2025-06</option><option value="2025-09" selected>2025-09</option>
+        </select>
+        <button class="btn" type="button" onclick="trialModel('M01')">试算</button>
+      </form>
+      <div id="trial-result" style="display:none;margin-top:12px"></div>
+      <div style="margin-top:14px;font-size:11.5px;color:var(--text-3);line-height:1.8">
+        试算代入该企业当前报告期的全部变量，逐条执行规则并加权汇总，
+        结果不作为正式结论，仅用于验证规则表达式与阈值的合理性。
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-head">
+    <h3>规则清单</h3>
+    <span class="sub">共 5 条，命中记分后按权重归一至 0—100</span>
+    
+    <div class="spacer"></div>
+    <button class="btn sm" type="button" onclick="document.getElementById('rule-editor').style.display='block'">新增规则</button>
+    
+  </div>
+  <div class="card-body tight">
+    <table class="tbl">
+      <thead>
+        <tr><th style="width:110px">规则代码</th><th style="width:190px">规则名称</th><th>判定表达式</th><th class="num" style="width:60px">分值</th><th style="width:70px" class="num">权重</th><th style="width:80px">等级</th><th style="width:60px">状态</th><th style="width:70px"></th></tr>
+      </thead>
+      <tbody>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px">M01R1</td>
+          <td>资产负债率超过预警线</td>
+          <td><code class="inline">DEBT_RATIO &gt; 75</code></td>
+          <td class="num">25.0</td>
+          <td class="num">1.0</td>
+          <td><span class="badge orange">较大风险</span></td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px">M01R2</td>
+          <td>净负债率超过 150%</td>
+          <td><code class="inline">NET_DEBT_RATIO &gt; 150</code></td>
+          <td class="num">20.0</td>
+          <td class="num">1.0</td>
+          <td><span class="badge red">重大风险</span></td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px">M01R3</td>
+          <td>利息保障倍数低于 1.5</td>
+          <td><code class="inline">INT_COVER &lt; 1.5</code></td>
+          <td class="num">25.0</td>
+          <td class="num">1.0</td>
+          <td><span class="badge red">重大风险</span></td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px">M01R4</td>
+          <td>负债增速高于资产增速</td>
+          <td><code class="inline">DEBT_GROW &gt; ASSET_GROW + 5</code></td>
+          <td class="num">15.0</td>
+          <td class="num">1.0</td>
+          <td><span class="badge yellow">一般风险</span></td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px">M01R5</td>
+          <td>流动比率低于 1</td>
+          <td><code class="inline">CURRENT_RATIO &lt; 1</code></td>
+          <td class="num">15.0</td>
+          <td class="num">1.0</td>
+          <td><span class="badge orange">较大风险</span></td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+      </tbody>
+    </table>
+  </div>
+</div>
+
+
+<div class="card" id="rule-editor" style="display:none;margin-bottom:14px">
+  <div class="card-head"><h3>规则编辑与预演</h3><span class="sub">保存前会执行语法校验与代入试算</span></div>
+  <div class="card-body">
+    <form id="rule-form" class="form-grid" method="post" action="/api/models/M01/rules">
+      <div class="field"><label>规则代码</label><input class="input" name="rule_code" placeholder="如 M01R6" required></div>
+      <div class="field"><label>规则名称</label><input class="input" name="rule_name" required></div>
+      <div class="field full">
+        <label>判定表达式</label>
+        <textarea class="input" name="expression" rows="2" style="font-family:Consolas,monospace" placeholder="例如 DEBT_RATIO > 75 and INT_COVER < 2" required></textarea>
+        <span class="hint">支持比较运算、and / or / not、abs / round / safe_div 等函数；变量为报文科目或指标代码</span>
+      </div>
+      <div class="field"><label>命中分值</label><input class="input" name="score" type="number" step="1" value="20"></div>
+      <div class="field"><label>命中等级</label>
+        <select class="input" name="level">
+          <option value="RED" >重大风险</option><option value="ORANGE" >较大风险</option><option value="YELLOW" selected>一般风险</option><option value="BLUE" >关注提示</option><option value="GREEN" >正常</option>
+        </select>
+      </div>
+      <div class="field"><label>规则权重</label><input class="input" name="weight" type="number" step="0.1" value="1"></div>
+      <div class="field"><label>预演企业代码</label><input class="input" name="ent_code" placeholder="如 SEG01-01"></div>
+      <div class="field full">
+        <label>试跑</label>
+        <div style="display:flex;gap:8px">
+          <button class="btn" type="button" onclick="previewRule('M01')">代入预演</button>
+          <button class="btn primary" type="submit">保存规则</button>
+        </div>
+      </div>
+    </form>
+    <div id="preview-result" style="margin-top:12px"></div>
+  </div>
+</div>
+
+
+<div class="grid" style="grid-template-columns:1fr 1fr">
+  <div class="card">
+    <div class="card-head"><h3>最近运行</h3><div class="spacer"></div><a href="runs.html" style="font-size:12px">全部 →</a></div>
+    <div class="card-body tight">
+      <table class="tbl compact">
+        <thead><tr><th>批次号</th><th>报告期</th><th class="num">测算</th><th class="num">命中</th><th class="num">最高分</th><th></th></tr></thead>
+        <tbody>
+          
+          <tr>
+            <td class="mono" style="font-size:11px"><a href="runs.html">R20261209121837DB58</a></td>
+            <td>2025-09</td>
+            <td class="num">67</td>
+            <td class="num">12</td>
+            <td class="num"><b>85.0</b></td>
+            <td><a class="btn sm" href="runs.html">明细</a></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11px"><a href="runs.html">R20261209111349DC18</a></td>
+            <td>2025-09</td>
+            <td class="num">67</td>
+            <td class="num">12</td>
+            <td class="num"><b>85.0</b></td>
+            <td><a class="btn sm" href="runs.html">明细</a></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11px"><a href="runs.html">R20261209110717A5AC</a></td>
+            <td>2025-06</td>
+            <td class="num">67</td>
+            <td class="num">14</td>
+            <td class="num"><b>85.0</b></td>
+            <td><a class="btn sm" href="runs.html">明细</a></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11px"><a href="runs.html">R2026120911070297F4</a></td>
+            <td>2025-09</td>
+            <td class="num">67</td>
+            <td class="num">12</td>
+            <td class="num"><b>85.0</b></td>
+            <td><a class="btn sm" href="runs.html">明细</a></td>
+          </tr>
+          
+          
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>命中企业</h3><span class="sub">最近批次中命中规则的企业</span></div>
+    <div class="card-body tight">
+      <table class="tbl compact">
+        <thead><tr><th>企业</th><th>报告期</th><th class="num">分值</th><th>等级</th><th>命中规则</th></tr></thead>
+        <tbody>
+          
+          <tr>
+            <td><a href="enterprises.html">示范节能服务有限公司</a></td>
+            <td>2025-09</td>
+            <td class="num"><b>70.0</b></td>
+            <td><span class="badge orange">较大风险</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">
+              资产负债率超过预警线、净负债率超过 150%
+              等 3 条
+            </td>
+          </tr>
+          
+          <tr>
+            <td><a href="enterprises.html">示范金属制品有限公司</a></td>
+            <td>2025-09</td>
+            <td class="num"><b>45.0</b></td>
+            <td><span class="badge blue">关注提示</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">
+              资产负债率超过预警线、净负债率超过 150%
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td><a href="enterprises.html">示范冶金材料有限公司</a></td>
+            <td>2025-09</td>
+            <td class="num"><b>45.0</b></td>
+            <td><span class="badge blue">关注提示</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">
+              净负债率超过 150%、利息保障倍数低于 1.5
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td><a href="enterprises.html">示范旅游发展有限公司</a></td>
+            <td>2025-09</td>
+            <td class="num"><b>25.0</b></td>
+            <td><span class="badge blue">关注提示</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">
+              利息保障倍数低于 1.5
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td><a href="enterprises.html">示范食品加工有限公司</a></td>
+            <td>2025-09</td>
+            <td class="num"><b>25.0</b></td>
+            <td><span class="badge blue">关注提示</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">
+              利息保障倍数低于 1.5
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td><a href="enterprises.html">示范健康产业有限公司</a></td>
+            <td>2025-09</td>
+            <td class="num"><b>25.0</b></td>
+            <td><span class="badge blue">关注提示</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">
+              利息保障倍数低于 1.5
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td><a href="enterprises.html">示范医药科技有限公司</a></td>
+            <td>2025-09</td>
+            <td class="num"><b>25.0</b></td>
+            <td><span class="badge blue">关注提示</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">
+              利息保障倍数低于 1.5
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td><a href="enterprises.html">示范商业运营有限公司</a></td>
+            <td>2025-09</td>
+            <td class="num"><b>45.0</b></td>
+            <td><span class="badge blue">关注提示</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">
+              净负债率超过 150%、利息保障倍数低于 1.5
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td><a href="enterprises.html">示范地产开发有限公司</a></td>
+            <td>2025-09</td>
+            <td class="num"><b>70.0</b></td>
+            <td><span class="badge orange">较大风险</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">
+              资产负债率超过预警线、净负债率超过 150%
+              等 3 条
+            </td>
+          </tr>
+          
+          <tr>
+            <td><a href="enterprises.html">示范国际贸易有限公司</a></td>
+            <td>2025-09</td>
+            <td class="num"><b>25.0</b></td>
+            <td><span class="badge blue">关注提示</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">
+              利息保障倍数低于 1.5
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td><a href="enterprises.html">示范海外能源有限公司</a></td>
+            <td>2025-09</td>
+            <td class="num"><b>70.0</b></td>
+            <td><span class="badge orange">较大风险</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">
+              资产负债率超过预警线、净负债率超过 150%
+              等 3 条
+            </td>
+          </tr>
+          
+          <tr>
+            <td><a href="enterprises.html">示范国际工程有限公司</a></td>
+            <td>2025-09</td>
+            <td class="num"><b>45.0</b></td>
+            <td><span class="badge blue">关注提示</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">
+              资产负债率超过预警线、净负债率超过 150%
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td><a href="enterprises.html">示范检验检测有限公司</a></td>
+            <td>2025-09</td>
+            <td class="num"><b>25.0</b></td>
+            <td><span class="badge blue">关注提示</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">
+              利息保障倍数低于 1.5
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td><a href="enterprises.html">示范智能研究院有限公司</a></td>
+            <td>2025-09</td>
+            <td class="num"><b>25.0</b></td>
+            <td><span class="badge blue">关注提示</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">
+              利息保障倍数低于 1.5
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td><a href="enterprises.html">示范数据服务有限公司</a></td>
+            <td>2025-09</td>
+            <td class="num"><b>25.0</b></td>
+            <td><span class="badge blue">关注提示</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">
+              利息保障倍数低于 1.5
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td><a href="enterprises.html">示范云计算服务有限公司</a></td>
+            <td>2025-09</td>
+            <td class="num"><b>25.0</b></td>
+            <td><span class="badge blue">关注提示</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">
+              利息保障倍数低于 1.5
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td><a href="enterprises.html">示范信息科技有限公司</a></td>
+            <td>2025-09</td>
+            <td class="num"><b>25.0</b></td>
+            <td><span class="badge blue">关注提示</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">
+              利息保障倍数低于 1.5
+              
+            </td>
+          </tr>
+          
+          <tr>
+            <td><a href="enterprises.html">示范资产管理有限公司</a></td>
+            <td>2025-09</td>
+            <td class="num"><b>85.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">
+              资产负债率超过预警线、净负债率超过 150%
+              等 4 条
+            </td>
+          </tr>
+          
+          <tr>
+            <td><a href="enterprises.html">示范融资租赁有限公司</a></td>
+            <td>2025-09</td>
+            <td class="num"><b>85.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">
+              资产负债率超过预警线、净负债率超过 150%
+              等 4 条
+            </td>
+          </tr>
+          
+          <tr>
+            <td><a href="enterprises.html">示范股权投资有限公司</a></td>
+            <td>2025-09</td>
+            <td class="num"><b>70.0</b></td>
+            <td><span class="badge orange">较大风险</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">
+              资产负债率超过预警线、净负债率超过 150%
+              等 3 条
+            </td>
+          </tr>
+          
+          
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="card" style="margin-top:14px">
+  <div class="card-head"><h3>模型参数</h3><span class="sub">判级下限与规则权重以 JSON 形式存储</span></div>
+  <div class="card-body">
+    <pre class="code light" style="margin:0">{
+  &#34;levels&#34;: {
+    &#34;RED&#34;: 85,
+    &#34;ORANGE&#34;: 70,
+    &#34;YELLOW&#34;: 50,
+    &#34;BLUE&#34;: 25
+  }
+}</pre>
+  </div>
+</div>
+
+    </div>
+  </div>
+</div>
+<script src="static/js/app.js"></script>
+
+</body>
+</html>

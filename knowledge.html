@@ -1,0 +1,659 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>制度知识库 · 国有企业价值管理风控模型平台</title>
+  <link rel="stylesheet" href="static/css/app.css">
+
+    <style>
+      .notion-demo{position:sticky;top:0;z-index:99;padding:9px 16px;font-size:13px;
+        background:#eff6ff;color:#1e40af;border-bottom:1px solid #bfdbfe;text-align:center}
+      .demo-off{display:inline-block;padding:4px 10px;font-size:12px;color:#94a3b8;
+        background:#f1f5f9;border-radius:4px;border:1px dashed #cbd5e1}
+    </style>
+    </head>
+<body><div class="notion-demo">演示模式：本站在线展示的是预置数据的静态快照，模型执行、预警处置、配置修改等写操作已关闭。</div>
+
+
+
+
+  
+
+
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-name">国有企业价值管理<br>风控模型平台</div>
+      <div class="brand-sub">V1.0 · VALUE RISK MODEL</div>
+    </div>
+    <nav class="nav">
+      
+      
+        
+        
+        
+          <div class="nav-group">总览</div>
+          
+            <a href="index.html" class="" title="风险驾驶舱">
+              <i class="dot"></i><span>风险驾驶舱</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">监管对象</div>
+          
+            <a href="enterprises.html" class="" title="企业档案">
+              <i class="dot"></i><span>企业档案</span>
+            </a>
+          
+            <a href="equity.html" class="" title="股权穿透">
+              <i class="dot"></i><span>股权穿透</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">口径与模型</div>
+          
+            <a href="indicators.html" class="" title="价值指标">
+              <i class="dot"></i><span>价值指标</span>
+            </a>
+          
+            <a href="models.html" class="" title="风控模型">
+              <i class="dot"></i><span>风控模型</span>
+            </a>
+          
+            <a href="runs.html" class="" title="模型测算">
+              <i class="dot"></i><span>模型测算</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">预警与处置</div>
+          
+            <a href="alerts.html" class="" title="预警管理">
+              <i class="dot"></i><span>预警管理</span>
+            </a>
+          
+            <a href="disposals.html" class="" title="处置闭环">
+              <i class="dot"></i><span>处置闭环</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">评价与报告</div>
+          
+            <a href="value.html" class="" title="价值评估">
+              <i class="dot"></i><span>价值评估</span>
+            </a>
+          
+            <a href="reports.html" class="" title="报告中心">
+              <i class="dot"></i><span>报告中心</span>
+            </a>
+          
+            <a href="maturity.html" class="" title="成熟度评价">
+              <i class="dot"></i><span>成熟度评价</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">数据底座</div>
+          
+            <a href="themes.html" class="" title="数据主题">
+              <i class="dot"></i><span>数据主题</span>
+            </a>
+          
+            <a href="knowledge.html" class="on" title="制度知识库">
+              <i class="dot"></i><span>制度知识库</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">系统</div>
+          
+            <a href="system-users.html" class="" title="系统管理">
+              <i class="dot"></i><span>系统管理</span>
+            </a>
+          
+        
+      
+    </nav>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="page-title">制度知识库</div>
+      <div class="spacer"></div>
+      <div class="meta">报告期 2025-09</div>
+      <div class="user">
+        <div class="avatar">系</div>
+        <div>
+          <div>系统管理员</div>
+          <div style="font-size:11px;color:var(--text-3)">
+            系统管理员
+          </div>
+        </div>
+        <a href="system-profile.html" style="margin-left:6px">个人中心</a>
+        <a href="index.html" style="color:var(--text-3);margin-left:4px">退出</a>
+      </div>
+    </div>
+    <div class="content">
+      
+<div class="grid g4" style="margin-bottom:14px">
+  <div class="card kpi accent">
+    <div class="label">知识条目</div>
+    <div class="value">13<small>条</small></div>
+    <div class="foot">法规、制度、模型方法与操作指引</div>
+  </div>
+  <div class="card kpi purple">
+    <div class="label">政策文件</div>
+    <div class="value">5<small>条</small></div>
+    <div class="foot">覆盖 1 号文、2 号文、15 号文与 46 号令</div>
+  </div>
+  <div class="card kpi green">
+    <div class="label">模型方法</div>
+    <div class="value">1<small>条</small></div>
+    <div class="foot">支撑模型规则的判断依据</div>
+  </div>
+  <div class="card kpi orange">
+    <div class="label">规则引用</div>
+    <div class="value">26<small>处</small></div>
+    <div class="foot">模型规则与制度条款建立对应</div>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-body">
+    <form class="form-row" method="get" data-autosubmit>
+      <input class="input" style="width:260px" name="kw" value="" placeholder="标题、正文或关键词">
+      <select class="input" name="type" style="width:130px">
+        <option value="">全部类型</option>
+        <option value="制度文件" >制度文件</option><option value="操作指引" >操作指引</option><option value="政策文件" >政策文件</option><option value="数据标准" >数据标准</option><option value="模型文档" >模型文档</option>
+      </select>
+      <select class="input" name="category" style="width:130px">
+        <option value="">全部分类</option>
+        <option value="内控落地" >内控落地</option><option value="数据治理" >数据治理</option><option value="数据资产" >数据资产</option><option value="模型方法" >模型方法</option><option value="监管框架" >监管框架</option><option value="评价体系" >评价体系</option><option value="追责问责" >追责问责</option><option value="通用" >通用</option><option value="闭环管理" >闭环管理</option><option value="顶层设计" >顶层设计</option>
+      </select>
+      <button class="btn primary" type="submit">检索</button>
+      <a class="btn" href="knowledge.html">重置</a>
+      
+      <button class="btn" type="button" style="margin-left:auto"
+              onclick="document.getElementById('new-kb').style.display='block'">新增条目</button>
+      
+    </form>
+  </div>
+</div>
+
+<div class="card" id="new-kb" style="display:none;margin-bottom:14px">
+  <div class="card-head"><h3>新增知识条目</h3></div>
+  <div class="card-body">
+    <form method="post" action="/api/knowledge">
+      <div class="form-grid">
+        <div class="field"><label>标题 *</label><input class="input" name="title" required></div>
+        <div class="field">
+          <label>类型</label>
+          <select class="input" name="doc_type">
+            <option value="政策文件">政策文件</option><option value="制度文件">制度文件</option><option value="数据标准">数据标准</option><option value="模型文档">模型文档</option><option value="操作指引">操作指引</option>
+          </select>
+        </div>
+        <div class="field"><label>分类</label><input class="input" name="category" value="通用"></div>
+        <div class="field"><label>发布机构</label><input class="input" name="issue_org"></div>
+        <div class="field"><label>发布日期</label><input class="input" name="issue_date" type="date"></div>
+        <div class="field"><label>关键词</label><input class="input" name="keywords" placeholder="以逗号分隔"></div>
+        <div class="field full">
+          <label>正文 *</label>
+          <textarea class="input" name="content" rows="4" required></textarea>
+        </div>
+      </div>
+      <div style="margin-top:14px"><button class="btn primary" type="submit">保存</button></div>
+    </form>
+  </div>
+</div>
+
+<div class="grid g2">
+  
+  <div class="card">
+    <div class="card-body">
+      <div style="display:flex;align-items:flex-start;gap:9px">
+        <span class="badge gray">制度文件</span>
+        <div style="flex:1;min-width:0">
+          <a href="knowledge.html" style="font-size:13.5px;font-weight:600">
+            主数据标准管理办法
+          </a>
+          <div style="font-size:11.5px;color:var(--text-3);margin-top:5px">
+            数据管理部　·　2026-09-10　·　数据治理
+          </div>
+          <div style="font-size:12px;color:var(--text-2);line-height:1.8;margin-top:8px">
+            规定项目、组织、客商、财务四类主数据的命名、分类、编码与接口标准，以及标准制定、评审、发布、执行、变更与复审的管理流程。
+          </div>
+          <div style="margin-top:9px;display:flex;gap:5px;flex-wrap:wrap">
+            
+            <span class="chip">主数据标准管理办法规定项目</span>
+            
+            <span class="chip">财务四类主数据的命名</span>
+            
+            <span class="chip">编码与接口标准</span>
+            
+            <span class="chip">以及标准制定</span>
+            
+            <span class="chip">变更与复审的管理流程</span>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="card">
+    <div class="card-body">
+      <div style="display:flex;align-items:flex-start;gap:9px">
+        <span class="badge gray">制度文件</span>
+        <div style="flex:1;min-width:0">
+          <a href="knowledge.html" style="font-size:13.5px;font-weight:600">
+            风险预警分级与处置规程
+          </a>
+          <div style="font-size:11.5px;color:var(--text-3);margin-top:5px">
+            风险管理部　·　2026-08-28　·　闭环管理
+          </div>
+          <div style="font-size:12px;color:var(--text-2);line-height:1.8;margin-top:8px">
+            预警按红、橙、黄、蓝四级分级，明确各级别响应时限：红色 3 个工作日、橙色 7 个工作日、黄色 15 个工作日、蓝色纳入常规监测。
+          </div>
+          <div style="margin-top:9px;display:flex;gap:5px;flex-wrap:wrap">
+            
+            <span class="chip">风险预警分级与处置规程预警按红</span>
+            
+            <span class="chip">蓝四级分级</span>
+            
+            <span class="chip">明确各级别响应时限：红色</span>
+            
+            <span class="chip">个工作日</span>
+            
+            <span class="chip">个工作日</span>
+            
+            <span class="chip">个工作日</span>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="card">
+    <div class="card-body">
+      <div style="display:flex;align-items:flex-start;gap:9px">
+        <span class="badge gray">制度文件</span>
+        <div style="flex:1;min-width:0">
+          <a href="knowledge.html" style="font-size:13.5px;font-weight:600">
+            穿透式监管成熟度评价办法
+          </a>
+          <div style="font-size:11.5px;color:var(--text-3);margin-top:5px">
+            数智价值中心　·　2026-08-11　·　评价体系
+          </div>
+          <div style="font-size:12px;color:var(--text-2);line-height:1.8;margin-top:8px">
+            从数据底座、模型覆盖、闭环处置、控制嵌入、组织治理五个维度设置权重，按得分划为 L1 至 L5 五个等级。
+          </div>
+          <div style="margin-top:9px;display:flex;gap:5px;flex-wrap:wrap">
+            
+            <span class="chip">穿透式监管成熟度评价办法从数据底座</span>
+            
+            <span class="chip">模型覆盖</span>
+            
+            <span class="chip">闭环处置</span>
+            
+            <span class="chip">控制嵌入</span>
+            
+            <span class="chip">组织治理五个维度设置权重</span>
+            
+            <span class="chip">按得分划为</span>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="card">
+    <div class="card-body">
+      <div style="display:flex;align-items:flex-start;gap:9px">
+        <span class="badge gray">操作指引</span>
+        <div style="flex:1;min-width:0">
+          <a href="knowledge.html" style="font-size:13.5px;font-weight:600">
+            虚假贸易识别操作指引
+          </a>
+          <div style="font-size:11.5px;color:var(--text-3);margin-top:5px">
+            数智价值中心　·　2026-07-20　·　模型方法
+          </div>
+          <div style="font-size:12px;color:var(--text-2);line-height:1.8;margin-top:8px">
+            以合同流、资金流、货物流、发票流四流交叉比对为主线，结合交易对手画像与贸易链还原，识别融资性贸易、空转贸易与循环贸易。
+          </div>
+          <div style="margin-top:9px;display:flex;gap:5px;flex-wrap:wrap">
+            
+            <span class="chip">虚假贸易识别操作指引以合同流</span>
+            
+            <span class="chip">发票流四流交叉比对为主线</span>
+            
+            <span class="chip">结合交易对手画像与贸易链还原</span>
+            
+            <span class="chip">识别融资性贸易</span>
+            
+            <span class="chip">空转贸易与循环贸易</span>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="card">
+    <div class="card-body">
+      <div style="display:flex;align-items:flex-start;gap:9px">
+        <span class="badge gray">模型文档</span>
+        <div style="flex:1;min-width:0">
+          <a href="knowledge.html" style="font-size:13.5px;font-weight:600">
+            过度负债识别模型方法说明
+          </a>
+          <div style="font-size:11.5px;color:var(--text-3);margin-top:5px">
+            数智价值中心　·　2026-07-02　·　模型方法
+          </div>
+          <div style="font-size:12px;color:var(--text-2);line-height:1.8;margin-top:8px">
+            从盈利与静态偿付能力两个角度判断企业是否陷入借新还旧、无力偿债状态，选取利息保障倍数、流动比率、速动比率、净负债率四项核心指标。
+          </div>
+          <div style="margin-top:9px;display:flex;gap:5px;flex-wrap:wrap">
+            
+            <span class="chip">过度负债识别模型方法说明从盈利与静态偿付能力两个角度判断企业是否陷入借新还旧</span>
+            
+            <span class="chip">无力偿债状态</span>
+            
+            <span class="chip">选取利息保障倍数</span>
+            
+            <span class="chip">流动比率</span>
+            
+            <span class="chip">速动比率</span>
+            
+            <span class="chip">净负债率四项核心指标</span>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="card">
+    <div class="card-body">
+      <div style="display:flex;align-items:flex-start;gap:9px">
+        <span class="badge purple">数据标准</span>
+        <div style="flex:1;min-width:0">
+          <a href="knowledge.html" style="font-size:13.5px;font-weight:600">
+            业财一体化高质量数据集标准
+          </a>
+          <div style="font-size:11.5px;color:var(--text-3);margin-top:5px">
+            清华大学、中国人民大学商学院、中国信通院　·　2026-06-15　·　数据治理
+          </div>
+          <div style="font-size:12px;color:var(--text-2);line-height:1.8;margin-top:8px">
+            界定业财一体化数据集的分类分级、质量要求与流通规则，为监管数据汇聚提供统一口径。
+          </div>
+          <div style="margin-top:9px;display:flex;gap:5px;flex-wrap:wrap">
+            
+            <span class="chip">业财一体化高质量数据集标准界定业财一体化数据集的分类分级</span>
+            
+            <span class="chip">质量要求与流通规则</span>
+            
+            <span class="chip">为监管数据汇聚提供统一口径</span>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="card">
+    <div class="card-body">
+      <div style="display:flex;align-items:flex-start;gap:9px">
+        <span class="badge purple">数据标准</span>
+        <div style="flex:1;min-width:0">
+          <a href="knowledge.html" style="font-size:13.5px;font-weight:600">
+            国资监管数据采集标准3.0
+          </a>
+          <div style="font-size:11.5px;color:var(--text-3);margin-top:5px">
+            国务院国资委　·　2026-05-06　·　数据治理
+          </div>
+          <div style="font-size:12px;color:var(--text-2);line-height:1.8;margin-top:8px">
+            规划 16 个一级业务主题域、56 个二级主题域，本期纳入 15 个一级域、40 个二级域，共 552 张采集表、21139 个数据项。
+          </div>
+          <div style="margin-top:9px;display:flex;gap:5px;flex-wrap:wrap">
+            
+            <span class="chip">国资监管数据采集标准3.0规划</span>
+            
+            <span class="chip">个一级业务主题域</span>
+            
+            <span class="chip">个二级主题域</span>
+            
+            <span class="chip">本期纳入</span>
+            
+            <span class="chip">个一级域</span>
+            
+            <span class="chip">个二级域</span>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="card">
+    <div class="card-body">
+      <div style="display:flex;align-items:flex-start;gap:9px">
+        <span class="badge blue">政策文件</span>
+        <div style="flex:1;min-width:0">
+          <a href="knowledge.html" style="font-size:13.5px;font-weight:600">
+            中央企业违规经营投资责任追究实施办法
+          </a>
+          <div style="font-size:11.5px;color:var(--text-3);margin-top:5px">
+            国务院国资委　·　2026-04-18　·　追责问责
+          </div>
+          <div style="font-size:12px;color:var(--text-2);line-height:1.8;margin-top:8px">
+            46号令。明确对监管偏差、价值损耗、风险失控、战略缺位实施制度化问责，事前规范决策程序、事中强化执行监控、事后严格责任追究。
+          </div>
+          <div style="margin-top:9px;display:flex;gap:5px;flex-wrap:wrap">
+            
+            <span class="chip">中央企业违规经营投资责任追究实施办法46号令</span>
+            
+            <span class="chip">明确对监管偏差</span>
+            
+            <span class="chip">价值损耗</span>
+            
+            <span class="chip">风险失控</span>
+            
+            <span class="chip">战略缺位实施制度化问责</span>
+            
+            <span class="chip">事前规范决策程序</span>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="card">
+    <div class="card-body">
+      <div style="display:flex;align-items:flex-start;gap:9px">
+        <span class="badge blue">政策文件</span>
+        <div style="flex:1;min-width:0">
+          <a href="knowledge.html" style="font-size:13.5px;font-weight:600">
+            关于做好2026年中央企业内部控制体系建设与监督工作有关事项的通知
+          </a>
+          <div style="font-size:11.5px;color:var(--text-3);margin-top:5px">
+            国务院国资委　·　2026-03-02　·　内控落地
+          </div>
+          <div style="font-size:12px;color:var(--text-2);line-height:1.8;margin-top:8px">
+            国资厅监督〔2026〕15号。要求监管要求内控化、内控要求流程化、流程要求系统化，推动制度要求向系统控制转化、内控评价向智能化升级、风险监测向实时化迈进。
+          </div>
+          <div style="margin-top:9px;display:flex;gap:5px;flex-wrap:wrap">
+            
+            <span class="chip">关于做好2026年中央企业内部控制体系建设与监督工作有关事项的通知国资厅监督</span>
+            
+            <span class="chip">2026</span>
+            
+            <span class="chip">要求监管要求内控化</span>
+            
+            <span class="chip">内控要求流程化</span>
+            
+            <span class="chip">流程要求系统化</span>
+            
+            <span class="chip">推动制度要求向系统控制转化</span>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="card">
+    <div class="card-body">
+      <div style="display:flex;align-items:flex-start;gap:9px">
+        <span class="badge blue">政策文件</span>
+        <div style="flex:1;min-width:0">
+          <a href="knowledge.html" style="font-size:13.5px;font-weight:600">
+            关于加强中央企业穿透式监管的指导意见（试行）
+          </a>
+          <div style="font-size:11.5px;color:var(--text-3);margin-top:5px">
+            国务院国资委　·　2026-02-11　·　监管框架
+          </div>
+          <div style="font-size:12px;color:var(--text-2);line-height:1.8;margin-top:8px">
+            国资发监督规〔2026〕2号。提出四全穿透，覆盖投资、产权、财务、会计、薪酬、金融、军品、采购、境外、合同十大领域，建设一张网、一个库、一朵云，推动风险防控由人防向技防转变。
+          </div>
+          <div style="margin-top:9px;display:flex;gap:5px;flex-wrap:wrap">
+            
+            <span class="chip">关于加强中央企业穿透式监管的指导意见</span>
+            
+            <span class="chip">国资发监督规</span>
+            
+            <span class="chip">2026</span>
+            
+            <span class="chip">提出四全穿透</span>
+            
+            <span class="chip">覆盖投资</span>
+            
+            <span class="chip">合同十大领域</span>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="card">
+    <div class="card-body">
+      <div style="display:flex;align-items:flex-start;gap:9px">
+        <span class="badge blue">政策文件</span>
+        <div style="flex:1;min-width:0">
+          <a href="knowledge-K01.html" style="font-size:13.5px;font-weight:600">
+            关于推动中央企业加快财务数智化转型升级的指导意见
+          </a>
+          <div style="font-size:11.5px;color:var(--text-3);margin-top:5px">
+            国务院国资委　·　2026-01-08　·　顶层设计
+          </div>
+          <div style="font-size:12px;color:var(--text-2);line-height:1.8;margin-top:8px">
+            国资发财评规〔2026〕1号。要求构建全级次、全流程、全要素穿透管理的 DRP 平台，分三步推进：2026 年实现信息可靠、资产清晰、资金可溯；2027 年实现经营合规、决策科学、监管智能；2028 年中央企业基本建成。
+          </div>
+          <div style="margin-top:9px;display:flex;gap:5px;flex-wrap:wrap">
+            
+            <span class="chip">关于推动中央企业加快财务数智化转型升级的指导意见国资发财评规</span>
+            
+            <span class="chip">2026</span>
+            
+            <span class="chip">要求构建全级次</span>
+            
+            <span class="chip">全要素穿透管理的</span>
+            
+            <span class="chip">分三步推进：2026</span>
+            
+            <span class="chip">年实现信息可靠</span>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="card">
+    <div class="card-body">
+      <div style="display:flex;align-items:flex-start;gap:9px">
+        <span class="badge blue">政策文件</span>
+        <div style="flex:1;min-width:0">
+          <a href="knowledge.html" style="font-size:13.5px;font-weight:600">
+            企业数据资源相关会计处理暂行规定
+          </a>
+          <div style="font-size:11.5px;color:var(--text-3);margin-top:5px">
+            财政部　·　2025-08-21　·　数据资产
+          </div>
+          <div style="font-size:12px;color:var(--text-2);line-height:1.8;margin-top:8px">
+            规范企业数据资源的确认、计量与披露，明确符合条件的数据资源可确认为无形资产或存货。
+          </div>
+          <div style="margin-top:9px;display:flex;gap:5px;flex-wrap:wrap">
+            
+            <span class="chip">企业数据资源相关会计处理暂行规定规范企业数据资源的确认</span>
+            
+            <span class="chip">计量与披露</span>
+            
+            <span class="chip">明确符合条件的数据资源可确认为无形资产或存货</span>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="card">
+    <div class="card-body">
+      <div style="display:flex;align-items:flex-start;gap:9px">
+        <span class="badge gray">制度文件</span>
+        <div style="flex:1;min-width:0">
+          <a href="knowledge.html" style="font-size:13.5px;font-weight:600">
+            测试条目
+          </a>
+          <div style="font-size:11.5px;color:var(--text-3);margin-top:5px">
+            　·　　·　通用
+          </div>
+          <div style="font-size:12px;color:var(--text-2);line-height:1.8;margin-top:8px">
+            测试内容
+          </div>
+          <div style="margin-top:9px;display:flex;gap:5px;flex-wrap:wrap">
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+</div>
+
+
+
+    </div>
+  </div>
+</div>
+<script src="static/js/app.js"></script>
+
+</body>
+</html>

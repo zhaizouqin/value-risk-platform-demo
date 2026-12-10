@@ -1,0 +1,972 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>资产负债率 · 价值指标</title>
+  <link rel="stylesheet" href="static/css/app.css">
+
+    <style>
+      .notion-demo{position:sticky;top:0;z-index:99;padding:9px 16px;font-size:13px;
+        background:#eff6ff;color:#1e40af;border-bottom:1px solid #bfdbfe;text-align:center}
+      .demo-off{display:inline-block;padding:4px 10px;font-size:12px;color:#94a3b8;
+        background:#f1f5f9;border-radius:4px;border:1px dashed #cbd5e1}
+    </style>
+    </head>
+<body><div class="notion-demo">演示模式：本站在线展示的是预置数据的静态快照，模型执行、预警处置、配置修改等写操作已关闭。</div>
+
+
+
+
+  
+
+
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-name">国有企业价值管理<br>风控模型平台</div>
+      <div class="brand-sub">V1.0 · VALUE RISK MODEL</div>
+    </div>
+    <nav class="nav">
+      
+      
+        
+        
+        
+          <div class="nav-group">总览</div>
+          
+            <a href="index.html" class="" title="风险驾驶舱">
+              <i class="dot"></i><span>风险驾驶舱</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">监管对象</div>
+          
+            <a href="enterprises.html" class="" title="企业档案">
+              <i class="dot"></i><span>企业档案</span>
+            </a>
+          
+            <a href="equity.html" class="" title="股权穿透">
+              <i class="dot"></i><span>股权穿透</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">口径与模型</div>
+          
+            <a href="indicators.html" class="on" title="价值指标">
+              <i class="dot"></i><span>价值指标</span>
+            </a>
+          
+            <a href="models.html" class="" title="风控模型">
+              <i class="dot"></i><span>风控模型</span>
+            </a>
+          
+            <a href="runs.html" class="" title="模型测算">
+              <i class="dot"></i><span>模型测算</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">预警与处置</div>
+          
+            <a href="alerts.html" class="" title="预警管理">
+              <i class="dot"></i><span>预警管理</span>
+            </a>
+          
+            <a href="disposals.html" class="" title="处置闭环">
+              <i class="dot"></i><span>处置闭环</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">评价与报告</div>
+          
+            <a href="value.html" class="" title="价值评估">
+              <i class="dot"></i><span>价值评估</span>
+            </a>
+          
+            <a href="reports.html" class="" title="报告中心">
+              <i class="dot"></i><span>报告中心</span>
+            </a>
+          
+            <a href="maturity.html" class="" title="成熟度评价">
+              <i class="dot"></i><span>成熟度评价</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">数据底座</div>
+          
+            <a href="themes.html" class="" title="数据主题">
+              <i class="dot"></i><span>数据主题</span>
+            </a>
+          
+            <a href="knowledge.html" class="" title="制度知识库">
+              <i class="dot"></i><span>制度知识库</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">系统</div>
+          
+            <a href="system-users.html" class="" title="系统管理">
+              <i class="dot"></i><span>系统管理</span>
+            </a>
+          
+        
+      
+    </nav>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="page-title">指标详情</div>
+      <div class="spacer"></div>
+      <div class="meta">报告期 2025-09</div>
+      <div class="user">
+        <div class="avatar">系</div>
+        <div>
+          <div>系统管理员</div>
+          <div style="font-size:11px;color:var(--text-3)">
+            系统管理员
+          </div>
+        </div>
+        <a href="system-profile.html" style="margin-left:6px">个人中心</a>
+        <a href="index.html" style="color:var(--text-3);margin-left:4px">退出</a>
+      </div>
+    </div>
+    <div class="content">
+      
+<div class="grid" style="grid-template-columns:1.5fr 1fr;margin-bottom:14px">
+  <div class="card">
+    <div class="card-head">
+      <h3>资产负债率</h3>
+      <span class="mono" style="font-size:12px;color:var(--text-3)">DEBT_RATIO</span>
+      <div class="spacer"></div>
+      <span class="badge green">启用</span>
+      <span class="badge purple">V1.0</span>
+    </div>
+    <div class="card-body">
+      <dl class="kv" style="grid-template-columns:96px 1fr 96px 1fr">
+        <dt>所属维度</dt><dd>偿债能力</dd>
+        <dt>子类</dt><dd>长期偿债</dd>
+        <dt>计量单位</dt><dd>%</dd>
+        <dt>指标方向</dt><dd>逆向</dd>
+        <dt>指标权重</dt><dd>6.0</dd>
+        <dt>指标属性</dt><dd>效益型</dd>
+        <dt>数据来源</dt><dd>衍生计算</dd>
+        <dt>排序序号</dt><dd>5</dd>
+        <dt>口径说明</dt><dd>负债总额／资产总额</dd>
+      </dl>
+
+      <div class="section-title">计算公式</div>
+      
+      <div class="code light">safe_div(LIAB_TOTAL, ASSET_TOTAL) * 100</div>
+      
+
+      
+      <div class="section-title">依赖指标</div>
+      <table class="tbl compact">
+        <thead><tr><th>代码</th><th>名称</th><th>维度</th></tr></thead>
+        <tbody>
+          
+          <tr>
+            <td class="mono"><a href="indicators.html">ASSET_TOTAL</a></td>
+            <td>资产总额</td>
+            <td><span class="badge gray">规模实力</span></td>
+          </tr>
+          
+          <tr>
+            <td class="mono"><a href="indicators.html">LIAB_TOTAL</a></td>
+            <td>负债总额</td>
+            <td><span class="badge gray">规模实力</span></td>
+          </tr>
+          
+        </tbody>
+      </table>
+      
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>全集团取值分布</h3><span class="sub">2025-09</span></div>
+    <div class="card-body">
+      <svg id="dist" width="100%" height="180"></svg>
+      <table class="tbl compact" style="margin-top:10px">
+        <thead><tr><th>报告期</th><th class="num">平均值</th><th class="num">最大值</th><th class="num">最小值</th></tr></thead>
+        <tbody>
+          
+          <tr>
+            <td>2024-06</td>
+            <td class="num">64.12</td>
+            <td class="num">96.44</td>
+            <td class="num">28.64</td>
+          </tr>
+          
+          <tr>
+            <td>2024-09</td>
+            <td class="num">64.10</td>
+            <td class="num">94.98</td>
+            <td class="num">29.41</td>
+          </tr>
+          
+          <tr>
+            <td>2024-12</td>
+            <td class="num">64.33</td>
+            <td class="num">93.13</td>
+            <td class="num">30.36</td>
+          </tr>
+          
+          <tr>
+            <td>2025-03</td>
+            <td class="num">64.12</td>
+            <td class="num">94.20</td>
+            <td class="num">29.19</td>
+          </tr>
+          
+          <tr>
+            <td>2025-06</td>
+            <td class="num">64.29</td>
+            <td class="num">96.66</td>
+            <td class="num">32.11</td>
+          </tr>
+          
+          <tr>
+            <td>2025-09</td>
+            <td class="num">64.11</td>
+            <td class="num">93.41</td>
+            <td class="num">31.83</td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-head"><h3>指标定义维护</h3><span class="sub">修改公式后系统将按依赖顺序重新回算</span></div>
+  <div class="card-body">
+    <form id="formula-form" method="post" action="/api/indicators/DEBT_RATIO/save">
+      <div class="form-grid">
+        <div class="field"><label>指标名称</label><input class="input" name="name" value="资产负债率"></div>
+        <div class="field">
+          <label>所属维度</label>
+          <select class="input" name="category">
+            <option value="规模实力" >规模实力</option><option value="经营效益" >经营效益</option><option value="偿债能力" selected>偿债能力</option><option value="盈利能力" >盈利能力</option><option value="营运效率" >营运效率</option><option value="成长潜力" >成长潜力</option><option value="价值创造" >价值创造</option><option value="创新驱动" >创新驱动</option><option value="合规风控" >合规风控</option>
+          </select>
+        </div>
+        <div class="field"><label>计量单位</label><input class="input" name="unit" value="%"></div>
+        <div class="field">
+          <label>指标方向</label>
+          <select class="input" name="direction">
+            <option value="正向" >正向（越大越好）</option>
+            <option value="逆向" selected>逆向（越小越好）</option>
+          </select>
+        </div>
+        <div class="field"><label>权重</label><input class="input" name="weight" type="number" step="0.1" value="6.0"></div>
+        <div class="field">
+          <label>状态</label>
+          <select class="input" name="status">
+            <option value="启用" selected>启用</option>
+            <option value="停用" >停用</option>
+          </select>
+        </div>
+        <div class="field full">
+          <label>计算公式</label>
+          <textarea class="input" name="formula" rows="3" style="font-family:Consolas,monospace">safe_div(LIAB_TOTAL, ASSET_TOTAL) * 100</textarea>
+          <span class="hint">变量名为报表科目代码或已定义的指标代码，例如 safe_div(LIAB_TOTAL, ASSET_TOTAL) * 100</span>
+        </div>
+        <div class="field full">
+          <label>口径说明</label>
+          <input class="input" name="formula_desc" value="负债总额／资产总额">
+        </div>
+      </div>
+      <div style="display:flex;gap:10px;margin-top:16px;align-items:center">
+        <button class="btn primary" type="submit">保存定义</button>
+        <button class="btn" type="button" onclick="validateFormula()">校验公式</button>
+        <a class="btn" href="indicators.html">返回列表</a>
+      </div>
+      <div id="formula-result" style="margin-top:12px"></div>
+    </form>
+  </div>
+</div>
+
+
+<div class="grid" style="grid-template-columns:1.4fr 1fr">
+  <div class="card">
+    <div class="card-head">
+      <h3>企业取值排行</h3>
+      <span class="sub">按取值降序，最多展示 60 户</span>
+    </div>
+    <div class="card-body tight">
+      <table class="tbl compact">
+        <thead><tr><th>排名</th><th>企业</th><th>代码</th><th class="num">取值</th><th>数据来源</th><th>质量</th><th></th></tr></thead>
+        <tbody>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">1</td>
+            <td>示范融资租赁有限公司</td>
+            <td class="mono" style="font-size:11px">SEG05-03</td>
+            <td class="num"><b>93.41</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">2</td>
+            <td>示范股权投资有限公司</td>
+            <td class="mono" style="font-size:11px">SEG05-02</td>
+            <td class="num"><b>88.11</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">3</td>
+            <td>示范地产开发有限公司</td>
+            <td class="mono" style="font-size:11px">SEG07-04</td>
+            <td class="num"><b>85.64</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">4</td>
+            <td>示范建筑安装有限公司</td>
+            <td class="mono" style="font-size:11px">SEG03-03</td>
+            <td class="num"><b>81.93</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">5</td>
+            <td>示范海外能源有限公司</td>
+            <td class="mono" style="font-size:11px">SEG07-02</td>
+            <td class="num"><b>81.26</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">6</td>
+            <td>燃气销售第二层投资平台有限公司</td>
+            <td class="mono" style="font-size:11px">SEG01-03-S2</td>
+            <td class="num"><b>80.53</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">7</td>
+            <td>示范国际工程有限公司</td>
+            <td class="mono" style="font-size:11px">SEG07-01</td>
+            <td class="num"><b>80.05</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">8</td>
+            <td>新能源投资第五层投资平台有限公司</td>
+            <td class="mono" style="font-size:11px">SEG01-02-S5</td>
+            <td class="num"><b>79.65</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">9</td>
+            <td>示范新能源投资有限公司</td>
+            <td class="mono" style="font-size:11px">SEG01-02</td>
+            <td class="num"><b>79.26</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">10</td>
+            <td>智能装备制造第四层投资平台有限公司</td>
+            <td class="mono" style="font-size:11px">SEG02-04-S4</td>
+            <td class="num"><b>79.23</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">11</td>
+            <td>示范金属制品有限公司</td>
+            <td class="mono" style="font-size:11px">SEG09-03</td>
+            <td class="num"><b>78.54</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">12</td>
+            <td>示范高速公路运营有限公司</td>
+            <td class="mono" style="font-size:11px">SEG04-02</td>
+            <td class="num"><b>77.50</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">13</td>
+            <td>示范节能服务有限公司</td>
+            <td class="mono" style="font-size:11px">SEG09-04</td>
+            <td class="num"><b>76.29</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">14</td>
+            <td>示范资产管理有限公司</td>
+            <td class="mono" style="font-size:11px">SEG05-04</td>
+            <td class="num"><b>75.78</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">15</td>
+            <td>新能源投资第四层投资平台有限公司</td>
+            <td class="mono" style="font-size:11px">SEG01-02-S4</td>
+            <td class="num"><b>74.90</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">16</td>
+            <td>电力开发第三层投资平台有限公司</td>
+            <td class="mono" style="font-size:11px">SEG01-01-S3</td>
+            <td class="num"><b>74.47</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">17</td>
+            <td>重工机械第二层投资平台有限公司</td>
+            <td class="mono" style="font-size:11px">SEG03-01-S2</td>
+            <td class="num"><b>74.13</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">18</td>
+            <td>精细化工第五层投资平台有限公司</td>
+            <td class="mono" style="font-size:11px">SEG02-01-S5</td>
+            <td class="num"><b>73.44</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">19</td>
+            <td>重工机械第四层投资平台有限公司</td>
+            <td class="mono" style="font-size:11px">SEG03-01-S4</td>
+            <td class="num"><b>71.98</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">20</td>
+            <td>智能装备制造第二层投资平台有限公司</td>
+            <td class="mono" style="font-size:11px">SEG02-04-S2</td>
+            <td class="num"><b>71.56</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">21</td>
+            <td>智能装备制造第五层投资平台有限公司</td>
+            <td class="mono" style="font-size:11px">SEG02-04-S5</td>
+            <td class="num"><b>70.80</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">22</td>
+            <td>示范热电联产有限公司</td>
+            <td class="mono" style="font-size:11px">SEG01-04</td>
+            <td class="num"><b>70.56</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">23</td>
+            <td>示范供应链管理有限公司</td>
+            <td class="mono" style="font-size:11px">SEG04-04</td>
+            <td class="num"><b>70.29</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">24</td>
+            <td>电力开发第五层投资平台有限公司</td>
+            <td class="mono" style="font-size:11px">SEG01-01-S5</td>
+            <td class="num"><b>69.91</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">25</td>
+            <td>燃气销售第五层投资平台有限公司</td>
+            <td class="mono" style="font-size:11px">SEG01-03-S5</td>
+            <td class="num"><b>69.78</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">26</td>
+            <td>示范重工机械有限公司</td>
+            <td class="mono" style="font-size:11px">SEG03-01</td>
+            <td class="num"><b>68.98</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">27</td>
+            <td>示范智慧物流有限公司</td>
+            <td class="mono" style="font-size:11px">SEG04-03</td>
+            <td class="num"><b>68.51</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">28</td>
+            <td>示范冶金材料有限公司</td>
+            <td class="mono" style="font-size:11px">SEG09-02</td>
+            <td class="num"><b>67.81</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">29</td>
+            <td>示范环保工程有限公司</td>
+            <td class="mono" style="font-size:11px">SEG05-01</td>
+            <td class="num"><b>67.77</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">30</td>
+            <td>重工机械第五层投资平台有限公司</td>
+            <td class="mono" style="font-size:11px">SEG03-01-S5</td>
+            <td class="num"><b>66.97</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">31</td>
+            <td>示范工程服务有限公司</td>
+            <td class="mono" style="font-size:11px">SEG03-02</td>
+            <td class="num"><b>64.84</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">32</td>
+            <td>新能源投资第二层投资平台有限公司</td>
+            <td class="mono" style="font-size:11px">SEG01-02-S2</td>
+            <td class="num"><b>64.48</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">33</td>
+            <td>示范旅游发展有限公司</td>
+            <td class="mono" style="font-size:11px">SEG09-01</td>
+            <td class="num"><b>64.40</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">34</td>
+            <td>新能源投资第六层投资平台有限公司</td>
+            <td class="mono" style="font-size:11px">SEG01-02-S6</td>
+            <td class="num"><b>64.22</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">35</td>
+            <td>重工机械第六层投资平台有限公司</td>
+            <td class="mono" style="font-size:11px">SEG03-01-S6</td>
+            <td class="num"><b>63.88</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">36</td>
+            <td>示范国际贸易有限公司</td>
+            <td class="mono" style="font-size:11px">SEG07-03</td>
+            <td class="num"><b>62.90</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">37</td>
+            <td>示范商业运营有限公司</td>
+            <td class="mono" style="font-size:11px">SEG08-01</td>
+            <td class="num"><b>62.85</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">38</td>
+            <td>示范水务集团有限公司</td>
+            <td class="mono" style="font-size:11px">SEG04-05</td>
+            <td class="num"><b>62.45</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">39</td>
+            <td>燃气销售第三层投资平台有限公司</td>
+            <td class="mono" style="font-size:11px">SEG01-03-S3</td>
+            <td class="num"><b>59.66</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">40</td>
+            <td>精细化工第六层投资平台有限公司</td>
+            <td class="mono" style="font-size:11px">SEG02-01-S6</td>
+            <td class="num"><b>59.27</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">41</td>
+            <td>示范建设投资有限公司</td>
+            <td class="mono" style="font-size:11px">SEG03-04</td>
+            <td class="num"><b>59.09</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">42</td>
+            <td>重工机械第三层投资平台有限公司</td>
+            <td class="mono" style="font-size:11px">SEG03-01-S3</td>
+            <td class="num"><b>59.04</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">43</td>
+            <td>燃气销售第四层投资平台有限公司</td>
+            <td class="mono" style="font-size:11px">SEG01-03-S4</td>
+            <td class="num"><b>58.59</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">44</td>
+            <td>示范化工贸易有限公司</td>
+            <td class="mono" style="font-size:11px">SEG02-02</td>
+            <td class="num"><b>58.51</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">45</td>
+            <td>电力开发第四层投资平台有限公司</td>
+            <td class="mono" style="font-size:11px">SEG01-01-S4</td>
+            <td class="num"><b>57.86</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">46</td>
+            <td>示范精细化工有限公司</td>
+            <td class="mono" style="font-size:11px">SEG02-01</td>
+            <td class="num"><b>57.35</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">47</td>
+            <td>示范医药科技有限公司</td>
+            <td class="mono" style="font-size:11px">SEG08-02</td>
+            <td class="num"><b>56.69</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">48</td>
+            <td>示范电力开发有限公司</td>
+            <td class="mono" style="font-size:11px">SEG01-01</td>
+            <td class="num"><b>56.64</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">49</td>
+            <td>电力开发第二层投资平台有限公司</td>
+            <td class="mono" style="font-size:11px">SEG01-01-S2</td>
+            <td class="num"><b>56.09</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">50</td>
+            <td>示范食品加工有限公司</td>
+            <td class="mono" style="font-size:11px">SEG08-04</td>
+            <td class="num"><b>56.04</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">51</td>
+            <td>示范信息科技有限公司</td>
+            <td class="mono" style="font-size:11px">SEG06-01</td>
+            <td class="num"><b>55.68</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">52</td>
+            <td>示范机器人技术有限公司</td>
+            <td class="mono" style="font-size:11px">SEG02-05</td>
+            <td class="num"><b>55.43</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">53</td>
+            <td>新能源投资第三层投资平台有限公司</td>
+            <td class="mono" style="font-size:11px">SEG01-02-S3</td>
+            <td class="num"><b>54.19</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">54</td>
+            <td>示范数据服务有限公司</td>
+            <td class="mono" style="font-size:11px">SEG06-03</td>
+            <td class="num"><b>53.75</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">55</td>
+            <td>示范交通投资有限公司</td>
+            <td class="mono" style="font-size:11px">SEG04-01</td>
+            <td class="num"><b>51.46</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">56</td>
+            <td>示范燃气销售有限公司</td>
+            <td class="mono" style="font-size:11px">SEG01-03</td>
+            <td class="num"><b>51.19</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">57</td>
+            <td>示范健康产业有限公司</td>
+            <td class="mono" style="font-size:11px">SEG08-03</td>
+            <td class="num"><b>50.69</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">58</td>
+            <td>示范智能装备制造有限公司</td>
+            <td class="mono" style="font-size:11px">SEG02-04</td>
+            <td class="num"><b>50.19</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">59</td>
+            <td>精细化工第二层投资平台有限公司</td>
+            <td class="mono" style="font-size:11px">SEG02-01-S2</td>
+            <td class="num"><b>49.55</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+          <tr>
+            <td class="num" style="color:var(--text-3)">60</td>
+            <td>智能装备制造第三层投资平台有限公司</td>
+            <td class="mono" style="font-size:11px">SEG02-04-S3</td>
+            <td class="num"><b>49.15</b></td>
+            <td style="font-size:11.5px;color:var(--text-2)">模型回算</td>
+            <td><span class="badge green">正常</span></td>
+            <td><a class="btn sm" href="indicators.html">下钻</a></td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>指标穿透下钻</h3><span class="sub">由指标值追溯至报文科目</span></div>
+    <div class="card-body">
+      
+      <div class="empty">
+        <div class="big">请选择企业进行下钻</div>
+        在左侧取值排行中点击「下钻」，即可查看该指标由哪些报文科目计算得出
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+    </div>
+  </div>
+</div>
+<script src="static/js/app.js"></script>
+
+<script>
+  drawLine("dist", [
+    
+    { label: "24-06", value: 64.12134626865671 },
+    
+    { label: "24-09", value: 64.1031895522388 },
+    
+    { label: "24-12", value: 64.3300776119403 },
+    
+    { label: "25-03", value: 64.12344925373134 },
+    
+    { label: "25-06", value: 64.29227164179105 },
+    
+    { label: "25-09", value: 64.10836268656716 },
+    
+  ]);
+</script>
+
+</body>
+</html>

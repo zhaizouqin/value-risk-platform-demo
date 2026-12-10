@@ -1,0 +1,400 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>报告中心 · 国有企业价值管理风控模型平台</title>
+  <link rel="stylesheet" href="static/css/app.css">
+
+    <style>
+      .notion-demo{position:sticky;top:0;z-index:99;padding:9px 16px;font-size:13px;
+        background:#eff6ff;color:#1e40af;border-bottom:1px solid #bfdbfe;text-align:center}
+      .demo-off{display:inline-block;padding:4px 10px;font-size:12px;color:#94a3b8;
+        background:#f1f5f9;border-radius:4px;border:1px dashed #cbd5e1}
+    </style>
+    </head>
+<body><div class="notion-demo">演示模式：本站在线展示的是预置数据的静态快照，模型执行、预警处置、配置修改等写操作已关闭。</div>
+
+
+
+
+  
+
+
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-name">国有企业价值管理<br>风控模型平台</div>
+      <div class="brand-sub">V1.0 · VALUE RISK MODEL</div>
+    </div>
+    <nav class="nav">
+      
+      
+        
+        
+        
+          <div class="nav-group">总览</div>
+          
+            <a href="index.html" class="" title="风险驾驶舱">
+              <i class="dot"></i><span>风险驾驶舱</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">监管对象</div>
+          
+            <a href="enterprises.html" class="" title="企业档案">
+              <i class="dot"></i><span>企业档案</span>
+            </a>
+          
+            <a href="equity.html" class="" title="股权穿透">
+              <i class="dot"></i><span>股权穿透</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">口径与模型</div>
+          
+            <a href="indicators.html" class="" title="价值指标">
+              <i class="dot"></i><span>价值指标</span>
+            </a>
+          
+            <a href="models.html" class="" title="风控模型">
+              <i class="dot"></i><span>风控模型</span>
+            </a>
+          
+            <a href="runs.html" class="" title="模型测算">
+              <i class="dot"></i><span>模型测算</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">预警与处置</div>
+          
+            <a href="alerts.html" class="" title="预警管理">
+              <i class="dot"></i><span>预警管理</span>
+            </a>
+          
+            <a href="disposals.html" class="" title="处置闭环">
+              <i class="dot"></i><span>处置闭环</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">评价与报告</div>
+          
+            <a href="value.html" class="" title="价值评估">
+              <i class="dot"></i><span>价值评估</span>
+            </a>
+          
+            <a href="reports.html" class="on" title="报告中心">
+              <i class="dot"></i><span>报告中心</span>
+            </a>
+          
+            <a href="maturity.html" class="" title="成熟度评价">
+              <i class="dot"></i><span>成熟度评价</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">数据底座</div>
+          
+            <a href="themes.html" class="" title="数据主题">
+              <i class="dot"></i><span>数据主题</span>
+            </a>
+          
+            <a href="knowledge.html" class="" title="制度知识库">
+              <i class="dot"></i><span>制度知识库</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">系统</div>
+          
+            <a href="system-users.html" class="" title="系统管理">
+              <i class="dot"></i><span>系统管理</span>
+            </a>
+          
+        
+      
+    </nav>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="page-title">报告中心</div>
+      <div class="spacer"></div>
+      <div class="meta">报告期 2025-09</div>
+      <div class="user">
+        <div class="avatar">系</div>
+        <div>
+          <div>系统管理员</div>
+          <div style="font-size:11px;color:var(--text-3)">
+            系统管理员
+          </div>
+        </div>
+        <a href="system-profile.html" style="margin-left:6px">个人中心</a>
+        <a href="index.html" style="color:var(--text-3);margin-left:4px">退出</a>
+      </div>
+    </div>
+    <div class="content">
+      
+<div class="card" style="margin-bottom:14px">
+  <div class="card-body" style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
+    <label style="font-size:12px;color:var(--text-2)">报告期</label>
+    <select class="input" id="report-period" style="width:120px">
+      <option value="2024-06" >2024-06</option><option value="2024-09" >2024-09</option><option value="2024-12" >2024-12</option><option value="2025-03" >2025-03</option><option value="2025-06" >2025-06</option><option value="2025-09" selected>2025-09</option>
+    </select>
+    <span class="chip"><i class="sd" style="background:var(--blue)"></i>系统按当前指标库事实数据自动组织内容</span>
+    <span class="chip"><i class="sd" style="background:var(--orange)"></i>生成后归档，可按编号下载</span>
+    <div class="spacer" style="flex:1"></div>
+    
+    <span style="font-size:11.5px;color:var(--text-3)">共 6 个模板可用</span>
+    
+  </div>
+</div>
+
+<div class="grid g3" style="margin-bottom:14px">
+  
+  <div class="card">
+    <div class="card-body">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px">
+        <b style="font-size:13.5px">穿透式监管月度运行报告</b>
+        <div class="spacer" style="flex:1"></div>
+        <span class="mono" style="font-size:11px;color:var(--text-3)">RT01</span>
+      </div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px">
+        <span class="badge blue">运行报告</span>
+        <span class="badge gray">月度</span>
+        <span class="badge purple">5 个章节</span>
+      </div>
+      <div style="font-size:11.5px;color:var(--text-3);margin-bottom:4px">章节构成</div>
+      <div style="font-size:12px;color:var(--text-2);line-height:1.8;min-height:42px">
+        总体情况 · 预警概览 · 重点线索 · 闭环进展 · 研判建议
+      </div>
+      <div style="font-size:11px;color:var(--text-3);margin:10px 0">
+        已生成 3 次　·　最近 2026-12-10
+      </div>
+      
+      <button class="btn primary sm" type="button" onclick="generateReport('RT01')">生成本期报告</button>
+      
+    </div>
+  </div>
+  
+  <div class="card">
+    <div class="card-body">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px">
+        <b style="font-size:13.5px">企业价值管理分析报告</b>
+        <div class="spacer" style="flex:1"></div>
+        <span class="mono" style="font-size:11px;color:var(--text-3)">RT02</span>
+      </div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px">
+        <span class="badge blue">分析报告</span>
+        <span class="badge gray">季度</span>
+        <span class="badge purple">5 个章节</span>
+      </div>
+      <div style="font-size:11.5px;color:var(--text-3);margin-bottom:4px">章节构成</div>
+      <div style="font-size:12px;color:var(--text-2);line-height:1.8;min-height:42px">
+        价值评价 · 指标画像 · 对标分析 · 短板诊断 · 提升建议
+      </div>
+      <div style="font-size:11px;color:var(--text-3);margin:10px 0">
+        已生成 0 次
+      </div>
+      
+      <button class="btn primary sm" type="button" onclick="generateReport('RT02')">生成本期报告</button>
+      
+    </div>
+  </div>
+  
+  <div class="card">
+    <div class="card-body">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px">
+        <b style="font-size:13.5px">重点风险专项核查报告</b>
+        <div class="spacer" style="flex:1"></div>
+        <span class="mono" style="font-size:11px;color:var(--text-3)">RT03</span>
+      </div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px">
+        <span class="badge blue">专项报告</span>
+        <span class="badge gray">临时</span>
+        <span class="badge purple">5 个章节</span>
+      </div>
+      <div style="font-size:11.5px;color:var(--text-3);margin-bottom:4px">章节构成</div>
+      <div style="font-size:12px;color:var(--text-2);line-height:1.8;min-height:42px">
+        核查背景 · 数据范围 · 模型命中 · 证据链 · 处理意见
+      </div>
+      <div style="font-size:11px;color:var(--text-3);margin:10px 0">
+        已生成 0 次
+      </div>
+      
+      <button class="btn primary sm" type="button" onclick="generateReport('RT03')">生成本期报告</button>
+      
+    </div>
+  </div>
+  
+  <div class="card">
+    <div class="card-body">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px">
+        <b style="font-size:13.5px">过度负债企业汇总表</b>
+        <div class="spacer" style="flex:1"></div>
+        <span class="mono" style="font-size:11px;color:var(--text-3)">RT04</span>
+      </div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px">
+        <span class="badge blue">数据报表</span>
+        <span class="badge gray">月度</span>
+        <span class="badge purple">4 个章节</span>
+      </div>
+      <div style="font-size:11.5px;color:var(--text-3);margin-bottom:4px">章节构成</div>
+      <div style="font-size:12px;color:var(--text-2);line-height:1.8;min-height:42px">
+        企业清单 · 负债结构 · 偿债指标 · 风险等级
+      </div>
+      <div style="font-size:11px;color:var(--text-3);margin:10px 0">
+        已生成 0 次
+      </div>
+      
+      <button class="btn primary sm" type="button" onclick="generateReport('RT04')">生成本期报告</button>
+      
+    </div>
+  </div>
+  
+  <div class="card">
+    <div class="card-body">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px">
+        <b style="font-size:13.5px">预警处置情况通报</b>
+        <div class="spacer" style="flex:1"></div>
+        <span class="mono" style="font-size:11px;color:var(--text-3)">RT05</span>
+      </div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px">
+        <span class="badge blue">通报</span>
+        <span class="badge gray">月度</span>
+        <span class="badge purple">4 个章节</span>
+      </div>
+      <div style="font-size:11.5px;color:var(--text-3);margin-bottom:4px">章节构成</div>
+      <div style="font-size:12px;color:var(--text-2);line-height:1.8;min-height:42px">
+        预警总量 · 分办情况 · 整改完成 · 逾期提示
+      </div>
+      <div style="font-size:11px;color:var(--text-3);margin:10px 0">
+        已生成 0 次
+      </div>
+      
+      <button class="btn primary sm" type="button" onclick="generateReport('RT05')">生成本期报告</button>
+      
+    </div>
+  </div>
+  
+  <div class="card">
+    <div class="card-body">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px">
+        <b style="font-size:13.5px">监管成熟度自评报告</b>
+        <div class="spacer" style="flex:1"></div>
+        <span class="mono" style="font-size:11px;color:var(--text-3)">RT06</span>
+      </div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px">
+        <span class="badge blue">评价报告</span>
+        <span class="badge gray">半年度</span>
+        <span class="badge purple">4 个章节</span>
+      </div>
+      <div style="font-size:11.5px;color:var(--text-3);margin-bottom:4px">章节构成</div>
+      <div style="font-size:12px;color:var(--text-2);line-height:1.8;min-height:42px">
+        评价方法 · 维度得分 · 等级判定 · 改进计划
+      </div>
+      <div style="font-size:11px;color:var(--text-3);margin:10px 0">
+        已生成 0 次
+      </div>
+      
+      <button class="btn primary sm" type="button" onclick="generateReport('RT06')">生成本期报告</button>
+      
+    </div>
+  </div>
+  
+</div>
+
+<div class="card">
+  <div class="card-head">
+    <h3>已归档报告</h3>
+    <span class="sub">共 3 份，按生成时间倒序</span>
+  </div>
+  <div class="card-body tight">
+    <table class="tbl">
+      <thead>
+        <tr><th style="width:170px">报告编号</th><th>标题</th><th>报告期</th><th>范围</th><th>摘要</th><th>生成人</th><th>生成时间</th><th>状态</th><th></th></tr>
+      </thead>
+      <tbody>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px"><a href="reports.html">RP20261210ABDF13</a></td>
+          <td><b>穿透式监管月度运行报告</b></td>
+          <td>2025-09</td>
+          <td>全集团</td>
+          <td style="font-size:12px;color:var(--text-2);max-width:340px">本期共采集 67 户企业数据，触发预警 393 条，其中红色 60 条，在办处置任务 131 项，模型预警准确率…</td>
+          <td>系统管理员</td>
+          <td style="font-size:11.5px;color:var(--text-3)">2026-12-10 09:52:21</td>
+          <td><span class="badge green">已生成</span></td>
+          <td>
+            <a class="btn sm" href="reports.html">预览</a>
+            <a class="btn sm" href="reports.html">下载</a>
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px"><a href="reports.html">RP20261209EF18A5</a></td>
+          <td><b>穿透式监管月度运行报告</b></td>
+          <td>2025-09</td>
+          <td>全集团</td>
+          <td style="font-size:12px;color:var(--text-2);max-width:340px">本期共采集 67 户企业数据，触发预警 393 条，其中红色 60 条，在办处置任务 131 项，模型预警准确率…</td>
+          <td>系统管理员</td>
+          <td style="font-size:11.5px;color:var(--text-3)">2026-12-09 11:15:09</td>
+          <td><span class="badge green">已生成</span></td>
+          <td>
+            <a class="btn sm" href="reports.html">预览</a>
+            <a class="btn sm" href="reports.html">下载</a>
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono" style="font-size:11.5px"><a href="reports.html">RP2026120954B313</a></td>
+          <td><b>穿透式监管月度运行报告</b></td>
+          <td>2025-09</td>
+          <td>全集团</td>
+          <td style="font-size:12px;color:var(--text-2);max-width:340px">本期共采集 67 户企业数据，触发预警 393 条，其中红色 60 条，在办处置任务 131 项，模型预警准确率…</td>
+          <td>系统管理员</td>
+          <td style="font-size:11.5px;color:var(--text-3)">2026-12-09 11:13:50</td>
+          <td><span class="badge green">已生成</span></td>
+          <td>
+            <a class="btn sm" href="reports.html">预览</a>
+            <a class="btn sm" href="reports.html">下载</a>
+          </td>
+        </tr>
+        
+        
+      </tbody>
+    </table>
+  </div>
+</div>
+
+    </div>
+  </div>
+</div>
+<script src="static/js/app.js"></script>
+
+</body>
+</html>

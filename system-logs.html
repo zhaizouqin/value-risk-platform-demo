@@ -1,0 +1,492 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>操作日志 · 国有企业价值管理风控模型平台</title>
+  <link rel="stylesheet" href="static/css/app.css">
+
+    <style>
+      .notion-demo{position:sticky;top:0;z-index:99;padding:9px 16px;font-size:13px;
+        background:#eff6ff;color:#1e40af;border-bottom:1px solid #bfdbfe;text-align:center}
+      .demo-off{display:inline-block;padding:4px 10px;font-size:12px;color:#94a3b8;
+        background:#f1f5f9;border-radius:4px;border:1px dashed #cbd5e1}
+    </style>
+    </head>
+<body><div class="notion-demo">演示模式：本站在线展示的是预置数据的静态快照，模型执行、预警处置、配置修改等写操作已关闭。</div>
+
+
+
+
+  
+
+
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-name">国有企业价值管理<br>风控模型平台</div>
+      <div class="brand-sub">V1.0 · VALUE RISK MODEL</div>
+    </div>
+    <nav class="nav">
+      
+      
+        
+        
+        
+          <div class="nav-group">总览</div>
+          
+            <a href="index.html" class="" title="风险驾驶舱">
+              <i class="dot"></i><span>风险驾驶舱</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">监管对象</div>
+          
+            <a href="enterprises.html" class="" title="企业档案">
+              <i class="dot"></i><span>企业档案</span>
+            </a>
+          
+            <a href="equity.html" class="" title="股权穿透">
+              <i class="dot"></i><span>股权穿透</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">口径与模型</div>
+          
+            <a href="indicators.html" class="" title="价值指标">
+              <i class="dot"></i><span>价值指标</span>
+            </a>
+          
+            <a href="models.html" class="" title="风控模型">
+              <i class="dot"></i><span>风控模型</span>
+            </a>
+          
+            <a href="runs.html" class="" title="模型测算">
+              <i class="dot"></i><span>模型测算</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">预警与处置</div>
+          
+            <a href="alerts.html" class="" title="预警管理">
+              <i class="dot"></i><span>预警管理</span>
+            </a>
+          
+            <a href="disposals.html" class="" title="处置闭环">
+              <i class="dot"></i><span>处置闭环</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">评价与报告</div>
+          
+            <a href="value.html" class="" title="价值评估">
+              <i class="dot"></i><span>价值评估</span>
+            </a>
+          
+            <a href="reports.html" class="" title="报告中心">
+              <i class="dot"></i><span>报告中心</span>
+            </a>
+          
+            <a href="maturity.html" class="" title="成熟度评价">
+              <i class="dot"></i><span>成熟度评价</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">数据底座</div>
+          
+            <a href="themes.html" class="" title="数据主题">
+              <i class="dot"></i><span>数据主题</span>
+            </a>
+          
+            <a href="knowledge.html" class="" title="制度知识库">
+              <i class="dot"></i><span>制度知识库</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">系统</div>
+          
+            <a href="system-users.html" class="on" title="系统管理">
+              <i class="dot"></i><span>系统管理</span>
+            </a>
+          
+        
+      
+    </nav>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="page-title">操作日志</div>
+      <div class="spacer"></div>
+      <div class="meta">报告期 2025-09</div>
+      <div class="user">
+        <div class="avatar">系</div>
+        <div>
+          <div>系统管理员</div>
+          <div style="font-size:11px;color:var(--text-3)">
+            系统管理员
+          </div>
+        </div>
+        <a href="system-profile.html" style="margin-left:6px">个人中心</a>
+        <a href="index.html" style="color:var(--text-3);margin-left:4px">退出</a>
+      </div>
+    </div>
+    <div class="content">
+      
+
+<div class="card" style="margin-bottom:14px">
+  <div class="tabs">
+    
+    <a href="system-users.html" class="">用户管理</a>
+    
+    <a href="system-roles.html" class="">角色权限</a>
+    
+    <a href="system-params.html" class="">系统参数</a>
+    
+    <a href="system-logs.html" class="on">操作日志</a>
+    
+    <a href="system-data.html" class="">数据维护</a>
+    
+  </div>
+</div>
+
+<div class="grid" style="grid-template-columns:1fr 300px;align-items:start">
+  <div class="card">
+    <div class="card-head">
+      <h3>日志记录</h3>
+      <span class="sub">共 22 条</span>
+    </div>
+    <div class="card-body">
+      <form class="form-row" method="get" style="margin-bottom:12px">
+        <input class="input" name="kw" value="" placeholder="账号、姓名、动作或对象" style="width:240px">
+        <select class="input" name="module" style="width:140px">
+          <option value="">全部模块</option>
+          <option value="制度知识库" >制度知识库</option><option value="报告中心" >报告中心</option><option value="认证" >认证</option><option value="预警管理" >预警管理</option><option value="风控模型" >风控模型</option>
+        </select>
+        <button class="btn primary" type="submit">查询</button>
+        <a class="btn" href="system-logs.html">重置</a>
+      </form>
+    </div>
+    <div class="card-body tight" style="padding-top:0">
+      <table class="tbl compact">
+        <thead><tr><th style="width:150px">时间</th><th>账号</th><th>动作</th><th>模块</th><th>对象</th><th>详情</th><th>来源</th></tr></thead>
+        <tbody>
+          
+          <tr>
+            <td style="font-size:11.5px;color:var(--text-3)">2026-12-10 10:11:46</td>
+            <td>系统管理员</td>
+            <td><b>登录</b></td>
+            <td><span class="badge gray">认证</span></td>
+            <td class="mono" style="font-size:11px">admin</td>
+            <td style="font-size:11.5px;color:var(--text-2)">登录成功</td>
+            <td style="font-size:11px;color:var(--text-3)">127.0.0.1</td>
+          </tr>
+          
+          <tr>
+            <td style="font-size:11.5px;color:var(--text-3)">2026-12-10 10:11:28</td>
+            <td>系统管理员</td>
+            <td><b>登录</b></td>
+            <td><span class="badge gray">认证</span></td>
+            <td class="mono" style="font-size:11px">admin</td>
+            <td style="font-size:11.5px;color:var(--text-2)">登录成功</td>
+            <td style="font-size:11px;color:var(--text-3)">127.0.0.1</td>
+          </tr>
+          
+          <tr>
+            <td style="font-size:11.5px;color:var(--text-3)">2026-12-10 10:11:07</td>
+            <td>系统管理员</td>
+            <td><b>登录</b></td>
+            <td><span class="badge gray">认证</span></td>
+            <td class="mono" style="font-size:11px">admin</td>
+            <td style="font-size:11.5px;color:var(--text-2)">登录成功</td>
+            <td style="font-size:11px;color:var(--text-3)">127.0.0.1</td>
+          </tr>
+          
+          <tr>
+            <td style="font-size:11.5px;color:var(--text-3)">2026-12-10 10:08:16</td>
+            <td>系统管理员</td>
+            <td><b>登录</b></td>
+            <td><span class="badge gray">认证</span></td>
+            <td class="mono" style="font-size:11px">admin</td>
+            <td style="font-size:11.5px;color:var(--text-2)">登录成功</td>
+            <td style="font-size:11px;color:var(--text-3)">127.0.0.1</td>
+          </tr>
+          
+          <tr>
+            <td style="font-size:11.5px;color:var(--text-3)">2026-12-10 10:05:54</td>
+            <td>系统管理员</td>
+            <td><b>登录</b></td>
+            <td><span class="badge gray">认证</span></td>
+            <td class="mono" style="font-size:11px">admin</td>
+            <td style="font-size:11.5px;color:var(--text-2)">登录成功</td>
+            <td style="font-size:11px;color:var(--text-3)">127.0.0.1</td>
+          </tr>
+          
+          <tr>
+            <td style="font-size:11.5px;color:var(--text-3)">2026-12-10 10:01:31</td>
+            <td>系统管理员</td>
+            <td><b>登录</b></td>
+            <td><span class="badge gray">认证</span></td>
+            <td class="mono" style="font-size:11px">admin</td>
+            <td style="font-size:11.5px;color:var(--text-2)">登录成功</td>
+            <td style="font-size:11px;color:var(--text-3)">127.0.0.1</td>
+          </tr>
+          
+          <tr>
+            <td style="font-size:11.5px;color:var(--text-3)">2026-12-10 09:52:21</td>
+            <td>系统管理员</td>
+            <td><b>生成报告</b></td>
+            <td><span class="badge gray">报告中心</span></td>
+            <td class="mono" style="font-size:11px">RP20261210ABDF13</td>
+            <td style="font-size:11.5px;color:var(--text-2)">{&#34;template&#34;: &#34;RT01&#34;, &#34;period&#34;: &#34;2025…</td>
+            <td style="font-size:11px;color:var(--text-3)">127.0.0.1</td>
+          </tr>
+          
+          <tr>
+            <td style="font-size:11.5px;color:var(--text-3)">2026-12-10 09:52:08</td>
+            <td>系统管理员</td>
+            <td><b>登录</b></td>
+            <td><span class="badge gray">认证</span></td>
+            <td class="mono" style="font-size:11px">admin</td>
+            <td style="font-size:11.5px;color:var(--text-2)">登录成功</td>
+            <td style="font-size:11px;color:var(--text-3)">127.0.0.1</td>
+          </tr>
+          
+          <tr>
+            <td style="font-size:11.5px;color:var(--text-3)">2026-12-09 17:55:00</td>
+            <td>系统管理员</td>
+            <td><b>登录</b></td>
+            <td><span class="badge gray">认证</span></td>
+            <td class="mono" style="font-size:11px">admin</td>
+            <td style="font-size:11.5px;color:var(--text-2)">登录成功</td>
+            <td style="font-size:11px;color:var(--text-3)">127.0.0.1</td>
+          </tr>
+          
+          <tr>
+            <td style="font-size:11.5px;color:var(--text-3)">2026-12-09 12:18:37</td>
+            <td>系统管理员</td>
+            <td><b>执行模型</b></td>
+            <td><span class="badge gray">风控模型</span></td>
+            <td class="mono" style="font-size:11px">M01</td>
+            <td style="font-size:11.5px;color:var(--text-2)">{&#34;run_no&#34;: &#34;R20261209121837DB58&#34;, &#34;m…</td>
+            <td style="font-size:11px;color:var(--text-3)">127.0.0.1</td>
+          </tr>
+          
+          <tr>
+            <td style="font-size:11.5px;color:var(--text-3)">2026-12-09 12:18:36</td>
+            <td>系统管理员</td>
+            <td><b>登录</b></td>
+            <td><span class="badge gray">认证</span></td>
+            <td class="mono" style="font-size:11px">admin</td>
+            <td style="font-size:11.5px;color:var(--text-2)">登录成功</td>
+            <td style="font-size:11px;color:var(--text-3)">127.0.0.1</td>
+          </tr>
+          
+          <tr>
+            <td style="font-size:11.5px;color:var(--text-3)">2026-12-09 11:15:09</td>
+            <td>系统管理员</td>
+            <td><b>生成报告</b></td>
+            <td><span class="badge gray">报告中心</span></td>
+            <td class="mono" style="font-size:11px">RP20261209EF18A5</td>
+            <td style="font-size:11.5px;color:var(--text-2)">{&#34;template&#34;: &#34;RT01&#34;, &#34;period&#34;: &#34;2025…</td>
+            <td style="font-size:11px;color:var(--text-3)">127.0.0.1</td>
+          </tr>
+          
+          <tr>
+            <td style="font-size:11.5px;color:var(--text-3)">2026-12-09 11:15:09</td>
+            <td>系统管理员</td>
+            <td><b>登录</b></td>
+            <td><span class="badge gray">认证</span></td>
+            <td class="mono" style="font-size:11px">admin</td>
+            <td style="font-size:11.5px;color:var(--text-2)">登录成功</td>
+            <td style="font-size:11px;color:var(--text-3)">127.0.0.1</td>
+          </tr>
+          
+          <tr>
+            <td style="font-size:11.5px;color:var(--text-3)">2026-12-09 11:13:50</td>
+            <td>系统管理员</td>
+            <td><b>新增知识</b></td>
+            <td><span class="badge gray">制度知识库</span></td>
+            <td class="mono" style="font-size:11px">K13</td>
+            <td style="font-size:11.5px;color:var(--text-2)">{&#34;title&#34;: &#34;测试条目&#34;}</td>
+            <td style="font-size:11px;color:var(--text-3)">127.0.0.1</td>
+          </tr>
+          
+          <tr>
+            <td style="font-size:11.5px;color:var(--text-3)">2026-12-09 11:13:50</td>
+            <td>系统管理员</td>
+            <td><b>生成报告</b></td>
+            <td><span class="badge gray">报告中心</span></td>
+            <td class="mono" style="font-size:11px">RP2026120954B313</td>
+            <td style="font-size:11.5px;color:var(--text-2)">{&#34;template&#34;: &#34;RT01&#34;, &#34;period&#34;: &#34;2025…</td>
+            <td style="font-size:11px;color:var(--text-3)">127.0.0.1</td>
+          </tr>
+          
+          <tr>
+            <td style="font-size:11.5px;color:var(--text-3)">2026-12-09 11:13:50</td>
+            <td>系统管理员</td>
+            <td><b>批量变更预警</b></td>
+            <td><span class="badge gray">预警管理</span></td>
+            <td class="mono" style="font-size:11px"></td>
+            <td style="font-size:11.5px;color:var(--text-2)">{&#34;target&#34;: &#34;已确认&#34;, &#34;count&#34;: 0}</td>
+            <td style="font-size:11px;color:var(--text-3)">127.0.0.1</td>
+          </tr>
+          
+          <tr>
+            <td style="font-size:11.5px;color:var(--text-3)">2026-12-09 11:13:50</td>
+            <td>系统管理员</td>
+            <td><b>模型试算</b></td>
+            <td><span class="badge gray">风控模型</span></td>
+            <td class="mono" style="font-size:11px">M01</td>
+            <td style="font-size:11.5px;color:var(--text-2)">{&#34;ent&#34;: &#34;SEG01-01&#34;, &#34;score&#34;: 25.0}</td>
+            <td style="font-size:11px;color:var(--text-3)">127.0.0.1</td>
+          </tr>
+          
+          <tr>
+            <td style="font-size:11.5px;color:var(--text-3)">2026-12-09 11:13:50</td>
+            <td>系统管理员</td>
+            <td><b>执行模型</b></td>
+            <td><span class="badge gray">风控模型</span></td>
+            <td class="mono" style="font-size:11px">M01</td>
+            <td style="font-size:11.5px;color:var(--text-2)">{&#34;run_no&#34;: &#34;R20261209111349DC18&#34;, &#34;m…</td>
+            <td style="font-size:11px;color:var(--text-3)">127.0.0.1</td>
+          </tr>
+          
+          <tr>
+            <td style="font-size:11.5px;color:var(--text-3)">2026-12-09 11:13:49</td>
+            <td>系统管理员</td>
+            <td><b>登录</b></td>
+            <td><span class="badge gray">认证</span></td>
+            <td class="mono" style="font-size:11px">admin</td>
+            <td style="font-size:11.5px;color:var(--text-2)">登录成功</td>
+            <td style="font-size:11px;color:var(--text-3)">127.0.0.1</td>
+          </tr>
+          
+          <tr>
+            <td style="font-size:11.5px;color:var(--text-3)">2026-12-09 11:13:11</td>
+            <td>系统管理员</td>
+            <td><b>登录</b></td>
+            <td><span class="badge gray">认证</span></td>
+            <td class="mono" style="font-size:11px">admin</td>
+            <td style="font-size:11.5px;color:var(--text-2)">登录成功</td>
+            <td style="font-size:11px;color:var(--text-3)">127.0.0.1</td>
+          </tr>
+          
+          <tr>
+            <td style="font-size:11.5px;color:var(--text-3)">2026-12-09 11:08:32</td>
+            <td>系统管理员</td>
+            <td><b>登录</b></td>
+            <td><span class="badge gray">认证</span></td>
+            <td class="mono" style="font-size:11px">admin</td>
+            <td style="font-size:11.5px;color:var(--text-2)">登录成功</td>
+            <td style="font-size:11px;color:var(--text-3)">127.0.0.1</td>
+          </tr>
+          
+          <tr>
+            <td style="font-size:11.5px;color:var(--text-3)">2026-12-09 11:08:14</td>
+            <td>系统管理员</td>
+            <td><b>登录</b></td>
+            <td><span class="badge gray">认证</span></td>
+            <td class="mono" style="font-size:11px">admin</td>
+            <td style="font-size:11.5px;color:var(--text-2)">登录成功</td>
+            <td style="font-size:11px;color:var(--text-3)">127.0.0.1</td>
+          </tr>
+          
+          
+        </tbody>
+      </table>
+    </div>
+    
+  </div>
+
+  <div>
+    <div class="card" style="margin-bottom:14px">
+      <div class="card-head"><h3>模块分布</h3></div>
+      <div class="card-body">
+        
+        
+        <div class="hbar">
+          <div class="name">认证</div>
+          <div class="track"><i style="width:100.0%"></i></div>
+          <div class="val">14</div>
+        </div>
+        
+        <div class="hbar">
+          <div class="name">风控模型</div>
+          <div class="track"><i style="width:21.4%"></i></div>
+          <div class="val">3</div>
+        </div>
+        
+        <div class="hbar">
+          <div class="name">报告中心</div>
+          <div class="track"><i style="width:21.4%"></i></div>
+          <div class="val">3</div>
+        </div>
+        
+        <div class="hbar">
+          <div class="name">预警管理</div>
+          <div class="track"><i style="width:7.1%"></i></div>
+          <div class="val">1</div>
+        </div>
+        
+        <div class="hbar">
+          <div class="name">制度知识库</div>
+          <div class="track"><i style="width:7.1%"></i></div>
+          <div class="val">1</div>
+        </div>
+        
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h3>近七日操作量</h3></div>
+      <div class="card-body tight">
+        <table class="tbl compact">
+          <thead><tr><th>日期</th><th class="num">操作数</th></tr></thead>
+          <tbody>
+            
+            <tr><td>2026-12-09</td><td class="num"><b>14</b></td></tr>
+            
+            <tr><td>2026-12-10</td><td class="num"><b>8</b></td></tr>
+            
+            
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+    </div>
+  </div>
+</div>
+<script src="static/js/app.js"></script>
+
+</body>
+</html>

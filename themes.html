@@ -1,0 +1,510 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>数据主题 · 国有企业价值管理风控模型平台</title>
+  <link rel="stylesheet" href="static/css/app.css">
+
+    <style>
+      .notion-demo{position:sticky;top:0;z-index:99;padding:9px 16px;font-size:13px;
+        background:#eff6ff;color:#1e40af;border-bottom:1px solid #bfdbfe;text-align:center}
+      .demo-off{display:inline-block;padding:4px 10px;font-size:12px;color:#94a3b8;
+        background:#f1f5f9;border-radius:4px;border:1px dashed #cbd5e1}
+    </style>
+    </head>
+<body><div class="notion-demo">演示模式：本站在线展示的是预置数据的静态快照，模型执行、预警处置、配置修改等写操作已关闭。</div>
+
+
+
+
+  
+
+
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-name">国有企业价值管理<br>风控模型平台</div>
+      <div class="brand-sub">V1.0 · VALUE RISK MODEL</div>
+    </div>
+    <nav class="nav">
+      
+      
+        
+        
+        
+          <div class="nav-group">总览</div>
+          
+            <a href="index.html" class="" title="风险驾驶舱">
+              <i class="dot"></i><span>风险驾驶舱</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">监管对象</div>
+          
+            <a href="enterprises.html" class="" title="企业档案">
+              <i class="dot"></i><span>企业档案</span>
+            </a>
+          
+            <a href="equity.html" class="" title="股权穿透">
+              <i class="dot"></i><span>股权穿透</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">口径与模型</div>
+          
+            <a href="indicators.html" class="" title="价值指标">
+              <i class="dot"></i><span>价值指标</span>
+            </a>
+          
+            <a href="models.html" class="" title="风控模型">
+              <i class="dot"></i><span>风控模型</span>
+            </a>
+          
+            <a href="runs.html" class="" title="模型测算">
+              <i class="dot"></i><span>模型测算</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">预警与处置</div>
+          
+            <a href="alerts.html" class="" title="预警管理">
+              <i class="dot"></i><span>预警管理</span>
+            </a>
+          
+            <a href="disposals.html" class="" title="处置闭环">
+              <i class="dot"></i><span>处置闭环</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">评价与报告</div>
+          
+            <a href="value.html" class="" title="价值评估">
+              <i class="dot"></i><span>价值评估</span>
+            </a>
+          
+            <a href="reports.html" class="" title="报告中心">
+              <i class="dot"></i><span>报告中心</span>
+            </a>
+          
+            <a href="maturity.html" class="" title="成熟度评价">
+              <i class="dot"></i><span>成熟度评价</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">数据底座</div>
+          
+            <a href="themes.html" class="on" title="数据主题">
+              <i class="dot"></i><span>数据主题</span>
+            </a>
+          
+            <a href="knowledge.html" class="" title="制度知识库">
+              <i class="dot"></i><span>制度知识库</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">系统</div>
+          
+            <a href="system-users.html" class="" title="系统管理">
+              <i class="dot"></i><span>系统管理</span>
+            </a>
+          
+        
+      
+    </nav>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="page-title">数据主题域</div>
+      <div class="spacer"></div>
+      <div class="meta">报告期 2025-09</div>
+      <div class="user">
+        <div class="avatar">系</div>
+        <div>
+          <div>系统管理员</div>
+          <div style="font-size:11px;color:var(--text-3)">
+            系统管理员
+          </div>
+        </div>
+        <a href="system-profile.html" style="margin-left:6px">个人中心</a>
+        <a href="index.html" style="color:var(--text-3);margin-left:4px">退出</a>
+      </div>
+    </div>
+    <div class="content">
+      
+<div class="grid g5" style="margin-bottom:14px">
+  <div class="card kpi accent">
+    <div class="label">一级主题域</div>
+    <div class="value">15<small>个</small></div>
+    <div class="foot">对应国资监管数据采集标准 3.0</div>
+  </div>
+  <div class="card kpi purple">
+    <div class="label">二级主题域</div>
+    <div class="value">39<small>个</small></div>
+    <div class="foot">本期纳入采集范围</div>
+  </div>
+  <div class="card kpi green">
+    <div class="label">采集数据表</div>
+    <div class="value">552<small>张</small></div>
+    <div class="foot">标准规划口径</div>
+  </div>
+  <div class="card kpi orange">
+    <div class="label">数据项</div>
+    <div class="value">29,069<small>个</small></div>
+    <div class="foot">财务域约占全部字段一半</div>
+  </div>
+  <div class="card kpi blue" style="border-top:3px solid var(--cyan)">
+    <div class="label">本期落地率</div>
+    <div class="value">80.0<small>%</small></div>
+    <div class="foot">12 / 15 个主题域已上线</div>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-head">
+    <h3>主题域采集规模</h3>
+    <span class="sub">按采集表数量降序，点击进入查看采集表明细</span>
+    <div class="spacer"></div>
+    <a class="btn sm" href="quality.html">数据质量</a>
+  </div>
+  <div class="card-body tight">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th style="width:56px">序号</th>
+          <th>主题域名称</th>
+          <th style="width:100px">代码</th>
+          <th class="num">采集表数</th>
+          <th class="num">数据项数</th>
+          <th class="num">二级域</th>
+          <th style="width:170px">映射完成率</th>
+          <th style="width:100px">本期范围</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        
+        <tr>
+          <td style="color:var(--text-3)">1</td>
+          <td><a href="theme-T01.html"><b>财管运行</b></a></td>
+          <td class="mono">T01</td>
+          <td class="num">108</td>
+          <td class="num">11,418</td>
+          <td class="num">5</td>
+          <td>
+            <div class="bar"><i style="width:74.14%;background:var(--orange)"></i></div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">74.14%</div>
+          </td>
+          <td>
+            <span class="badge green">纳入</span>
+          </td>
+          <td><a class="btn sm" href="theme-T01.html">明细</a></td>
+        </tr>
+        
+        <tr>
+          <td style="color:var(--text-3)">2</td>
+          <td><a href="themes.html"><b>科技创新</b></a></td>
+          <td class="mono">T02</td>
+          <td class="num">69</td>
+          <td class="num">2,874</td>
+          <td class="num">3</td>
+          <td>
+            <div class="bar"><i style="width:69.44%;background:var(--orange)"></i></div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">69.44%</div>
+          </td>
+          <td>
+            <span class="badge green">纳入</span>
+          </td>
+          <td><a class="btn sm" href="themes.html">明细</a></td>
+        </tr>
+        
+        <tr>
+          <td style="color:var(--text-3)">3</td>
+          <td><a href="themes.html"><b>资本管理</b></a></td>
+          <td class="mono">T03</td>
+          <td class="num">60</td>
+          <td class="num">2,310</td>
+          <td class="num">3</td>
+          <td>
+            <div class="bar"><i style="width:86.11%;background:var(--orange)"></i></div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">86.11%</div>
+          </td>
+          <td>
+            <span class="badge green">纳入</span>
+          </td>
+          <td><a class="btn sm" href="themes.html">明细</a></td>
+        </tr>
+        
+        <tr>
+          <td style="color:var(--text-3)">4</td>
+          <td><a href="themes.html"><b>社会责任</b></a></td>
+          <td class="mono">T04</td>
+          <td class="num">56</td>
+          <td class="num">1,988</td>
+          <td class="num">3</td>
+          <td>
+            <div class="bar"><i style="width:86.11%;background:var(--orange)"></i></div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">86.11%</div>
+          </td>
+          <td>
+            <span class="badge green">纳入</span>
+          </td>
+          <td><a class="btn sm" href="themes.html">明细</a></td>
+        </tr>
+        
+        <tr>
+          <td style="color:var(--text-3)">5</td>
+          <td><a href="themes.html"><b>国际经营</b></a></td>
+          <td class="mono">T05</td>
+          <td class="num">43</td>
+          <td class="num">1,725</td>
+          <td class="num">3</td>
+          <td>
+            <div class="bar"><i style="width:78.79%;background:var(--orange)"></i></div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">78.79%</div>
+          </td>
+          <td>
+            <span class="badge green">纳入</span>
+          </td>
+          <td><a class="btn sm" href="themes.html">明细</a></td>
+        </tr>
+        
+        <tr>
+          <td style="color:var(--text-3)">6</td>
+          <td><a href="themes.html"><b>干部人才</b></a></td>
+          <td class="mono">T06</td>
+          <td class="num">36</td>
+          <td class="num">1,436</td>
+          <td class="num">3</td>
+          <td>
+            <div class="bar"><i style="width:76.67%;background:var(--orange)"></i></div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">76.67%</div>
+          </td>
+          <td>
+            <span class="badge green">纳入</span>
+          </td>
+          <td><a class="btn sm" href="themes.html">明细</a></td>
+        </tr>
+        
+        <tr>
+          <td style="color:var(--text-3)">7</td>
+          <td><a href="themes.html"><b>综合管理</b></a></td>
+          <td class="mono">T07</td>
+          <td class="num">34</td>
+          <td class="num">1,290</td>
+          <td class="num">3</td>
+          <td>
+            <div class="bar"><i style="width:93.33%;background:var(--green)"></i></div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">93.33%</div>
+          </td>
+          <td>
+            <span class="badge green">纳入</span>
+          </td>
+          <td><a class="btn sm" href="themes.html">明细</a></td>
+        </tr>
+        
+        <tr>
+          <td style="color:var(--text-3)">8</td>
+          <td><a href="themes.html"><b>产权管理</b></a></td>
+          <td class="mono">T08</td>
+          <td class="num">33</td>
+          <td class="num">1,418</td>
+          <td class="num">3</td>
+          <td>
+            <div class="bar"><i style="width:81.48%;background:var(--orange)"></i></div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">81.48%</div>
+          </td>
+          <td>
+            <span class="badge green">纳入</span>
+          </td>
+          <td><a class="btn sm" href="themes.html">明细</a></td>
+        </tr>
+        
+        <tr>
+          <td style="color:var(--text-3)">9</td>
+          <td><a href="themes.html"><b>党建管理</b></a></td>
+          <td class="mono">T09</td>
+          <td class="num">31</td>
+          <td class="num">1,120</td>
+          <td class="num">2</td>
+          <td>
+            <div class="bar"><i style="width:79.17%;background:var(--orange)"></i></div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">79.17%</div>
+          </td>
+          <td>
+            <span class="badge gray">暂缓</span>
+          </td>
+          <td><a class="btn sm" href="themes.html">明细</a></td>
+        </tr>
+        
+        <tr>
+          <td style="color:var(--text-3)">10</td>
+          <td><a href="themes.html"><b>投资监管</b></a></td>
+          <td class="mono">T10</td>
+          <td class="num">28</td>
+          <td class="num">1,215</td>
+          <td class="num">2</td>
+          <td>
+            <div class="bar"><i style="width:100.0%;background:var(--green)"></i></div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">100.0%</div>
+          </td>
+          <td>
+            <span class="badge green">纳入</span>
+          </td>
+          <td><a class="btn sm" href="themes.html">明细</a></td>
+        </tr>
+        
+        <tr>
+          <td style="color:var(--text-3)">11</td>
+          <td><a href="themes.html"><b>综合监督</b></a></td>
+          <td class="mono">T11</td>
+          <td class="num">25</td>
+          <td class="num">986</td>
+          <td class="num">2</td>
+          <td>
+            <div class="bar"><i style="width:66.67%;background:var(--orange)"></i></div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">66.67%</div>
+          </td>
+          <td>
+            <span class="badge green">纳入</span>
+          </td>
+          <td><a class="btn sm" href="themes.html">明细</a></td>
+        </tr>
+        
+        <tr>
+          <td style="color:var(--text-3)">12</td>
+          <td><a href="themes.html"><b>国企改革</b></a></td>
+          <td class="mono">T12</td>
+          <td class="num">17</td>
+          <td class="num">642</td>
+          <td class="num">2</td>
+          <td>
+            <div class="bar"><i style="width:94.12%;background:var(--green)"></i></div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">94.12%</div>
+          </td>
+          <td>
+            <span class="badge gray">暂缓</span>
+          </td>
+          <td><a class="btn sm" href="themes.html">明细</a></td>
+        </tr>
+        
+        <tr>
+          <td style="color:var(--text-3)">13</td>
+          <td><a href="themes.html"><b>考核分配</b></a></td>
+          <td class="mono">T13</td>
+          <td class="num">9</td>
+          <td class="num">402</td>
+          <td class="num">2</td>
+          <td>
+            <div class="bar"><i style="width:77.78%;background:var(--orange)"></i></div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">77.78%</div>
+          </td>
+          <td>
+            <span class="badge green">纳入</span>
+          </td>
+          <td><a class="btn sm" href="themes.html">明细</a></td>
+        </tr>
+        
+        <tr>
+          <td style="color:var(--text-3)">14</td>
+          <td><a href="themes.html"><b>法治合规</b></a></td>
+          <td class="mono">T14</td>
+          <td class="num">2</td>
+          <td class="num">158</td>
+          <td class="num">2</td>
+          <td>
+            <div class="bar"><i style="width:100.0%;background:var(--green)"></i></div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">100.0%</div>
+          </td>
+          <td>
+            <span class="badge gray">暂缓</span>
+          </td>
+          <td><a class="btn sm" href="themes.html">明细</a></td>
+        </tr>
+        
+        <tr>
+          <td style="color:var(--text-3)">15</td>
+          <td><a href="themes.html"><b>公共信息</b></a></td>
+          <td class="mono">T15</td>
+          <td class="num">1</td>
+          <td class="num">87</td>
+          <td class="num">1</td>
+          <td>
+            <div class="bar"><i style="width:100.0%;background:var(--green)"></i></div>
+            <div style="font-size:11px;color:var(--text-3);margin-top:3px">100.0%</div>
+          </td>
+          <td>
+            <span class="badge green">纳入</span>
+          </td>
+          <td><a class="btn sm" href="themes.html">明细</a></td>
+        </tr>
+        
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-head"><h3>采集标准说明</h3></div>
+  <div class="card-body">
+    <div class="grid g3">
+      <div style="padding:14px;background:#f8fafc;border-radius:6px">
+        <div style="font-weight:600;font-size:12.5px;margin-bottom:8px">主题域划分</div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.9">
+          采集标准 3.0 规划 16 个一级业务主题域、56 个二级业务主题域。
+          本期结合当期采集需求，纳入 15 个一级域、40 个二级域，
+          共 552 张采集表、21139 个数据项。
+        </div>
+      </div>
+      <div style="padding:14px;background:#f8fafc;border-radius:6px">
+        <div style="font-weight:600;font-size:12.5px;margin-bottom:8px">重心仍在财会</div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.9">
+          财务监管一个二级域即占 108 张表、11418 个字段，接近全部字段的一半。
+          平台采用先穿透财务域、再向其他领域扩展的实施路径。
+        </div>
+      </div>
+      <div style="padding:14px;background:#f8fafc;border-radius:6px">
+        <div style="font-weight:600;font-size:12.5px;margin-bottom:8px">映射与质量</div>
+        <div style="font-size:12px;color:var(--text-2);line-height:1.9">
+          采集表需完成字段级映射后方可供模型调用。系统按表统计映射完成率，
+          并对导入数据执行缺失、非数值、重复与勾稽校验。
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    </div>
+  </div>
+</div>
+<script src="static/js/app.js"></script>
+
+</body>
+</html>

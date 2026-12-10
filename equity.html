@@ -1,0 +1,1145 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>股权穿透 · 国有企业价值管理风控模型平台</title>
+  <link rel="stylesheet" href="static/css/app.css">
+
+    <style>
+      .notion-demo{position:sticky;top:0;z-index:99;padding:9px 16px;font-size:13px;
+        background:#eff6ff;color:#1e40af;border-bottom:1px solid #bfdbfe;text-align:center}
+      .demo-off{display:inline-block;padding:4px 10px;font-size:12px;color:#94a3b8;
+        background:#f1f5f9;border-radius:4px;border:1px dashed #cbd5e1}
+    </style>
+    </head>
+<body><div class="notion-demo">演示模式：本站在线展示的是预置数据的静态快照，模型执行、预警处置、配置修改等写操作已关闭。</div>
+
+
+
+
+  
+
+
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-name">国有企业价值管理<br>风控模型平台</div>
+      <div class="brand-sub">V1.0 · VALUE RISK MODEL</div>
+    </div>
+    <nav class="nav">
+      
+      
+        
+        
+        
+          <div class="nav-group">总览</div>
+          
+            <a href="index.html" class="" title="风险驾驶舱">
+              <i class="dot"></i><span>风险驾驶舱</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">监管对象</div>
+          
+            <a href="enterprises.html" class="" title="企业档案">
+              <i class="dot"></i><span>企业档案</span>
+            </a>
+          
+            <a href="equity.html" class="on" title="股权穿透">
+              <i class="dot"></i><span>股权穿透</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">口径与模型</div>
+          
+            <a href="indicators.html" class="" title="价值指标">
+              <i class="dot"></i><span>价值指标</span>
+            </a>
+          
+            <a href="models.html" class="" title="风控模型">
+              <i class="dot"></i><span>风控模型</span>
+            </a>
+          
+            <a href="runs.html" class="" title="模型测算">
+              <i class="dot"></i><span>模型测算</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">预警与处置</div>
+          
+            <a href="alerts.html" class="" title="预警管理">
+              <i class="dot"></i><span>预警管理</span>
+            </a>
+          
+            <a href="disposals.html" class="" title="处置闭环">
+              <i class="dot"></i><span>处置闭环</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">评价与报告</div>
+          
+            <a href="value.html" class="" title="价值评估">
+              <i class="dot"></i><span>价值评估</span>
+            </a>
+          
+            <a href="reports.html" class="" title="报告中心">
+              <i class="dot"></i><span>报告中心</span>
+            </a>
+          
+            <a href="maturity.html" class="" title="成熟度评价">
+              <i class="dot"></i><span>成熟度评价</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">数据底座</div>
+          
+            <a href="themes.html" class="" title="数据主题">
+              <i class="dot"></i><span>数据主题</span>
+            </a>
+          
+            <a href="knowledge.html" class="" title="制度知识库">
+              <i class="dot"></i><span>制度知识库</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">系统</div>
+          
+            <a href="system-users.html" class="" title="系统管理">
+              <i class="dot"></i><span>系统管理</span>
+            </a>
+          
+        
+      
+    </nav>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="page-title">股权穿透</div>
+      <div class="spacer"></div>
+      <div class="meta">报告期 2025-09</div>
+      <div class="user">
+        <div class="avatar">系</div>
+        <div>
+          <div>系统管理员</div>
+          <div style="font-size:11px;color:var(--text-3)">
+            系统管理员
+          </div>
+        </div>
+        <a href="system-profile.html" style="margin-left:6px">个人中心</a>
+        <a href="index.html" style="color:var(--text-3);margin-left:4px">退出</a>
+      </div>
+    </div>
+    <div class="content">
+      
+<div class="grid g4" style="margin-bottom:14px">
+  <div class="card kpi accent">
+    <div class="label">股权关系</div>
+    <div class="value">82<small>条</small></div>
+    <div class="foot">集团—事业部—企业三级持股关系</div>
+  </div>
+  <div class="card kpi red">
+    <div class="label">名义持股</div>
+    <div class="value">6<small>条</small></div>
+    <div class="foot">存在代持、挂靠等虚假控股线索</div>
+  </div>
+  <div class="card kpi orange">
+    <div class="label">最大穿透层级</div>
+    <div class="value">6<small>级</small></div>
+    <div class="foot">监管要求管理层级不超过四级</div>
+  </div>
+  <div class="card kpi red">
+    <div class="label">超限链条</div>
+    <div class="value">6<small>条</small></div>
+    <div class="foot">向下穿透层级超过四级的持股链</div>
+  </div>
+</div>
+
+<div class="grid" style="grid-template-columns:1.5fr 1fr;margin-bottom:14px">
+  <div class="card">
+    <div class="card-head">
+      <h3>集团股权全景</h3>
+      <span class="sub">示范国有资本投资控股集团有限公司</span>
+    </div>
+    <div class="card-body">
+      
+      
+      <div style="margin-left:0px;margin-bottom:6px">
+        <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:5px;background:#eff6ff">
+          <span class="badge blue">总部</span>
+          <b style="font-size:12.5px">示范国有资本投资控股集团有限公司</b>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">GJ01</span>
+          <span style="margin-left:auto;font-size:11.5px;color:var(--text-3)">0 户直属企业</span>
+        </div>
+        
+        
+      <div style="margin-left:20px;margin-bottom:6px">
+        <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:5px;background:#f6f8fb">
+          <span class="badge blue">事业部</span>
+          <b style="font-size:12.5px">能源与材料事业部</b>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">GJ0101</span>
+          <span style="margin-left:auto;font-size:11.5px;color:var(--text-3)">0 户直属企业</span>
+        </div>
+        
+        
+      <div style="margin-left:40px;margin-bottom:6px">
+        <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:5px;background:#fafbfd">
+          <span class="badge gray">法人</span>
+          <b style="font-size:12.5px">示范能源控股有限公司</b>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">SEG01</span>
+          <span style="margin-left:auto;font-size:11.5px;color:var(--text-3)">17 户直属企业</span>
+        </div>
+        
+        <div style="margin:6px 0 6px 14px">
+          <table class="tbl compact">
+            <thead><tr><th>企业名称</th><th class="num">持股</th><th class="num">控制权</th><th>等级</th><th></th></tr></thead>
+            <tbody>
+              
+              <tr>
+                <td><a href="equity-SEG01-01.html">示范电力开发有限公司</a></td>
+                <td class="num">22.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity-SEG01-01.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">电力开发第二层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">电力开发第三层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">电力开发第四层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">电力开发第五层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范新能源投资有限公司</a></td>
+                <td class="num">51.0%</td>
+                <td class="num">51.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">新能源投资第二层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">新能源投资第三层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge yellow">一般风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">新能源投资第四层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">新能源投资第五层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">新能源投资第六层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge yellow">一般风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范燃气销售有限公司</a></td>
+                <td class="num">70.0%</td>
+                <td class="num">45.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">燃气销售第二层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">燃气销售第三层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">燃气销售第四层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">燃气销售第五层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范热电联产有限公司</a></td>
+                <td class="num">51.0%</td>
+                <td class="num">45.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+            </tbody>
+          </table>
+        </div>
+        
+        
+      </div>
+      
+      <div style="margin-left:40px;margin-bottom:6px">
+        <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:5px;background:#fafbfd">
+          <span class="badge gray">法人</span>
+          <b style="font-size:12.5px">示范化工集团有限公司</b>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">SEG02</span>
+          <span style="margin-left:auto;font-size:11.5px;color:var(--text-3)">14 户直属企业</span>
+        </div>
+        
+        <div style="margin:6px 0 6px 14px">
+          <table class="tbl compact">
+            <thead><tr><th>企业名称</th><th class="num">持股</th><th class="num">控制权</th><th>等级</th><th></th></tr></thead>
+            <tbody>
+              
+              <tr>
+                <td><a href="equity.html">示范精细化工有限公司</a></td>
+                <td class="num">45.0%</td>
+                <td class="num">45.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">精细化工第二层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">精细化工第三层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge yellow">一般风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">精细化工第四层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">精细化工第五层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">精细化工第六层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范化工贸易有限公司</a></td>
+                <td class="num">35.0%</td>
+                <td class="num">15.0%</td>
+                <td><span class="badge yellow">一般风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范新材料科技有限公司</a></td>
+                <td class="num">51.0%</td>
+                <td class="num">35.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范智能装备制造有限公司</a></td>
+                <td class="num">30.0%</td>
+                <td class="num">15.0%</td>
+                <td><span class="badge yellow">一般风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">智能装备制造第二层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">智能装备制造第三层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">智能装备制造第四层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">智能装备制造第五层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范机器人技术有限公司</a></td>
+                <td class="num">22.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+            </tbody>
+          </table>
+        </div>
+        
+        
+      </div>
+      
+      </div>
+      
+      <div style="margin-left:20px;margin-bottom:6px">
+        <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:5px;background:#f6f8fb">
+          <span class="badge blue">事业部</span>
+          <b style="font-size:12.5px">装备与制造事业部</b>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">GJ0102</span>
+          <span style="margin-left:auto;font-size:11.5px;color:var(--text-3)">0 户直属企业</span>
+        </div>
+        
+        
+      <div style="margin-left:40px;margin-bottom:6px">
+        <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:5px;background:#fafbfd">
+          <span class="badge gray">法人</span>
+          <b style="font-size:12.5px">示范智能装备有限公司</b>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">SEG03</span>
+          <span style="margin-left:auto;font-size:11.5px;color:var(--text-3)">9 户直属企业</span>
+        </div>
+        
+        <div style="margin:6px 0 6px 14px">
+          <table class="tbl compact">
+            <thead><tr><th>企业名称</th><th class="num">持股</th><th class="num">控制权</th><th>等级</th><th></th></tr></thead>
+            <tbody>
+              
+              <tr>
+                <td><a href="equity.html">示范重工机械有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">35.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">重工机械第二层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">重工机械第三层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge yellow">一般风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">重工机械第四层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge yellow">一般风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">重工机械第五层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">重工机械第六层投资平台有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范工程服务有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">30.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范建筑安装有限公司</a></td>
+                <td class="num">22.0%</td>
+                <td class="num">22.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范建设投资有限公司</a></td>
+                <td class="num">35.0%</td>
+                <td class="num">22.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+            </tbody>
+          </table>
+        </div>
+        
+        
+      </div>
+      
+      <div style="margin-left:40px;margin-bottom:6px">
+        <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:5px;background:#fafbfd">
+          <span class="badge gray">法人</span>
+          <b style="font-size:12.5px">示范重工机械股份有限公司</b>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">SEG04</span>
+          <span style="margin-left:auto;font-size:11.5px;color:var(--text-3)">5 户直属企业</span>
+        </div>
+        
+        <div style="margin:6px 0 6px 14px">
+          <table class="tbl compact">
+            <thead><tr><th>企业名称</th><th class="num">持股</th><th class="num">控制权</th><th>等级</th><th></th></tr></thead>
+            <tbody>
+              
+              <tr>
+                <td><a href="equity.html">示范交通投资有限公司</a></td>
+                <td class="num">51.0%</td>
+                <td class="num">45.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范高速公路运营有限公司</a></td>
+                <td class="num">51.0%</td>
+                <td class="num">35.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范智慧物流有限公司</a></td>
+                <td class="num">51.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范供应链管理有限公司</a></td>
+                <td class="num">35.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范水务集团有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+            </tbody>
+          </table>
+        </div>
+        
+        
+      </div>
+      
+      </div>
+      
+      <div style="margin-left:20px;margin-bottom:6px">
+        <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:5px;background:#f6f8fb">
+          <span class="badge blue">事业部</span>
+          <b style="font-size:12.5px">基础设施事业部</b>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">GJ0103</span>
+          <span style="margin-left:auto;font-size:11.5px;color:var(--text-3)">0 户直属企业</span>
+        </div>
+        
+        
+      <div style="margin-left:40px;margin-bottom:6px">
+        <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:5px;background:#fafbfd">
+          <span class="badge gray">法人</span>
+          <b style="font-size:12.5px">示范交通建设集团有限公司</b>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">SEG05</span>
+          <span style="margin-left:auto;font-size:11.5px;color:var(--text-3)">4 户直属企业</span>
+        </div>
+        
+        <div style="margin:6px 0 6px 14px">
+          <table class="tbl compact">
+            <thead><tr><th>企业名称</th><th class="num">持股</th><th class="num">控制权</th><th>等级</th><th></th></tr></thead>
+            <tbody>
+              
+              <tr>
+                <td><a href="equity.html">示范环保工程有限公司</a></td>
+                <td class="num">51.0%</td>
+                <td class="num">67.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范股权投资有限公司</a></td>
+                <td class="num">51.0%</td>
+                <td class="num">35.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范融资租赁有限公司</a></td>
+                <td class="num">70.0%</td>
+                <td class="num">15.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范资产管理有限公司</a></td>
+                <td class="num">22.0%</td>
+                <td class="num">51.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+            </tbody>
+          </table>
+        </div>
+        
+        
+      </div>
+      
+      <div style="margin-left:40px;margin-bottom:6px">
+        <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:5px;background:#fafbfd">
+          <span class="badge gray">法人</span>
+          <b style="font-size:12.5px">示范水务环保有限公司</b>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">SEG06</span>
+          <span style="margin-left:auto;font-size:11.5px;color:var(--text-3)">5 户直属企业</span>
+        </div>
+        
+        <div style="margin:6px 0 6px 14px">
+          <table class="tbl compact">
+            <thead><tr><th>企业名称</th><th class="num">持股</th><th class="num">控制权</th><th>等级</th><th></th></tr></thead>
+            <tbody>
+              
+              <tr>
+                <td><a href="equity.html">示范信息科技有限公司</a></td>
+                <td class="num">22.0%</td>
+                <td class="num">51.0%</td>
+                <td><span class="badge yellow">一般风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范云计算服务有限公司</a></td>
+                <td class="num">51.0%</td>
+                <td class="num">51.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范数据服务有限公司</a></td>
+                <td class="num">51.0%</td>
+                <td class="num">30.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范智能研究院有限公司</a></td>
+                <td class="num">51.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范检验检测有限公司</a></td>
+                <td class="num">30.0%</td>
+                <td class="num">51.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+            </tbody>
+          </table>
+        </div>
+        
+        
+      </div>
+      
+      </div>
+      
+      <div style="margin-left:20px;margin-bottom:6px">
+        <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:5px;background:#f6f8fb">
+          <span class="badge blue">事业部</span>
+          <b style="font-size:12.5px">金融与投资事业部</b>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">GJ0104</span>
+          <span style="margin-left:auto;font-size:11.5px;color:var(--text-3)">0 户直属企业</span>
+        </div>
+        
+        
+      <div style="margin-left:40px;margin-bottom:6px">
+        <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:5px;background:#fafbfd">
+          <span class="badge gray">法人</span>
+          <b style="font-size:12.5px">示范资本管理有限公司</b>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">SEG07</span>
+          <span style="margin-left:auto;font-size:11.5px;color:var(--text-3)">4 户直属企业</span>
+        </div>
+        
+        <div style="margin:6px 0 6px 14px">
+          <table class="tbl compact">
+            <thead><tr><th>企业名称</th><th class="num">持股</th><th class="num">控制权</th><th>等级</th><th></th></tr></thead>
+            <tbody>
+              
+              <tr>
+                <td><a href="equity.html">示范国际工程有限公司</a></td>
+                <td class="num">45.0%</td>
+                <td class="num">22.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范海外能源有限公司</a></td>
+                <td class="num">51.0%</td>
+                <td class="num">51.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范国际贸易有限公司</a></td>
+                <td class="num">70.0%</td>
+                <td class="num">15.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范地产开发有限公司</a></td>
+                <td class="num">51.0%</td>
+                <td class="num">35.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+            </tbody>
+          </table>
+        </div>
+        
+        
+      </div>
+      
+      </div>
+      
+      <div style="margin-left:20px;margin-bottom:6px">
+        <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:5px;background:#f6f8fb">
+          <span class="badge blue">事业部</span>
+          <b style="font-size:12.5px">科技创新事业部</b>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">GJ0105</span>
+          <span style="margin-left:auto;font-size:11.5px;color:var(--text-3)">0 户直属企业</span>
+        </div>
+        
+        
+      <div style="margin-left:40px;margin-bottom:6px">
+        <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:5px;background:#fafbfd">
+          <span class="badge gray">法人</span>
+          <b style="font-size:12.5px">示范信息科技有限公司</b>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">SEG08</span>
+          <span style="margin-left:auto;font-size:11.5px;color:var(--text-3)">5 户直属企业</span>
+        </div>
+        
+        <div style="margin:6px 0 6px 14px">
+          <table class="tbl compact">
+            <thead><tr><th>企业名称</th><th class="num">持股</th><th class="num">控制权</th><th>等级</th><th></th></tr></thead>
+            <tbody>
+              
+              <tr>
+                <td><a href="equity.html">示范商业运营有限公司</a></td>
+                <td class="num">35.0%</td>
+                <td class="num">30.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范医药科技有限公司</a></td>
+                <td class="num">22.0%</td>
+                <td class="num">51.0%</td>
+                <td><span class="badge yellow">一般风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范健康产业有限公司</a></td>
+                <td class="num">51.0%</td>
+                <td class="num">22.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范食品加工有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">51.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范文化传媒有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">30.0%</td>
+                <td><span class="badge yellow">一般风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+            </tbody>
+          </table>
+        </div>
+        
+        
+      </div>
+      
+      </div>
+      
+      <div style="margin-left:20px;margin-bottom:6px">
+        <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:5px;background:#f6f8fb">
+          <span class="badge blue">事业部</span>
+          <b style="font-size:12.5px">海外经营事业部</b>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">GJ0106</span>
+          <span style="margin-left:auto;font-size:11.5px;color:var(--text-3)">0 户直属企业</span>
+        </div>
+        
+        
+      <div style="margin-left:40px;margin-bottom:6px">
+        <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:5px;background:#fafbfd">
+          <span class="badge gray">法人</span>
+          <b style="font-size:12.5px">示范国际工程有限公司</b>
+          <span class="mono" style="font-size:11px;color:var(--text-3)">SEG09</span>
+          <span style="margin-left:auto;font-size:11.5px;color:var(--text-3)">4 户直属企业</span>
+        </div>
+        
+        <div style="margin:6px 0 6px 14px">
+          <table class="tbl compact">
+            <thead><tr><th>企业名称</th><th class="num">持股</th><th class="num">控制权</th><th>等级</th><th></th></tr></thead>
+            <tbody>
+              
+              <tr>
+                <td><a href="equity.html">示范旅游发展有限公司</a></td>
+                <td class="num">100.0%</td>
+                <td class="num">51.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范冶金材料有限公司</a></td>
+                <td class="num">30.0%</td>
+                <td class="num">100.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范金属制品有限公司</a></td>
+                <td class="num">35.0%</td>
+                <td class="num">30.0%</td>
+                <td><span class="badge red">重大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+              <tr>
+                <td><a href="equity.html">示范节能服务有限公司</a></td>
+                <td class="num">51.0%</td>
+                <td class="num">35.0%</td>
+                <td><span class="badge orange">较大风险</span></td>
+                <td><a class="btn sm" href="equity.html">展开</a></td>
+              </tr>
+              
+            </tbody>
+          </table>
+        </div>
+        
+        
+      </div>
+      
+      </div>
+      
+      </div>
+      
+    </div>
+  </div>
+
+  <div>
+    <div class="card" style="margin-bottom:14px">
+      <div class="card-head"><h3>多层架构监测</h3><span class="sub">层级超过四级的持股链</span></div>
+      <div class="card-body tight">
+        <table class="tbl compact">
+          <thead><tr><th>链条起点</th><th class="num">层级</th><th class="num">节点</th><th></th></tr></thead>
+          <tbody>
+            
+            <tr>
+              <td>示范新能源投资有限公司<div class="mono" style="font-size:11px">SEG01-02</div></td>
+              <td class="num">
+                <b style="color:var(--red)">6</b>
+              </td>
+              <td class="num">6</td>
+              <td><a class="btn sm" href="equity.html">查看</a></td>
+            </tr>
+            
+            <tr>
+              <td>示范精细化工有限公司<div class="mono" style="font-size:11px">SEG02-01</div></td>
+              <td class="num">
+                <b style="color:var(--red)">6</b>
+              </td>
+              <td class="num">6</td>
+              <td><a class="btn sm" href="equity.html">查看</a></td>
+            </tr>
+            
+            <tr>
+              <td>示范重工机械有限公司<div class="mono" style="font-size:11px">SEG03-01</div></td>
+              <td class="num">
+                <b style="color:var(--red)">6</b>
+              </td>
+              <td class="num">6</td>
+              <td><a class="btn sm" href="equity.html">查看</a></td>
+            </tr>
+            
+            <tr>
+              <td>示范电力开发有限公司<div class="mono" style="font-size:11px">SEG01-01</div></td>
+              <td class="num">
+                <b style="color:var(--red)">5</b>
+              </td>
+              <td class="num">5</td>
+              <td><a class="btn sm" href="equity-SEG01-01.html">查看</a></td>
+            </tr>
+            
+            <tr>
+              <td>示范燃气销售有限公司<div class="mono" style="font-size:11px">SEG01-03</div></td>
+              <td class="num">
+                <b style="color:var(--red)">5</b>
+              </td>
+              <td class="num">5</td>
+              <td><a class="btn sm" href="equity.html">查看</a></td>
+            </tr>
+            
+            <tr>
+              <td>示范智能装备制造有限公司<div class="mono" style="font-size:11px">SEG02-04</div></td>
+              <td class="num">
+                <b style="color:var(--red)">5</b>
+              </td>
+              <td class="num">5</td>
+              <td><a class="btn sm" href="equity.html">查看</a></td>
+            </tr>
+            
+            
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h3>名义持股线索</h3><span class="sub">需核实实际控制关系</span></div>
+      <div class="card-body tight">
+        <table class="tbl compact">
+          <thead><tr><th>上级</th><th>下级</th><th class="num">持股</th><th class="num">表决权</th></tr></thead>
+          <tbody>
+            
+            <tr>
+              <td class="mono" style="font-size:11px">SEG02</td>
+              <td><a href="equity.html">示范化工贸易有限公司</a></td>
+              <td class="num">15.0%</td>
+              <td class="num" style="color:var(--red)">15.0%</td>
+            </tr>
+            
+            <tr>
+              <td class="mono" style="font-size:11px">SEG02</td>
+              <td><a href="equity.html">示范智能装备制造有限公司</a></td>
+              <td class="num">15.0%</td>
+              <td class="num" style="color:var(--red)">10.0%</td>
+            </tr>
+            
+            <tr>
+              <td class="mono" style="font-size:11px">SEG03</td>
+              <td><a href="equity.html">示范建设投资有限公司</a></td>
+              <td class="num">22.0%</td>
+              <td class="num" style="color:var(--red)">10.0%</td>
+            </tr>
+            
+            <tr>
+              <td class="mono" style="font-size:11px">SEG07</td>
+              <td><a href="equity.html">示范国际工程有限公司</a></td>
+              <td class="num">22.0%</td>
+              <td class="num" style="color:var(--red)">10.0%</td>
+            </tr>
+            
+            <tr>
+              <td class="mono" style="font-size:11px">SEG07</td>
+              <td><a href="equity.html">示范国际贸易有限公司</a></td>
+              <td class="num">15.0%</td>
+              <td class="num" style="color:var(--red)">10.0%</td>
+            </tr>
+            
+            <tr>
+              <td class="mono" style="font-size:11px">SEG08</td>
+              <td><a href="equity.html">示范健康产业有限公司</a></td>
+              <td class="num">22.0%</td>
+              <td class="num" style="color:var(--red)">22.0%</td>
+            </tr>
+            
+            
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="card">
+  <div class="card-head"><h3>股权关系登记</h3><span class="sub">用于补录缺失的持股链条</span></div>
+  <div class="card-body">
+    <form class="form-row" method="post" action="/api/equity/link">
+      <input class="input" name="parent_code" placeholder="上级企业代码" style="width:160px" required>
+      <input class="input" name="child_code" placeholder="下级企业代码" style="width:160px" required>
+      <input class="input" name="hold_ratio" placeholder="持股比例" type="number" step="0.01" style="width:110px" value="100">
+      <input class="input" name="vote_ratio" placeholder="表决权比例" type="number" step="0.01" style="width:120px" value="100">
+      <select class="input" name="link_type" style="width:120px">
+        <option value="直接持股">直接持股</option>
+        <option value="间接持股">间接持股</option>
+        <option value="名义持股">名义持股</option>
+        <option value="交叉持股">交叉持股</option>
+      </select>
+      <label style="font-size:12px;color:var(--text-2);display:flex;align-items:center;gap:5px">
+        <input type="checkbox" name="is_nominal" value="1"> 标记为代持
+      </label>
+      <button class="btn primary" type="submit">登记</button>
+    </form>
+  </div>
+</div>
+
+
+    </div>
+  </div>
+</div>
+<script src="static/js/app.js"></script>
+
+</body>
+</html>

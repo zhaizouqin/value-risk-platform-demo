@@ -1,0 +1,975 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>示范电力开发有限公司 · 国有企业价值管理风控模型平台</title>
+  <link rel="stylesheet" href="static/css/app.css">
+
+    <style>
+      .notion-demo{position:sticky;top:0;z-index:99;padding:9px 16px;font-size:13px;
+        background:#eff6ff;color:#1e40af;border-bottom:1px solid #bfdbfe;text-align:center}
+      .demo-off{display:inline-block;padding:4px 10px;font-size:12px;color:#94a3b8;
+        background:#f1f5f9;border-radius:4px;border:1px dashed #cbd5e1}
+    </style>
+    </head>
+<body><div class="notion-demo">演示模式：本站在线展示的是预置数据的静态快照，模型执行、预警处置、配置修改等写操作已关闭。</div>
+
+
+
+
+  
+
+
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-name">国有企业价值管理<br>风控模型平台</div>
+      <div class="brand-sub">V1.0 · VALUE RISK MODEL</div>
+    </div>
+    <nav class="nav">
+      
+      
+        
+        
+        
+          <div class="nav-group">总览</div>
+          
+            <a href="index.html" class="" title="风险驾驶舱">
+              <i class="dot"></i><span>风险驾驶舱</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">监管对象</div>
+          
+            <a href="enterprises.html" class="on" title="企业档案">
+              <i class="dot"></i><span>企业档案</span>
+            </a>
+          
+            <a href="equity.html" class="" title="股权穿透">
+              <i class="dot"></i><span>股权穿透</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">口径与模型</div>
+          
+            <a href="indicators.html" class="" title="价值指标">
+              <i class="dot"></i><span>价值指标</span>
+            </a>
+          
+            <a href="models.html" class="" title="风控模型">
+              <i class="dot"></i><span>风控模型</span>
+            </a>
+          
+            <a href="runs.html" class="" title="模型测算">
+              <i class="dot"></i><span>模型测算</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">预警与处置</div>
+          
+            <a href="alerts.html" class="" title="预警管理">
+              <i class="dot"></i><span>预警管理</span>
+            </a>
+          
+            <a href="disposals.html" class="" title="处置闭环">
+              <i class="dot"></i><span>处置闭环</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">评价与报告</div>
+          
+            <a href="value.html" class="" title="价值评估">
+              <i class="dot"></i><span>价值评估</span>
+            </a>
+          
+            <a href="reports.html" class="" title="报告中心">
+              <i class="dot"></i><span>报告中心</span>
+            </a>
+          
+            <a href="maturity.html" class="" title="成熟度评价">
+              <i class="dot"></i><span>成熟度评价</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">数据底座</div>
+          
+            <a href="themes.html" class="" title="数据主题">
+              <i class="dot"></i><span>数据主题</span>
+            </a>
+          
+            <a href="knowledge.html" class="" title="制度知识库">
+              <i class="dot"></i><span>制度知识库</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">系统</div>
+          
+            <a href="system-users.html" class="" title="系统管理">
+              <i class="dot"></i><span>系统管理</span>
+            </a>
+          
+        
+      
+    </nav>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="page-title">企业详情</div>
+      <div class="spacer"></div>
+      <div class="meta">报告期 2025-09</div>
+      <div class="user">
+        <div class="avatar">系</div>
+        <div>
+          <div>系统管理员</div>
+          <div style="font-size:11px;color:var(--text-3)">
+            系统管理员
+          </div>
+        </div>
+        <a href="system-profile.html" style="margin-left:6px">个人中心</a>
+        <a href="index.html" style="color:var(--text-3);margin-left:4px">退出</a>
+      </div>
+    </div>
+    <div class="content">
+      
+<div class="card" style="margin-bottom:14px">
+  <div class="card-body" style="display:flex;gap:20px;align-items:flex-start;flex-wrap:wrap">
+    <div style="flex:1;min-width:320px">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+        <h2 style="font-size:18px">示范电力开发有限公司</h2>
+        <span class="badge red">重大风险</span>
+        <span class="badge green">在营</span>
+        <span class="badge purple">国有全资</span>
+      </div>
+      <div class="mono" style="color:var(--text-3);margin-top:6px;font-size:12px">SEG01-01</div>
+      <dl class="kv" style="margin-top:14px;grid-template-columns:86px 1fr 86px 1fr">
+        <dt>所属组织</dt><dd>示范能源控股有限公司</dd>
+        <dt>所属行业</dt><dd>能源电力</dd>
+        <dt>法定代表人</dt><dd>李明华</dd>
+        <dt>注册资本</dt><dd>68,400 万元</dd>
+        <dt>持股比例</dt><dd>22.0%</dd>
+        <dt>控制权比例</dt><dd>100.0%</dd>
+        <dt>上市状态</dt><dd>上市</dd>
+        <dt>报告期</dt><dd>2025-09</dd>
+        <dt>主营业务</dt><dd>能源电力</dd>
+        <dt>联系方式</dt><dd>068-89137662</dd>
+      </dl>
+    </div>
+    <div style="width:230px;flex:0 0 230px;border-left:1px solid var(--border);padding-left:20px">
+      <div style="font-size:12px;color:var(--text-3)">价值综合得分</div>
+      <div style="font-size:38px;font-weight:700;line-height:1.2">48.46</div>
+      <div style="font-size:12px;color:var(--text-3);margin-bottom:10px">满分 100 分</div>
+      <div class="bar" style="height:8px"><i style="width:48.46%"></i></div>
+      <dl class="kv" style="margin-top:14px;grid-template-columns:70px 1fr">
+        <dt>资产负债率</dt><dd>56.64%</dd>
+        <dt>实际控制人</dt><dd>GJ01</dd>
+        <dt>穿透层级</dt><dd>3 级</dd>
+      </dl>
+      <div style="margin-top:14px;display:flex;gap:8px">
+        <a class="btn sm" href="equity-SEG01-01.html">股权穿透</a>
+        <a class="btn sm" href="value-SEG01-01.html">价值评估</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<div class="grid" style="grid-template-columns:1.35fr 1fr;margin-bottom:14px">
+  <div class="card">
+    <div class="card-head">
+      <h3>价值指标画像</h3>
+      <span class="sub">实线为本企业，虚线为同行业平均</span>
+    </div>
+    <div class="card-body">
+      <div class="radar-box">
+        <svg id="radar" width="300" height="270"></svg>
+      </div>
+      <table class="tbl compact" style="margin-top:8px">
+        <thead><tr><th>维度</th><th class="num">本企业均值</th><th class="num">行业均值</th><th class="num">差异</th><th>指标数</th></tr></thead>
+        <tbody>
+          
+          <tr>
+            <td>价值创造</td>
+            <td class="num">-856.06</td>
+            <td class="num">-911.36</td>
+            <td class="num">
+              
+              <span style="color:var(--green)">+55.3</span>
+              
+            </td>
+            <td style="color:var(--text-3)">1</td>
+          </tr>
+          
+          <tr>
+            <td>偿债能力</td>
+            <td class="num">8.83</td>
+            <td class="num">25.71</td>
+            <td class="num">
+              
+              <span style="color:var(--red)">-16.88</span>
+              
+            </td>
+            <td style="color:var(--text-3)">10</td>
+          </tr>
+          
+          <tr>
+            <td>创新驱动</td>
+            <td class="num">2.87</td>
+            <td class="num">2.7</td>
+            <td class="num">
+              
+              <span style="color:var(--green)">+0.17</span>
+              
+            </td>
+            <td style="color:var(--text-3)">1</td>
+          </tr>
+          
+          <tr>
+            <td>合规风控</td>
+            <td class="num">11.89</td>
+            <td class="num">16.15</td>
+            <td class="num">
+              
+              <span style="color:var(--red)">-4.26</span>
+              
+            </td>
+            <td style="color:var(--text-3)">7</td>
+          </tr>
+          
+          <tr>
+            <td>成长潜力</td>
+            <td class="num">19.86</td>
+            <td class="num">210.8</td>
+            <td class="num">
+              
+              <span style="color:var(--red)">-190.94</span>
+              
+            </td>
+            <td style="color:var(--text-3)">3</td>
+          </tr>
+          
+          <tr>
+            <td>盈利能力</td>
+            <td class="num">25.31</td>
+            <td class="num">23.11</td>
+            <td class="num">
+              
+              <span style="color:var(--green)">+2.2</span>
+              
+            </td>
+            <td style="color:var(--text-3)">4</td>
+          </tr>
+          
+          <tr>
+            <td>盈利质量</td>
+            <td class="num">6.82</td>
+            <td class="num">-1.3</td>
+            <td class="num">
+              
+              <span style="color:var(--green)">+8.12</span>
+              
+            </td>
+            <td style="color:var(--text-3)">1</td>
+          </tr>
+          
+          <tr>
+            <td>经营效益</td>
+            <td class="num">5012.68</td>
+            <td class="num">5114.08</td>
+            <td class="num">
+              
+              <span style="color:var(--red)">-101.4</span>
+              
+            </td>
+            <td style="color:var(--text-3)">4</td>
+          </tr>
+          
+          <tr>
+            <td>营运效率</td>
+            <td class="num">8.53</td>
+            <td class="num">9.04</td>
+            <td class="num">
+              
+              <span style="color:var(--red)">-0.51</span>
+              
+            </td>
+            <td style="color:var(--text-3)">4</td>
+          </tr>
+          
+          <tr>
+            <td>规模实力</td>
+            <td class="num">7715.82</td>
+            <td class="num">7323.76</td>
+            <td class="num">
+              
+              <span style="color:var(--green)">+392.06</span>
+              
+            </td>
+            <td style="color:var(--text-3)">3</td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>价值得分走势</h3><span class="sub">近六个报告期</span></div>
+    <div class="card-body">
+      <svg id="trend" width="100%" height="190"></svg>
+      <table class="tbl compact" style="margin-top:10px">
+        <thead><tr><th>报告期</th><th class="num">价值得分</th><th class="num">风险分值</th><th>等级</th></tr></thead>
+        <tbody>
+          
+          <tr>
+            <td>2024-06</td>
+            <td class="num">47.42</td>
+            <td class="num">52.58</td>
+            <td><span class="badge yellow">一般风险</span></td>
+          </tr>
+          
+          <tr>
+            <td>2024-09</td>
+            <td class="num">49.68</td>
+            <td class="num">50.32</td>
+            <td><span class="badge yellow">一般风险</span></td>
+          </tr>
+          
+          <tr>
+            <td>2024-12</td>
+            <td class="num">48.94</td>
+            <td class="num">51.06</td>
+            <td><span class="badge yellow">一般风险</span></td>
+          </tr>
+          
+          <tr>
+            <td>2025-03</td>
+            <td class="num">45.51</td>
+            <td class="num">54.49</td>
+            <td><span class="badge yellow">一般风险</span></td>
+          </tr>
+          
+          <tr>
+            <td>2025-06</td>
+            <td class="num">48.88</td>
+            <td class="num">51.12</td>
+            <td><span class="badge yellow">一般风险</span></td>
+          </tr>
+          
+          <tr>
+            <td>2025-09</td>
+            <td class="num">48.46</td>
+            <td class="num">51.54</td>
+            <td><span class="badge yellow">一般风险</span></td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="grid" style="grid-template-columns:1.35fr 1fr;margin-bottom:14px">
+  <div class="card">
+    <div class="card-head">
+      <h3>模型命中记录</h3>
+      <div class="spacer"></div>
+      <a href="models.html" style="font-size:12px">模型库 →</a>
+    </div>
+    <div class="card-body tight">
+      <table class="tbl compact">
+        <thead><tr><th>模型</th><th>报告期</th><th class="num">分值</th><th>等级</th><th>命中规则</th></tr></thead>
+        <tbody>
+          
+          <tr>
+            <td><a href="models.html">靠企吃企</a></td>
+            <td>2025-06</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">供应商集中度（SUPPLIER_CONCENTRATION）= 84.39；采购价格偏离度（PU…</td>
+          </tr>
+          
+          <tr>
+            <td><a href="models.html">资金空转</a></td>
+            <td>2025-06</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">资金流入（CASH_IN）= 21,377.40；资金流出（CASH_OUT）= 21,689.…</td>
+          </tr>
+          
+          <tr>
+            <td><a href="models.html">违规公款消费</a></td>
+            <td>2025-06</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">招待费预算执行率（ENTERTAIN_RATIO）= 1.23；对私支付金额（PRIVATE_P…</td>
+          </tr>
+          
+          <tr>
+            <td><a href="models.html">采购价格异常</a></td>
+            <td>2025-06</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">采购价格偏离度（PURCHASE_DEVIATION）= 25.46；供应商集中度（SUPPLI…</td>
+          </tr>
+          
+          <tr>
+            <td><a href="models.html">无关多元</a></td>
+            <td>2025-06</td>
+            <td class="num"><b>70.0</b></td>
+            <td><span class="badge orange">较大风险</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">投资收益（INVEST_INCOME）= -1,429.08；净利润（PROFIT_NET）= …</td>
+          </tr>
+          
+          <tr>
+            <td><a href="models.html">非主业投资</a></td>
+            <td>2025-06</td>
+            <td class="num"><b>70.0</b></td>
+            <td><span class="badge orange">较大风险</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">非主业投资额（NONCORE_INVEST）= 1,819.16；长期股权投资（LT_EQUIT…</td>
+          </tr>
+          
+          <tr>
+            <td><a href="models.html">薪酬乱象</a></td>
+            <td>2025-06</td>
+            <td class="num"><b>65.0</b></td>
+            <td><span class="badge yellow">一般风险</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">SALARY_RATIO（SALARY_RATIO）= 12.7584；管理费用（EXPENSE…</td>
+          </tr>
+          
+          <tr>
+            <td><a href="models.html">围标串标</a></td>
+            <td>2025-06</td>
+            <td class="num"><b>65.0</b></td>
+            <td><span class="badge yellow">一般风险</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">投标报价相似度（BID_SIMILARITY）= 0.96；中标率（WIN_RATE）= 0.7…</td>
+          </tr>
+          
+          <tr>
+            <td><a href="models.html">永续债名股实债</a></td>
+            <td>2025-06</td>
+            <td class="num"><b>65.0</b></td>
+            <td><span class="badge yellow">一般风险</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">永续债余额（PERP_BOND）= 955.61；所有者权益（EQUITY_TOTAL）= 4,…</td>
+          </tr>
+          
+          <tr>
+            <td><a href="models.html">虚开发票</a></td>
+            <td>2025-06</td>
+            <td class="num"><b>60.0</b></td>
+            <td><span class="badge yellow">一般风险</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">月末开票占比（MONTH_END_RATIO）= 0.77；发票号码断号率（INV_GAP_RA…</td>
+          </tr>
+          
+          <tr>
+            <td><a href="models.html">无关多元</a></td>
+            <td>2025-09</td>
+            <td class="num"><b>40.0</b></td>
+            <td><span class="badge blue">关注提示</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">ROE（ROE）= -5.3802；ROA（ROA）= -3.2162</td>
+          </tr>
+          
+          <tr>
+            <td><a href="models.html">违规公款消费</a></td>
+            <td>2025-09</td>
+            <td class="num"><b>40.0</b></td>
+            <td><span class="badge blue">关注提示</span></td>
+            <td style="font-size:11.5px;color:var(--text-2)">对私支付金额（PRIVATE_PAY_AMT）= 89.55</td>
+          </tr>
+          
+          
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <h3>预警记录</h3>
+      <div class="spacer"></div>
+      <a href="index.html" style="font-size:12px">全部 →</a>
+    </div>
+    <div class="card-body tight">
+      <table class="tbl compact">
+        <thead><tr><th>编号</th><th>模型</th><th>等级</th><th>状态</th></tr></thead>
+        <tbody>
+          
+          <tr>
+            <td class="mono" style="font-size:11px"><a href="alerts.html">A20261209345575</a></td>
+            <td>采购价格异常</td>
+            <td><span class="badge red">重大风险</span></td>
+            <td style="font-size:12px">待确认</td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11px"><a href="alerts.html">A20261209DCD1FB</a></td>
+            <td>非主业投资</td>
+            <td><span class="badge orange">较大风险</span></td>
+            <td style="font-size:12px">待确认</td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11px"><a href="alerts.html">A20261209D472DF</a></td>
+            <td>违规公款消费</td>
+            <td><span class="badge red">重大风险</span></td>
+            <td style="font-size:12px">待确认</td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11px"><a href="alerts.html">A2026120922FB54</a></td>
+            <td>永续债名股实债</td>
+            <td><span class="badge yellow">一般风险</span></td>
+            <td style="font-size:12px">待确认</td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11px"><a href="alerts.html">A20261209F4AFF9</a></td>
+            <td>资金空转</td>
+            <td><span class="badge red">重大风险</span></td>
+            <td style="font-size:12px">已确认</td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11px"><a href="alerts.html">A2026120924F1C1</a></td>
+            <td>虚开发票</td>
+            <td><span class="badge yellow">一般风险</span></td>
+            <td style="font-size:12px">已关闭</td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11px"><a href="alerts.html">A2026120917898D</a></td>
+            <td>围标串标</td>
+            <td><span class="badge yellow">一般风险</span></td>
+            <td style="font-size:12px">已关闭</td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11px"><a href="alerts.html">A20261209B34B1B</a></td>
+            <td>靠企吃企</td>
+            <td><span class="badge red">重大风险</span></td>
+            <td style="font-size:12px">待确认</td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11px"><a href="alerts.html">A2026120989FE33</a></td>
+            <td>薪酬乱象</td>
+            <td><span class="badge yellow">一般风险</span></td>
+            <td style="font-size:12px">已确认</td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11px"><a href="alerts.html">A20261209BAC66A</a></td>
+            <td>无关多元</td>
+            <td><span class="badge orange">较大风险</span></td>
+            <td style="font-size:12px">待确认</td>
+          </tr>
+          
+          
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-head">
+    <h3>指标取值明细</h3>
+    <span class="sub">报告期 2025-09，共 38 项</span>
+    <div class="spacer"></div>
+    
+    <form class="form-row" method="post" action="/api/enterprises/SEG01-01/score" enctype="multipart/form-data" id="rescore">
+      <input type="hidden" name="period" value="2025-09">
+      <span class="demo-off">演示环境不可操作</span>
+    </form>
+    
+  </div>
+  <div class="card-body tight">
+    <table class="tbl compact">
+      <thead><tr><th>指标代码</th><th>指标名称</th><th>类别</th><th class="num">取值</th><th>单位</th></tr></thead>
+      <tbody>
+        
+        <tr>
+          <td class="mono">ASSET_TOTAL</td>
+          <td><a href="indicators.html">资产总额</a></td>
+          <td><span class="badge gray">规模实力</span></td>
+          <td class="num"><b>11,573.73</b></td>
+          <td style="color:var(--text-3)">万元</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">LIAB_TOTAL</td>
+          <td><a href="indicators.html">负债总额</a></td>
+          <td><span class="badge gray">规模实力</span></td>
+          <td class="num"><b>6,555.32</b></td>
+          <td style="color:var(--text-3)">万元</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">EQUITY_TOTAL</td>
+          <td><a href="indicators.html">所有者权益</a></td>
+          <td><span class="badge gray">规模实力</span></td>
+          <td class="num"><b>5,018.40</b></td>
+          <td style="color:var(--text-3)">万元</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">REVENUE</td>
+          <td><a href="indicators.html">营业收入</a></td>
+          <td><span class="badge gray">经营效益</span></td>
+          <td class="num"><b>20,314.34</b></td>
+          <td style="color:var(--text-3)">万元</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">PROFIT_NET</td>
+          <td><a href="indicators.html">净利润</a></td>
+          <td><span class="badge gray">经营效益</span></td>
+          <td class="num"><b>-270.00</b></td>
+          <td style="color:var(--text-3)">万元</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">DEBT_RATIO</td>
+          <td><a href="indicators.html">资产负债率</a></td>
+          <td><span class="badge gray">偿债能力</span></td>
+          <td class="num"><b>56.64</b></td>
+          <td style="color:var(--text-3)">%</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">NET_DEBT_RATIO</td>
+          <td><a href="indicators.html">净负债率</a></td>
+          <td><span class="badge gray">偿债能力</span></td>
+          <td class="num"><b>106.49</b></td>
+          <td style="color:var(--text-3)">%</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">CURRENT_RATIO</td>
+          <td><a href="indicators.html">流动比率</a></td>
+          <td><span class="badge gray">偿债能力</span></td>
+          <td class="num"><b>1.39</b></td>
+          <td style="color:var(--text-3)">倍</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">QUICK_RATIO</td>
+          <td><a href="indicators.html">速动比率</a></td>
+          <td><span class="badge gray">偿债能力</span></td>
+          <td class="num"><b>0.62</b></td>
+          <td style="color:var(--text-3)">倍</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">INT_COVER</td>
+          <td><a href="indicators.html">利息保障倍数</a></td>
+          <td><span class="badge gray">偿债能力</span></td>
+          <td class="num"><b>-1.44</b></td>
+          <td style="color:var(--text-3)">倍</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">CASH_DEBT</td>
+          <td><a href="indicators.html">现金债务比</a></td>
+          <td><span class="badge gray">偿债能力</span></td>
+          <td class="num"><b>0.24</b></td>
+          <td style="color:var(--text-3)">倍</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">ROE</td>
+          <td><a href="indicators.html">净资产收益率</a></td>
+          <td><span class="badge gray">盈利能力</span></td>
+          <td class="num"><b>-5.38</b></td>
+          <td style="color:var(--text-3)">%</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">ROA</td>
+          <td><a href="indicators.html">总资产报酬率</a></td>
+          <td><span class="badge gray">盈利能力</span></td>
+          <td class="num"><b>-3.22</b></td>
+          <td style="color:var(--text-3)">%</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">GROSS_MARGIN</td>
+          <td><a href="indicators.html">毛利率</a></td>
+          <td><span class="badge gray">盈利能力</span></td>
+          <td class="num"><b>9.42</b></td>
+          <td style="color:var(--text-3)">%</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">COST_RATIO</td>
+          <td><a href="indicators.html">成本费用率</a></td>
+          <td><span class="badge gray">盈利能力</span></td>
+          <td class="num"><b>100.42</b></td>
+          <td style="color:var(--text-3)">%</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">OCF_RATIO</td>
+          <td><a href="indicators.html">盈余现金保障倍数</a></td>
+          <td><span class="badge gray">盈利质量</span></td>
+          <td class="num"><b>6.82</b></td>
+          <td style="color:var(--text-3)">倍</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">ASSET_TURNOVER</td>
+          <td><a href="indicators.html">总资产周转率</a></td>
+          <td><span class="badge gray">营运效率</span></td>
+          <td class="num"><b>1.76</b></td>
+          <td style="color:var(--text-3)">次</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">AR_TURNOVER</td>
+          <td><a href="indicators.html">应收账款周转率</a></td>
+          <td><span class="badge gray">营运效率</span></td>
+          <td class="num"><b>10.35</b></td>
+          <td style="color:var(--text-3)">次</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">INV_TURNOVER</td>
+          <td><a href="indicators.html">存货周转率</a></td>
+          <td><span class="badge gray">营运效率</span></td>
+          <td class="num"><b>4.67</b></td>
+          <td style="color:var(--text-3)">次</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">REV_GROW</td>
+          <td><a href="indicators.html">营业收入增长率</a></td>
+          <td><span class="badge gray">成长潜力</span></td>
+          <td class="num"><b>1.22</b></td>
+          <td style="color:var(--text-3)">%</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">PROFIT_GROW</td>
+          <td><a href="indicators.html">净利润增长率</a></td>
+          <td><span class="badge gray">成长潜力</span></td>
+          <td class="num"><b>57.97</b></td>
+          <td style="color:var(--text-3)">%</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">ASSET_GROW</td>
+          <td><a href="indicators.html">总资产增长率</a></td>
+          <td><span class="badge gray">成长潜力</span></td>
+          <td class="num"><b>0.39</b></td>
+          <td style="color:var(--text-3)">%</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">RD_RATIO</td>
+          <td><a href="indicators.html">研发投入强度</a></td>
+          <td><span class="badge gray">创新驱动</span></td>
+          <td class="num"><b>2.87</b></td>
+          <td style="color:var(--text-3)">%</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">VALUE_ADDED</td>
+          <td><a href="indicators.html">经济增加值</a></td>
+          <td><span class="badge gray">价值创造</span></td>
+          <td class="num"><b>-856.06</b></td>
+          <td style="color:var(--text-3)">万元</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">GUARANTEE_RATIO</td>
+          <td><a href="indicators.html">对外担保比率</a></td>
+          <td><span class="badge gray">合规风控</span></td>
+          <td class="num"><b>23.43</b></td>
+          <td style="color:var(--text-3)">%</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">OVERSEAS_RATIO</td>
+          <td><a href="indicators.html">境外资产占比</a></td>
+          <td><span class="badge gray">合规风控</span></td>
+          <td class="num"><b>3.25</b></td>
+          <td style="color:var(--text-3)">%</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">IDLE_RATIO</td>
+          <td><a href="indicators.html">闲置资产占比</a></td>
+          <td><span class="badge gray">合规风控</span></td>
+          <td class="num"><b>0.24</b></td>
+          <td style="color:var(--text-3)">%</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">AR_RATIO</td>
+          <td><a href="indicators.html">应收账款占比</a></td>
+          <td><span class="badge gray">合规风控</span></td>
+          <td class="num"><b>16.95</b></td>
+          <td style="color:var(--text-3)">%</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">OTHER_PAY_RATIO</td>
+          <td><a href="indicators.html">其他应付款占比</a></td>
+          <td><span class="badge gray">合规风控</span></td>
+          <td class="num"><b>13.95</b></td>
+          <td style="color:var(--text-3)">%</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">PREPAY_RATIO</td>
+          <td><a href="indicators.html">预付款项占比</a></td>
+          <td><span class="badge gray">合规风控</span></td>
+          <td class="num"><b>7.92</b></td>
+          <td style="color:var(--text-3)">%</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">CASH_FLOW_RATIO</td>
+          <td><a href="indicators.html">现金流动负债比</a></td>
+          <td><span class="badge gray">偿债能力</span></td>
+          <td class="num"><b>-36.08</b></td>
+          <td style="color:var(--text-3)">%</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">TAX_BURDEN</td>
+          <td><a href="indicators.html">税费负担率</a></td>
+          <td><span class="badge gray">经营效益</span></td>
+          <td class="num"><b>1.91</b></td>
+          <td style="color:var(--text-3)">%</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">SALARY_RATIO</td>
+          <td><a href="indicators.html">人工成本率</a></td>
+          <td><span class="badge gray">经营效益</span></td>
+          <td class="num"><b>4.47</b></td>
+          <td style="color:var(--text-3)">%</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">FIN_ASSET_RATIO</td>
+          <td><a href="indicators.html">金融资产占比</a></td>
+          <td><span class="badge gray">合规风控</span></td>
+          <td class="num"><b>17.49</b></td>
+          <td style="color:var(--text-3)">%</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">EQUITY_TO_ASSET</td>
+          <td><a href="indicators.html">权益乘数</a></td>
+          <td><span class="badge gray">偿债能力</span></td>
+          <td class="num"><b>2.31</b></td>
+          <td style="color:var(--text-3)">倍</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">WORK_CAP_RATIO</td>
+          <td><a href="indicators.html">营运资本配置率</a></td>
+          <td><span class="badge gray">营运效率</span></td>
+          <td class="num"><b>17.35</b></td>
+          <td style="color:var(--text-3)">%</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">DEBT_GROW</td>
+          <td><a href="indicators.html">负债增长率</a></td>
+          <td><span class="badge gray">偿债能力</span></td>
+          <td class="num"><b>-43.14</b></td>
+          <td style="color:var(--text-3)">%</td>
+        </tr>
+        
+        <tr>
+          <td class="mono">INTEREST_RATIO</td>
+          <td><a href="indicators.html">财务费用率</a></td>
+          <td><span class="badge gray">偿债能力</span></td>
+          <td class="num"><b>1.27</b></td>
+          <td style="color:var(--text-3)">%</td>
+        </tr>
+        
+      </tbody>
+    </table>
+  </div>
+</div>
+
+    </div>
+  </div>
+</div>
+<script src="static/js/app.js"></script>
+
+<script>
+  drawRadar("radar", [
+    
+    { label: "价值创造", value: -856.06, benchmark: -911.36 },
+    
+    { label: "偿债能力", value: 8.83, benchmark: 25.71 },
+    
+    { label: "创新驱动", value: 2.87, benchmark: 2.7 },
+    
+    { label: "合规风控", value: 11.89, benchmark: 16.15 },
+    
+    { label: "成长潜力", value: 19.86, benchmark: 210.8 },
+    
+    { label: "盈利能力", value: 25.31, benchmark: 23.11 },
+    
+    { label: "盈利质量", value: 6.82, benchmark: -1.3 },
+    
+    { label: "经营效益", value: 5012.68, benchmark: 5114.08 },
+    
+    { label: "营运效率", value: 8.53, benchmark: 9.04 },
+    
+    { label: "规模实力", value: 7715.82, benchmark: 7323.76 },
+    
+  ]);
+  drawLine("trend", [
+    
+    { label: "24-06", value: 47.42 },
+    
+    { label: "24-09", value: 49.68 },
+    
+    { label: "24-12", value: 48.94 },
+    
+    { label: "25-03", value: 45.51 },
+    
+    { label: "25-06", value: 48.88 },
+    
+    { label: "25-09", value: 48.46 },
+    
+  ]);
+</script>
+
+</body>
+</html>

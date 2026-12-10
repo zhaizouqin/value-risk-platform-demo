@@ -1,0 +1,748 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>预警管理 · 国有企业价值管理风控模型平台</title>
+  <link rel="stylesheet" href="static/css/app.css">
+
+    <style>
+      .notion-demo{position:sticky;top:0;z-index:99;padding:9px 16px;font-size:13px;
+        background:#eff6ff;color:#1e40af;border-bottom:1px solid #bfdbfe;text-align:center}
+      .demo-off{display:inline-block;padding:4px 10px;font-size:12px;color:#94a3b8;
+        background:#f1f5f9;border-radius:4px;border:1px dashed #cbd5e1}
+    </style>
+    </head>
+<body><div class="notion-demo">演示模式：本站在线展示的是预置数据的静态快照，模型执行、预警处置、配置修改等写操作已关闭。</div>
+
+
+
+
+  
+
+
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-name">国有企业价值管理<br>风控模型平台</div>
+      <div class="brand-sub">V1.0 · VALUE RISK MODEL</div>
+    </div>
+    <nav class="nav">
+      
+      
+        
+        
+        
+          <div class="nav-group">总览</div>
+          
+            <a href="index.html" class="" title="风险驾驶舱">
+              <i class="dot"></i><span>风险驾驶舱</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">监管对象</div>
+          
+            <a href="enterprises.html" class="" title="企业档案">
+              <i class="dot"></i><span>企业档案</span>
+            </a>
+          
+            <a href="equity.html" class="" title="股权穿透">
+              <i class="dot"></i><span>股权穿透</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">口径与模型</div>
+          
+            <a href="indicators.html" class="" title="价值指标">
+              <i class="dot"></i><span>价值指标</span>
+            </a>
+          
+            <a href="models.html" class="" title="风控模型">
+              <i class="dot"></i><span>风控模型</span>
+            </a>
+          
+            <a href="runs.html" class="" title="模型测算">
+              <i class="dot"></i><span>模型测算</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">预警与处置</div>
+          
+            <a href="alerts.html" class="on" title="预警管理">
+              <i class="dot"></i><span>预警管理</span>
+            </a>
+          
+            <a href="disposals.html" class="" title="处置闭环">
+              <i class="dot"></i><span>处置闭环</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">评价与报告</div>
+          
+            <a href="value.html" class="" title="价值评估">
+              <i class="dot"></i><span>价值评估</span>
+            </a>
+          
+            <a href="reports.html" class="" title="报告中心">
+              <i class="dot"></i><span>报告中心</span>
+            </a>
+          
+            <a href="maturity.html" class="" title="成熟度评价">
+              <i class="dot"></i><span>成熟度评价</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">数据底座</div>
+          
+            <a href="themes.html" class="" title="数据主题">
+              <i class="dot"></i><span>数据主题</span>
+            </a>
+          
+            <a href="knowledge.html" class="" title="制度知识库">
+              <i class="dot"></i><span>制度知识库</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">系统</div>
+          
+            <a href="system-users.html" class="" title="系统管理">
+              <i class="dot"></i><span>系统管理</span>
+            </a>
+          
+        
+      
+    </nav>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="page-title">预警管理</div>
+      <div class="spacer"></div>
+      <div class="meta">报告期 2025-09</div>
+      <div class="user">
+        <div class="avatar">系</div>
+        <div>
+          <div>系统管理员</div>
+          <div style="font-size:11px;color:var(--text-3)">
+            系统管理员
+          </div>
+        </div>
+        <a href="system-profile.html" style="margin-left:6px">个人中心</a>
+        <a href="index.html" style="color:var(--text-3);margin-left:4px">退出</a>
+      </div>
+    </div>
+    <div class="content">
+      
+<div class="grid g5" style="margin-bottom:14px">
+  
+  <div class="card kpi accent">
+    <div class="label">预警总量</div>
+    <div class="value">393<small>条</small></div>
+    <div class="foot">由模型命中自动生成</div>
+  </div>
+  
+  <div class="card kpi orange">
+    <div class="label">处置中</div>
+    <div class="value">65<small>条</small></div>
+    <div class="foot">占全部预警 16.5%</div>
+  </div>
+  
+  <div class="card kpi green">
+    <div class="label">已关闭</div>
+    <div class="value">65<small>条</small></div>
+    <div class="foot">占全部预警 16.5%</div>
+  </div>
+  
+  <div class="card kpi purple">
+    <div class="label">已确认</div>
+    <div class="value">66<small>条</small></div>
+    <div class="foot">占全部预警 16.8%</div>
+  </div>
+  
+  <div class="card kpi red">
+    <div class="label">逾期未办结</div>
+    <div class="value">0<small>条</small></div>
+    <div class="foot">平均办结 0.0 天</div>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-body">
+    <form class="form-row" method="get" data-autosubmit>
+      <input class="input" style="width:200px" name="kw" value="" placeholder="企业名称、预警编号">
+      <select class="input" name="level" style="width:120px">
+        <option value="">全部等级</option>
+        <option value="RED" >重大风险</option><option value="ORANGE" >较大风险</option><option value="YELLOW" >一般风险</option><option value="BLUE" >关注提示</option><option value="GREEN" >正常</option>
+      </select>
+      <select class="input" name="status" style="width:120px">
+        <option value="">全部状态</option>
+        
+        <option value="待确认" >待确认</option>
+        
+        <option value="已确认" >已确认</option>
+        
+        <option value="处置中" >处置中</option>
+        
+        <option value="已关闭" >已关闭</option>
+        
+        <option value="已忽略" >已忽略</option>
+        
+      </select>
+      <select class="input" name="model" style="width:150px">
+        <option value="">全部模型</option>
+        <option value="M01" >过度负债</option><option value="M02" >虚假贸易</option><option value="M03" >融资性贸易</option><option value="M04" >无关多元</option><option value="M05" >多层架构</option><option value="M06" >控股不控权</option><option value="M07" >虚假控股</option><option value="M08" >薪酬乱象</option><option value="M09" >财务金融风险</option><option value="M10" >捞偏门</option><option value="M11" >靠企吃企</option><option value="M12" >资产闲置</option><option value="M13" >境外风险</option><option value="M14" >围标串标</option><option value="M15" >虚开发票</option><option value="M16" >经营业绩造假</option><option value="M17" >违规挂靠</option><option value="M18" >资金空转</option><option value="M19" >永续债名股实债</option><option value="M20" >违规公款消费</option><option value="M21" >担保风险</option><option value="M22" >两金占用</option><option value="M23" >非主业投资</option><option value="M24" >采购价格异常</option><option value="M25" >合同履约异常</option><option value="M26" >收入成本不匹配</option>
+      </select>
+      <select class="input" name="period" style="width:110px">
+        <option value="">全部期间</option>
+        <option value="2024-06" >2024-06</option><option value="2024-09" >2024-09</option><option value="2024-12" >2024-12</option><option value="2025-03" >2025-03</option><option value="2025-06" >2025-06</option><option value="2025-09" >2025-09</option>
+      </select>
+      <label style="font-size:12px;color:var(--text-2);display:flex;align-items:center;gap:5px">
+        <input type="checkbox" name="overdue" value="1"  onchange="this.form.submit()"> 仅看逾期
+      </label>
+      <button class="btn primary" type="submit">查询</button>
+      <a class="btn" href="alerts.html">重置</a>
+    </form>
+  </div>
+</div>
+
+<div class="grid" style="grid-template-columns:1fr 260px;align-items:start">
+  <div class="card">
+    <div class="card-head">
+      <h3>预警台账</h3>
+      <span class="sub">共 393 条，按等级与时间排序</span>
+    </div>
+    <div class="card-body tight">
+      <table class="tbl">
+        <thead>
+          <tr>
+            <th style="width:150px">预警编号</th>
+            <th>企业</th>
+            <th>模型</th>
+            <th>报告期</th>
+            <th class="num">分值</th>
+            <th>等级</th>
+            <th>状态</th>
+            <th>责任人</th>
+            <th>时限</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">
+              <a href="alerts.html">A20261209A66200</a>
+            </td>
+            <td><a href="enterprises.html">示范股权投资有限公司</a></td>
+            <td style="font-size:12px">采购价格异常</td>
+            <td>2025-06</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td>
+              <span class="badge green">已关闭</span>
+            </td>
+            <td style="font-size:12px">刘洋</td>
+            <td style="font-size:11.5px;
+              ">
+              2026-12-12
+            </td>
+            <td><a class="btn sm" href="alerts.html">处理</a></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">
+              <a href="alerts.html">A202612091F144E</a>
+            </td>
+            <td><a href="enterprises.html">示范供应链管理有限公司</a></td>
+            <td style="font-size:12px">采购价格异常</td>
+            <td>2025-06</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td>
+              <span class="badge orange">处置中</span>
+            </td>
+            <td style="font-size:12px">刘洋</td>
+            <td style="font-size:11.5px;
+              color:var(--text-3)">
+              2026-12-12
+            </td>
+            <td><a class="btn sm" href="alerts.html">处理</a></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">
+              <a href="alerts.html">A2026120923F83F</a>
+            </td>
+            <td><a href="enterprises.html">示范建设投资有限公司</a></td>
+            <td style="font-size:12px">采购价格异常</td>
+            <td>2025-06</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td>
+              <span class="badge blue">待确认</span>
+            </td>
+            <td style="font-size:12px">—</td>
+            <td style="font-size:11.5px;
+              ">
+              —
+            </td>
+            <td><a class="btn sm" href="alerts.html">处理</a></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">
+              <a href="alerts.html">A202612090925E3</a>
+            </td>
+            <td><a href="enterprises.html">示范建筑安装有限公司</a></td>
+            <td style="font-size:12px">采购价格异常</td>
+            <td>2025-06</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td>
+              <span class="badge blue">待确认</span>
+            </td>
+            <td style="font-size:12px">刘洋</td>
+            <td style="font-size:11.5px;
+              color:var(--text-3)">
+              2026-12-12
+            </td>
+            <td><a class="btn sm" href="alerts.html">处理</a></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">
+              <a href="alerts.html">A20261209187AB3</a>
+            </td>
+            <td><a href="enterprises.html">重工机械第五层投资平台有限公…</a></td>
+            <td style="font-size:12px">采购价格异常</td>
+            <td>2025-06</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td>
+              <span class="badge green">已关闭</span>
+            </td>
+            <td style="font-size:12px">刘洋</td>
+            <td style="font-size:11.5px;
+              ">
+              2026-12-12
+            </td>
+            <td><a class="btn sm" href="alerts.html">处理</a></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">
+              <a href="alerts.html">A20261209EB1AB9</a>
+            </td>
+            <td><a href="enterprises.html">示范精细化工有限公司</a></td>
+            <td style="font-size:12px">采购价格异常</td>
+            <td>2025-06</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td>
+              <span class="badge blue">待确认</span>
+            </td>
+            <td style="font-size:12px">—</td>
+            <td style="font-size:11.5px;
+              ">
+              —
+            </td>
+            <td><a class="btn sm" href="alerts.html">处理</a></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">
+              <a href="alerts.html">A20261209B7D4F5</a>
+            </td>
+            <td><a href="enterprises.html">燃气销售第五层投资平台有限公…</a></td>
+            <td style="font-size:12px">采购价格异常</td>
+            <td>2025-06</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td>
+              <span class="badge purple">已确认</span>
+            </td>
+            <td style="font-size:12px">刘洋</td>
+            <td style="font-size:11.5px;
+              color:var(--text-3)">
+              2026-12-12
+            </td>
+            <td><a class="btn sm" href="alerts.html">处理</a></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">
+              <a href="alerts.html">A202612098C4697</a>
+            </td>
+            <td><a href="enterprises.html">电力开发第四层投资平台有限公…</a></td>
+            <td style="font-size:12px">采购价格异常</td>
+            <td>2025-06</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td>
+              <span class="badge blue">待确认</span>
+            </td>
+            <td style="font-size:12px">刘洋</td>
+            <td style="font-size:11.5px;
+              color:var(--text-3)">
+              2026-12-12
+            </td>
+            <td><a class="btn sm" href="alerts.html">处理</a></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">
+              <a href="alerts.html">A20261209345575</a>
+            </td>
+            <td><a href="enterprise-SEG01-01.html">示范电力开发有限公司</a></td>
+            <td style="font-size:12px">采购价格异常</td>
+            <td>2025-06</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td>
+              <span class="badge blue">待确认</span>
+            </td>
+            <td style="font-size:12px">—</td>
+            <td style="font-size:11.5px;
+              ">
+              —
+            </td>
+            <td><a class="btn sm" href="alerts.html">处理</a></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">
+              <a href="alerts.html">A20261209F48DA6</a>
+            </td>
+            <td><a href="enterprises.html">示范供应链管理有限公司</a></td>
+            <td style="font-size:12px">违规公款消费</td>
+            <td>2025-06</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td>
+              <span class="badge green">已关闭</span>
+            </td>
+            <td style="font-size:12px">刘洋</td>
+            <td style="font-size:11.5px;
+              ">
+              2026-12-12
+            </td>
+            <td><a class="btn sm" href="alerts.html">处理</a></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">
+              <a href="alerts.html">A202612096E8A3F</a>
+            </td>
+            <td><a href="enterprises.html">示范建筑安装有限公司</a></td>
+            <td style="font-size:12px">违规公款消费</td>
+            <td>2025-06</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td>
+              <span class="badge purple">已确认</span>
+            </td>
+            <td style="font-size:12px">刘洋</td>
+            <td style="font-size:11.5px;
+              color:var(--text-3)">
+              2026-12-12
+            </td>
+            <td><a class="btn sm" href="alerts.html">处理</a></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">
+              <a href="alerts.html">A20261209D472DF</a>
+            </td>
+            <td><a href="enterprise-SEG01-01.html">示范电力开发有限公司</a></td>
+            <td style="font-size:12px">违规公款消费</td>
+            <td>2025-06</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td>
+              <span class="badge blue">待确认</span>
+            </td>
+            <td style="font-size:12px">—</td>
+            <td style="font-size:11.5px;
+              ">
+              —
+            </td>
+            <td><a class="btn sm" href="alerts.html">处理</a></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">
+              <a href="alerts.html">A20261209229111</a>
+            </td>
+            <td><a href="enterprises.html">重工机械第五层投资平台有限公…</a></td>
+            <td style="font-size:12px">资金空转</td>
+            <td>2025-06</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td>
+              <span class="badge blue">待确认</span>
+            </td>
+            <td style="font-size:12px">—</td>
+            <td style="font-size:11.5px;
+              ">
+              —
+            </td>
+            <td><a class="btn sm" href="alerts.html">处理</a></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">
+              <a href="alerts.html">A20261209F4AFF9</a>
+            </td>
+            <td><a href="enterprise-SEG01-01.html">示范电力开发有限公司</a></td>
+            <td style="font-size:12px">资金空转</td>
+            <td>2025-06</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td>
+              <span class="badge purple">已确认</span>
+            </td>
+            <td style="font-size:12px">刘洋</td>
+            <td style="font-size:11.5px;
+              color:var(--text-3)">
+              2026-12-12
+            </td>
+            <td><a class="btn sm" href="alerts.html">处理</a></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">
+              <a href="alerts.html">A20261209C77AB2</a>
+            </td>
+            <td><a href="enterprises.html">示范股权投资有限公司</a></td>
+            <td style="font-size:12px">经营业绩造假</td>
+            <td>2025-06</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td>
+              <span class="badge blue">待确认</span>
+            </td>
+            <td style="font-size:12px">—</td>
+            <td style="font-size:11.5px;
+              ">
+              —
+            </td>
+            <td><a class="btn sm" href="alerts.html">处理</a></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">
+              <a href="alerts.html">A20261209DF7674</a>
+            </td>
+            <td><a href="enterprises.html">重工机械第五层投资平台有限公…</a></td>
+            <td style="font-size:12px">经营业绩造假</td>
+            <td>2025-06</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td>
+              <span class="badge blue">待确认</span>
+            </td>
+            <td style="font-size:12px">—</td>
+            <td style="font-size:11.5px;
+              ">
+              —
+            </td>
+            <td><a class="btn sm" href="alerts.html">处理</a></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">
+              <a href="alerts.html">A202612095D819C</a>
+            </td>
+            <td><a href="enterprises.html">示范精细化工有限公司</a></td>
+            <td style="font-size:12px">经营业绩造假</td>
+            <td>2025-06</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td>
+              <span class="badge blue">待确认</span>
+            </td>
+            <td style="font-size:12px">—</td>
+            <td style="font-size:11.5px;
+              ">
+              —
+            </td>
+            <td><a class="btn sm" href="alerts.html">处理</a></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">
+              <a href="alerts.html">A202612091E3D83</a>
+            </td>
+            <td><a href="enterprises.html">示范供应链管理有限公司</a></td>
+            <td style="font-size:12px">靠企吃企</td>
+            <td>2025-06</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td>
+              <span class="badge green">已关闭</span>
+            </td>
+            <td style="font-size:12px">刘洋</td>
+            <td style="font-size:11.5px;
+              ">
+              2026-12-12
+            </td>
+            <td><a class="btn sm" href="alerts.html">处理</a></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">
+              <a href="alerts.html">A2026120979E26C</a>
+            </td>
+            <td><a href="enterprises.html">示范建设投资有限公司</a></td>
+            <td style="font-size:12px">靠企吃企</td>
+            <td>2025-06</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td>
+              <span class="badge orange">处置中</span>
+            </td>
+            <td style="font-size:12px">刘洋</td>
+            <td style="font-size:11.5px;
+              color:var(--text-3)">
+              2026-12-12
+            </td>
+            <td><a class="btn sm" href="alerts.html">处理</a></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11.5px">
+              <a href="alerts.html">A202612094B0575</a>
+            </td>
+            <td><a href="enterprises.html">重工机械第五层投资平台有限公…</a></td>
+            <td style="font-size:12px">靠企吃企</td>
+            <td>2025-06</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td>
+              <span class="badge blue">待确认</span>
+            </td>
+            <td style="font-size:12px">刘洋</td>
+            <td style="font-size:11.5px;
+              color:var(--text-3)">
+              2026-12-12
+            </td>
+            <td><a class="btn sm" href="alerts.html">处理</a></td>
+          </tr>
+          
+          
+        </tbody>
+      </table>
+    </div>
+    
+    <div class="pager">
+      <div class="info">第 1 / 20 页</div>
+      <span class="demo-off">上一页</span>
+      <span class="cur">1</span>
+      <span class="demo-off">下一页</span>
+    </div>
+    
+  </div>
+
+  <div>
+    <div class="card" style="margin-bottom:14px">
+      <div class="card-head"><h3>等级分布</h3></div>
+      <div class="card-body">
+        
+        
+        <div class="hbar">
+          <div class="name">较大风险</div>
+          <div class="track">
+            <i style="width:36.1%;
+              background:#ea580c"></i>
+          </div>
+          <div class="val">142</div>
+        </div>
+        
+        <div class="hbar">
+          <div class="name">重大风险</div>
+          <div class="track">
+            <i style="width:18.3%;
+              background:#dc2626"></i>
+          </div>
+          <div class="val">72</div>
+        </div>
+        
+        <div class="hbar">
+          <div class="name">一般风险</div>
+          <div class="track">
+            <i style="width:45.5%;
+              background:#d97706"></i>
+          </div>
+          <div class="val">179</div>
+        </div>
+        
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h3>模型命中排行</h3></div>
+      <div class="card-body tight">
+        <table class="tbl compact">
+          <thead><tr><th>模型</th><th class="num">预警数</th></tr></thead>
+          <tbody>
+            
+            <tr><td>经营业绩造假</td><td class="num"><b>52</b></td></tr>
+            
+            <tr><td>非主业投资</td><td class="num"><b>44</b></td></tr>
+            
+            <tr><td>资金空转</td><td class="num"><b>37</b></td></tr>
+            
+            <tr><td>过度负债</td><td class="num"><b>26</b></td></tr>
+            
+            <tr><td>靠企吃企</td><td class="num"><b>25</b></td></tr>
+            
+            <tr><td>采购价格异常</td><td class="num"><b>25</b></td></tr>
+            
+            <tr><td>违规公款消费</td><td class="num"><b>25</b></td></tr>
+            
+            <tr><td>围标串标</td><td class="num"><b>23</b></td></tr>
+            
+            <tr><td>虚开发票</td><td class="num"><b>22</b></td></tr>
+            
+            <tr><td>永续债名股实债</td><td class="num"><b>22</b></td></tr>
+            
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+    </div>
+  </div>
+</div>
+<script src="static/js/app.js"></script>
+
+</body>
+</html>

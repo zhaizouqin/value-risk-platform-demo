@@ -1,0 +1,1430 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>价值指标 · 国有企业价值管理风控模型平台</title>
+  <link rel="stylesheet" href="static/css/app.css">
+
+    <style>
+      .notion-demo{position:sticky;top:0;z-index:99;padding:9px 16px;font-size:13px;
+        background:#eff6ff;color:#1e40af;border-bottom:1px solid #bfdbfe;text-align:center}
+      .demo-off{display:inline-block;padding:4px 10px;font-size:12px;color:#94a3b8;
+        background:#f1f5f9;border-radius:4px;border:1px dashed #cbd5e1}
+    </style>
+    </head>
+<body><div class="notion-demo">演示模式：本站在线展示的是预置数据的静态快照，模型执行、预警处置、配置修改等写操作已关闭。</div>
+
+
+
+
+  
+
+
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-name">国有企业价值管理<br>风控模型平台</div>
+      <div class="brand-sub">V1.0 · VALUE RISK MODEL</div>
+    </div>
+    <nav class="nav">
+      
+      
+        
+        
+        
+          <div class="nav-group">总览</div>
+          
+            <a href="index.html" class="" title="风险驾驶舱">
+              <i class="dot"></i><span>风险驾驶舱</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">监管对象</div>
+          
+            <a href="enterprises.html" class="" title="企业档案">
+              <i class="dot"></i><span>企业档案</span>
+            </a>
+          
+            <a href="equity.html" class="" title="股权穿透">
+              <i class="dot"></i><span>股权穿透</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">口径与模型</div>
+          
+            <a href="indicators.html" class="on" title="价值指标">
+              <i class="dot"></i><span>价值指标</span>
+            </a>
+          
+            <a href="models.html" class="" title="风控模型">
+              <i class="dot"></i><span>风控模型</span>
+            </a>
+          
+            <a href="runs.html" class="" title="模型测算">
+              <i class="dot"></i><span>模型测算</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">预警与处置</div>
+          
+            <a href="alerts.html" class="" title="预警管理">
+              <i class="dot"></i><span>预警管理</span>
+            </a>
+          
+            <a href="disposals.html" class="" title="处置闭环">
+              <i class="dot"></i><span>处置闭环</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">评价与报告</div>
+          
+            <a href="value.html" class="" title="价值评估">
+              <i class="dot"></i><span>价值评估</span>
+            </a>
+          
+            <a href="reports.html" class="" title="报告中心">
+              <i class="dot"></i><span>报告中心</span>
+            </a>
+          
+            <a href="maturity.html" class="" title="成熟度评价">
+              <i class="dot"></i><span>成熟度评价</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">数据底座</div>
+          
+            <a href="themes.html" class="" title="数据主题">
+              <i class="dot"></i><span>数据主题</span>
+            </a>
+          
+            <a href="knowledge.html" class="" title="制度知识库">
+              <i class="dot"></i><span>制度知识库</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">系统</div>
+          
+            <a href="system-users.html" class="" title="系统管理">
+              <i class="dot"></i><span>系统管理</span>
+            </a>
+          
+        
+      
+    </nav>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="page-title">价值指标体系</div>
+      <div class="spacer"></div>
+      <div class="meta">报告期 2025-09</div>
+      <div class="user">
+        <div class="avatar">系</div>
+        <div>
+          <div>系统管理员</div>
+          <div style="font-size:11px;color:var(--text-3)">
+            系统管理员
+          </div>
+        </div>
+        <a href="system-profile.html" style="margin-left:6px">个人中心</a>
+        <a href="index.html" style="color:var(--text-3);margin-left:4px">退出</a>
+      </div>
+    </div>
+    <div class="content">
+      
+<div class="grid g5" style="margin-bottom:14px">
+  <div class="card kpi accent">
+    <div class="label">指标总数</div>
+    <div class="value">39<small>项</small></div>
+    <div class="foot">覆盖 10 个评价维度</div>
+  </div>
+  <div class="card kpi green">
+    <div class="label">直接取数</div>
+    <div class="value">10<small>项</small></div>
+    <div class="foot">由报表科目直接映射</div>
+  </div>
+  <div class="card kpi purple">
+    <div class="label">派生计算</div>
+    <div class="value">29<small>项</small></div>
+    <div class="foot">由公式按依赖顺序回算</div>
+  </div>
+  <div class="card kpi orange">
+    <div class="label">指标版本</div>
+    <div class="value">1<small>版</small></div>
+    <div class="foot">口径变更留版本痕迹</div>
+  </div>
+  <div class="card kpi blue" style="border-top:3px solid var(--cyan)">
+    <div class="label">权重合计</div>
+    <div class="value">100<small>%</small></div>
+    <div class="foot">按维度加权合成价值指数</div>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-body">
+    <form class="form-row" method="get" data-autosubmit>
+      <input class="input" style="width:220px" name="kw" value="" placeholder="指标代码、名称或公式">
+      <select class="input" name="category" style="width:150px">
+        <option value="">全部维度</option>
+        
+        <option value="价值创造" >价值创造</option>
+        
+        <option value="偿债能力" >偿债能力</option>
+        
+        <option value="创新驱动" >创新驱动</option>
+        
+        <option value="合规风控" >合规风控</option>
+        
+        <option value="成长潜力" >成长潜力</option>
+        
+        <option value="盈利能力" >盈利能力</option>
+        
+        <option value="盈利质量" >盈利质量</option>
+        
+        <option value="经营效益" >经营效益</option>
+        
+        <option value="营运效率" >营运效率</option>
+        
+        <option value="规模实力" >规模实力</option>
+        
+      </select>
+      <button class="btn primary" type="submit">查询</button>
+      <a class="btn" href="indicators.html">重置</a>
+      
+      <button class="btn" type="button" onclick="document.getElementById('new-ind').style.display='block'">新增指标</button>
+      
+      <span style="margin-left:auto;font-size:11.5px;color:var(--text-3)">
+        公式支持 + − × ÷、括号与 abs / round / min / max / safe_div / pct / clamp / if 等函数
+      </span>
+    </form>
+  </div>
+</div>
+
+
+<div class="card" id="new-ind" style="display:none;margin-bottom:14px">
+  <div class="card-head"><h3>新增指标</h3><span class="sub">公式可为空，留空表示直接取数</span></div>
+  <div class="card-body">
+    <form class="form-row" method="post" action="/api/indicators">
+      <input class="input" name="code" placeholder="指标代码（大写）" style="width:150px" required>
+      <input class="input" name="name" placeholder="指标名称" style="width:160px" required>
+      <select class="input" name="category" style="width:130px">
+        <option value="价值创造">价值创造</option><option value="偿债能力">偿债能力</option><option value="创新驱动">创新驱动</option><option value="合规风控">合规风控</option><option value="成长潜力">成长潜力</option><option value="盈利能力">盈利能力</option><option value="盈利质量">盈利质量</option><option value="经营效益">经营效益</option><option value="营运效率">营运效率</option><option value="规模实力">规模实力</option>
+      </select>
+      <input class="input" name="unit" placeholder="单位" style="width:80px">
+      <select class="input" name="direction" style="width:100px">
+        <option value="正向">正向</option>
+        <option value="逆向">逆向</option>
+      </select>
+      <input class="input" name="weight" placeholder="权重" type="number" step="0.1" value="1" style="width:80px">
+      <input class="input" name="formula" placeholder="计算公式（可选）" style="flex:1;min-width:240px">
+      <button class="btn primary" type="submit">保存</button>
+    </form>
+  </div>
+</div>
+
+
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-head">
+    <h3>规模实力</h3>
+    <span class="sub">3 项指标</span>
+  </div>
+  <div class="card-body tight">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th style="width:150px">代码</th>
+          <th style="width:150px">指标名称</th>
+          <th>计算口径</th>
+          <th style="width:70px">单位</th>
+          <th style="width:60px">方向</th>
+          <th style="width:60px" class="num">权重</th>
+          <th style="width:80px">数据来源</th>
+          <th style="width:60px">状态</th>
+          <th style="width:130px">操作</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+        <tr>
+          <td class="mono">ASSET_TOTAL</td>
+          <td><a href="indicators.html"><b>资产总额</b></a></td>
+          <td>
+            
+            <span style="color:var(--text-3);font-size:12px">报表科目直接取数</span>
+            
+          </td>
+          <td style="color:var(--text-3)">万元</td>
+          <td>
+            <span class="badge blue">正向</span>
+          </td>
+          <td class="num">4.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">资产负债表</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">LIAB_TOTAL</td>
+          <td><a href="indicators.html"><b>负债总额</b></a></td>
+          <td>
+            
+            <span style="color:var(--text-3);font-size:12px">报表科目直接取数</span>
+            
+          </td>
+          <td style="color:var(--text-3)">万元</td>
+          <td>
+            <span class="badge orange">逆向</span>
+          </td>
+          <td class="num">3.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">资产负债表</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">EQUITY_TOTAL</td>
+          <td><a href="indicators.html"><b>所有者权益</b></a></td>
+          <td>
+            
+            <span style="color:var(--text-3);font-size:12px">报表科目直接取数</span>
+            
+          </td>
+          <td style="color:var(--text-3)">万元</td>
+          <td>
+            <span class="badge blue">正向</span>
+          </td>
+          <td class="num">3.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">资产负债表</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-head">
+    <h3>经营效益</h3>
+    <span class="sub">4 项指标</span>
+  </div>
+  <div class="card-body tight">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th style="width:150px">代码</th>
+          <th style="width:150px">指标名称</th>
+          <th>计算口径</th>
+          <th style="width:70px">单位</th>
+          <th style="width:60px">方向</th>
+          <th style="width:60px" class="num">权重</th>
+          <th style="width:80px">数据来源</th>
+          <th style="width:60px">状态</th>
+          <th style="width:130px">操作</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+        <tr>
+          <td class="mono">REVENUE</td>
+          <td><a href="indicators.html"><b>营业收入</b></a></td>
+          <td>
+            
+            <span style="color:var(--text-3);font-size:12px">报表科目直接取数</span>
+            
+          </td>
+          <td style="color:var(--text-3)">万元</td>
+          <td>
+            <span class="badge blue">正向</span>
+          </td>
+          <td class="num">5.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">利润表</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">PROFIT_NET</td>
+          <td><a href="indicators.html"><b>净利润</b></a></td>
+          <td>
+            
+            <span style="color:var(--text-3);font-size:12px">报表科目直接取数</span>
+            
+          </td>
+          <td style="color:var(--text-3)">万元</td>
+          <td>
+            <span class="badge blue">正向</span>
+          </td>
+          <td class="num">5.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">利润表</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">TAX_BURDEN</td>
+          <td><a href="indicators.html"><b>税费负担率</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(TAX + TAX_PAY, REVENUE) * 100</span>
+            
+          </td>
+          <td style="color:var(--text-3)">%</td>
+          <td>
+            <span class="badge blue">正向</span>
+          </td>
+          <td class="num">2.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">SALARY_RATIO</td>
+          <td><a href="indicators.html"><b>人工成本率</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(SALARY, REVENUE) * 100</span>
+            
+          </td>
+          <td style="color:var(--text-3)">%</td>
+          <td>
+            <span class="badge orange">逆向</span>
+          </td>
+          <td class="num">2.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-head">
+    <h3>偿债能力</h3>
+    <span class="sub">10 项指标</span>
+  </div>
+  <div class="card-body tight">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th style="width:150px">代码</th>
+          <th style="width:150px">指标名称</th>
+          <th>计算口径</th>
+          <th style="width:70px">单位</th>
+          <th style="width:60px">方向</th>
+          <th style="width:60px" class="num">权重</th>
+          <th style="width:80px">数据来源</th>
+          <th style="width:60px">状态</th>
+          <th style="width:130px">操作</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+        <tr>
+          <td class="mono">DEBT_RATIO</td>
+          <td><a href="indicator-DEBT_RATIO.html"><b>资产负债率</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(LIAB_TOTAL, ASSET_TOTAL) * 100</span>
+            
+          </td>
+          <td style="color:var(--text-3)">%</td>
+          <td>
+            <span class="badge orange">逆向</span>
+          </td>
+          <td class="num">6.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicator-DEBT_RATIO.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">NET_DEBT_RATIO</td>
+          <td><a href="indicators.html"><b>净负债率</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(LIAB_TOTAL - CASH, EQUITY_TOTAL) * 100</span>
+            
+          </td>
+          <td style="color:var(--text-3)">%</td>
+          <td>
+            <span class="badge orange">逆向</span>
+          </td>
+          <td class="num">5.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">CURRENT_RATIO</td>
+          <td><a href="indicators.html"><b>流动比率</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(CASH + AR + INVENTORY, ST_LOAN + AP)</span>
+            
+          </td>
+          <td style="color:var(--text-3)">倍</td>
+          <td>
+            <span class="badge blue">正向</span>
+          </td>
+          <td class="num">4.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">QUICK_RATIO</td>
+          <td><a href="indicators.html"><b>速动比率</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(CASH + AR, ST_LOAN + AP)</span>
+            
+          </td>
+          <td style="color:var(--text-3)">倍</td>
+          <td>
+            <span class="badge blue">正向</span>
+          </td>
+          <td class="num">4.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">INT_COVER</td>
+          <td><a href="indicators.html"><b>利息保障倍数</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(PROFIT_OP, INT_EXP)</span>
+            
+          </td>
+          <td style="color:var(--text-3)">倍</td>
+          <td>
+            <span class="badge blue">正向</span>
+          </td>
+          <td class="num">5.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">CASH_DEBT</td>
+          <td><a href="indicators.html"><b>现金债务比</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(CASH, ST_LOAN + AP)</span>
+            
+          </td>
+          <td style="color:var(--text-3)">倍</td>
+          <td>
+            <span class="badge blue">正向</span>
+          </td>
+          <td class="num">3.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">CASH_FLOW_RATIO</td>
+          <td><a href="indicators.html"><b>现金流动负债比</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(CFO, ST_LOAN + AP) * 100</span>
+            
+          </td>
+          <td style="color:var(--text-3)">%</td>
+          <td>
+            <span class="badge blue">正向</span>
+          </td>
+          <td class="num">3.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">EQUITY_TO_ASSET</td>
+          <td><a href="indicators.html"><b>权益乘数</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(ASSET_TOTAL, EQUITY_TOTAL)</span>
+            
+          </td>
+          <td style="color:var(--text-3)">倍</td>
+          <td>
+            <span class="badge orange">逆向</span>
+          </td>
+          <td class="num">3.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">DEBT_GROW</td>
+          <td><a href="indicators.html"><b>负债增长率</b></a></td>
+          <td>
+            
+            <span style="color:var(--text-3);font-size:12px">本期负债较上期增长率</span>
+            
+          </td>
+          <td style="color:var(--text-3)">%</td>
+          <td>
+            <span class="badge orange">逆向</span>
+          </td>
+          <td class="num">4.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">INTEREST_RATIO</td>
+          <td><a href="indicators.html"><b>财务费用率</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(INT_EXP, REVENUE) * 100</span>
+            
+          </td>
+          <td style="color:var(--text-3)">%</td>
+          <td>
+            <span class="badge orange">逆向</span>
+          </td>
+          <td class="num">3.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-head">
+    <h3>盈利能力</h3>
+    <span class="sub">4 项指标</span>
+  </div>
+  <div class="card-body tight">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th style="width:150px">代码</th>
+          <th style="width:150px">指标名称</th>
+          <th>计算口径</th>
+          <th style="width:70px">单位</th>
+          <th style="width:60px">方向</th>
+          <th style="width:60px" class="num">权重</th>
+          <th style="width:80px">数据来源</th>
+          <th style="width:60px">状态</th>
+          <th style="width:130px">操作</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+        <tr>
+          <td class="mono">ROE</td>
+          <td><a href="indicators.html"><b>净资产收益率</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(PROFIT_NET, EQUITY_TOTAL) * 100</span>
+            
+          </td>
+          <td style="color:var(--text-3)">%</td>
+          <td>
+            <span class="badge blue">正向</span>
+          </td>
+          <td class="num">6.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">ROA</td>
+          <td><a href="indicators.html"><b>总资产报酬率</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(PROFIT_OP, ASSET_TOTAL) * 100</span>
+            
+          </td>
+          <td style="color:var(--text-3)">%</td>
+          <td>
+            <span class="badge blue">正向</span>
+          </td>
+          <td class="num">4.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">GROSS_MARGIN</td>
+          <td><a href="indicators.html"><b>毛利率</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(REVENUE - COST, REVENUE) * 100</span>
+            
+          </td>
+          <td style="color:var(--text-3)">%</td>
+          <td>
+            <span class="badge blue">正向</span>
+          </td>
+          <td class="num">4.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">COST_RATIO</td>
+          <td><a href="indicators.html"><b>成本费用率</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(COST + EXPENSE_MGMT + EXPENSE_SALE + FIN_EXP, REVEN…</span>
+            
+          </td>
+          <td style="color:var(--text-3)">%</td>
+          <td>
+            <span class="badge orange">逆向</span>
+          </td>
+          <td class="num">3.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-head">
+    <h3>营运效率</h3>
+    <span class="sub">4 项指标</span>
+  </div>
+  <div class="card-body tight">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th style="width:150px">代码</th>
+          <th style="width:150px">指标名称</th>
+          <th>计算口径</th>
+          <th style="width:70px">单位</th>
+          <th style="width:60px">方向</th>
+          <th style="width:60px" class="num">权重</th>
+          <th style="width:80px">数据来源</th>
+          <th style="width:60px">状态</th>
+          <th style="width:130px">操作</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+        <tr>
+          <td class="mono">ASSET_TURNOVER</td>
+          <td><a href="indicators.html"><b>总资产周转率</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(REVENUE, ASSET_TOTAL)</span>
+            
+          </td>
+          <td style="color:var(--text-3)">次</td>
+          <td>
+            <span class="badge blue">正向</span>
+          </td>
+          <td class="num">3.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">AR_TURNOVER</td>
+          <td><a href="indicators.html"><b>应收账款周转率</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(REVENUE, AR)</span>
+            
+          </td>
+          <td style="color:var(--text-3)">次</td>
+          <td>
+            <span class="badge blue">正向</span>
+          </td>
+          <td class="num">3.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">INV_TURNOVER</td>
+          <td><a href="indicators.html"><b>存货周转率</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(COST, INVENTORY)</span>
+            
+          </td>
+          <td style="color:var(--text-3)">次</td>
+          <td>
+            <span class="badge blue">正向</span>
+          </td>
+          <td class="num">3.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">WORK_CAP_RATIO</td>
+          <td><a href="indicators.html"><b>营运资本配置率</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(CASH + AR + INVENTORY - ST_LOAN - AP, ASSET_TOTAL) …</span>
+            
+          </td>
+          <td style="color:var(--text-3)">%</td>
+          <td>
+            <span class="badge blue">正向</span>
+          </td>
+          <td class="num">2.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-head">
+    <h3>成长潜力</h3>
+    <span class="sub">3 项指标</span>
+  </div>
+  <div class="card-body tight">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th style="width:150px">代码</th>
+          <th style="width:150px">指标名称</th>
+          <th>计算口径</th>
+          <th style="width:70px">单位</th>
+          <th style="width:60px">方向</th>
+          <th style="width:60px" class="num">权重</th>
+          <th style="width:80px">数据来源</th>
+          <th style="width:60px">状态</th>
+          <th style="width:130px">操作</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+        <tr>
+          <td class="mono">REV_GROW</td>
+          <td><a href="indicators.html"><b>营业收入增长率</b></a></td>
+          <td>
+            
+            <span style="color:var(--text-3);font-size:12px">本期收入较上期增长率</span>
+            
+          </td>
+          <td style="color:var(--text-3)">%</td>
+          <td>
+            <span class="badge blue">正向</span>
+          </td>
+          <td class="num">4.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">PROFIT_GROW</td>
+          <td><a href="indicators.html"><b>净利润增长率</b></a></td>
+          <td>
+            
+            <span style="color:var(--text-3);font-size:12px">本期净利润较上期增长率</span>
+            
+          </td>
+          <td style="color:var(--text-3)">%</td>
+          <td>
+            <span class="badge blue">正向</span>
+          </td>
+          <td class="num">4.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">ASSET_GROW</td>
+          <td><a href="indicators.html"><b>总资产增长率</b></a></td>
+          <td>
+            
+            <span style="color:var(--text-3);font-size:12px">本期资产较上期增长率</span>
+            
+          </td>
+          <td style="color:var(--text-3)">%</td>
+          <td>
+            <span class="badge blue">正向</span>
+          </td>
+          <td class="num">2.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-head">
+    <h3>价值创造</h3>
+    <span class="sub">2 项指标</span>
+  </div>
+  <div class="card-body tight">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th style="width:150px">代码</th>
+          <th style="width:150px">指标名称</th>
+          <th>计算口径</th>
+          <th style="width:70px">单位</th>
+          <th style="width:60px">方向</th>
+          <th style="width:60px" class="num">权重</th>
+          <th style="width:80px">数据来源</th>
+          <th style="width:60px">状态</th>
+          <th style="width:130px">操作</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+        <tr>
+          <td class="mono">VALUE_ADDED</td>
+          <td><a href="indicators.html"><b>经济增加值</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">PROFIT_NET - LIAB_TOTAL * 0.045 - EQUITY_TOTAL * 0.058</span>
+            
+          </td>
+          <td style="color:var(--text-3)">万元</td>
+          <td>
+            <span class="badge blue">正向</span>
+          </td>
+          <td class="num">5.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">VALUE_INDEX</td>
+          <td><a href="indicators.html"><b>价值综合指数</b></a></td>
+          <td>
+            
+            <span style="color:var(--text-3);font-size:12px">多维度指标加权合成的价值评价得分</span>
+            
+          </td>
+          <td style="color:var(--text-3)">分</td>
+          <td>
+            <span class="badge blue">正向</span>
+          </td>
+          <td class="num">8.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-head">
+    <h3>创新驱动</h3>
+    <span class="sub">1 项指标</span>
+  </div>
+  <div class="card-body tight">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th style="width:150px">代码</th>
+          <th style="width:150px">指标名称</th>
+          <th>计算口径</th>
+          <th style="width:70px">单位</th>
+          <th style="width:60px">方向</th>
+          <th style="width:60px" class="num">权重</th>
+          <th style="width:80px">数据来源</th>
+          <th style="width:60px">状态</th>
+          <th style="width:130px">操作</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+        <tr>
+          <td class="mono">RD_RATIO</td>
+          <td><a href="indicators.html"><b>研发投入强度</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(RD, REVENUE) * 100</span>
+            
+          </td>
+          <td style="color:var(--text-3)">%</td>
+          <td>
+            <span class="badge blue">正向</span>
+          </td>
+          <td class="num">3.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-head">
+    <h3>合规风控</h3>
+    <span class="sub">7 项指标</span>
+  </div>
+  <div class="card-body tight">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th style="width:150px">代码</th>
+          <th style="width:150px">指标名称</th>
+          <th>计算口径</th>
+          <th style="width:70px">单位</th>
+          <th style="width:60px">方向</th>
+          <th style="width:60px" class="num">权重</th>
+          <th style="width:80px">数据来源</th>
+          <th style="width:60px">状态</th>
+          <th style="width:130px">操作</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+        <tr>
+          <td class="mono">GUARANTEE_RATIO</td>
+          <td><a href="indicators.html"><b>对外担保比率</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(GUARANTEE, EQUITY_TOTAL) * 100</span>
+            
+          </td>
+          <td style="color:var(--text-3)">%</td>
+          <td>
+            <span class="badge orange">逆向</span>
+          </td>
+          <td class="num">4.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">OVERSEAS_RATIO</td>
+          <td><a href="indicators.html"><b>境外资产占比</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(OVERSEAS_ASSET, ASSET_TOTAL) * 100</span>
+            
+          </td>
+          <td style="color:var(--text-3)">%</td>
+          <td>
+            <span class="badge orange">逆向</span>
+          </td>
+          <td class="num">2.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">IDLE_RATIO</td>
+          <td><a href="indicators.html"><b>闲置资产占比</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(IDLE_ASSET, ASSET_TOTAL) * 100</span>
+            
+          </td>
+          <td style="color:var(--text-3)">%</td>
+          <td>
+            <span class="badge orange">逆向</span>
+          </td>
+          <td class="num">3.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">AR_RATIO</td>
+          <td><a href="indicators.html"><b>应收账款占比</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(AR, ASSET_TOTAL) * 100</span>
+            
+          </td>
+          <td style="color:var(--text-3)">%</td>
+          <td>
+            <span class="badge orange">逆向</span>
+          </td>
+          <td class="num">3.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">OTHER_PAY_RATIO</td>
+          <td><a href="indicators.html"><b>其他应付款占比</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(OTHER_PAY, LIAB_TOTAL) * 100</span>
+            
+          </td>
+          <td style="color:var(--text-3)">%</td>
+          <td>
+            <span class="badge orange">逆向</span>
+          </td>
+          <td class="num">3.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">PREPAY_RATIO</td>
+          <td><a href="indicators.html"><b>预付款项占比</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(PREPAY, ASSET_TOTAL) * 100</span>
+            
+          </td>
+          <td style="color:var(--text-3)">%</td>
+          <td>
+            <span class="badge orange">逆向</span>
+          </td>
+          <td class="num">3.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="mono">FIN_ASSET_RATIO</td>
+          <td><a href="indicators.html"><b>金融资产占比</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(FIN_ASSET, ASSET_TOTAL) * 100</span>
+            
+          </td>
+          <td style="color:var(--text-3)">%</td>
+          <td>
+            <span class="badge orange">逆向</span>
+          </td>
+          <td class="num">4.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-head">
+    <h3>盈利质量</h3>
+    <span class="sub">1 项指标</span>
+  </div>
+  <div class="card-body tight">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th style="width:150px">代码</th>
+          <th style="width:150px">指标名称</th>
+          <th>计算口径</th>
+          <th style="width:70px">单位</th>
+          <th style="width:60px">方向</th>
+          <th style="width:60px" class="num">权重</th>
+          <th style="width:80px">数据来源</th>
+          <th style="width:60px">状态</th>
+          <th style="width:130px">操作</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+        <tr>
+          <td class="mono">OCF_RATIO</td>
+          <td><a href="indicators.html"><b>盈余现金保障倍数</b></a></td>
+          <td>
+            
+            <span class="mono" style="font-size:11.5px">safe_div(CFO, PROFIT_NET)</span>
+            
+          </td>
+          <td style="color:var(--text-3)">倍</td>
+          <td>
+            <span class="badge blue">正向</span>
+          </td>
+          <td class="num">4.0</td>
+          <td style="font-size:11.5px;color:var(--text-2)">衍生计算</td>
+          <td><span class="badge green">启用</span></td>
+          <td>
+            <a class="btn sm" href="indicators.html">详情</a>
+            
+            <span class="demo-off">演示环境不可操作</span>
+            
+          </td>
+        </tr>
+        
+      </tbody>
+    </table>
+  </div>
+</div>
+
+
+
+
+    </div>
+  </div>
+</div>
+<script src="static/js/app.js"></script>
+
+</body>
+</html>

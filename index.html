@@ -1,0 +1,1060 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>风险驾驶舱 · 国有企业价值管理风控模型平台</title>
+  <link rel="stylesheet" href="static/css/app.css">
+
+    <style>
+      .notion-demo{position:sticky;top:0;z-index:99;padding:9px 16px;font-size:13px;
+        background:#eff6ff;color:#1e40af;border-bottom:1px solid #bfdbfe;text-align:center}
+      .demo-off{display:inline-block;padding:4px 10px;font-size:12px;color:#94a3b8;
+        background:#f1f5f9;border-radius:4px;border:1px dashed #cbd5e1}
+    </style>
+    </head>
+<body><div class="notion-demo">演示模式：本站在线展示的是预置数据的静态快照，模型执行、预警处置、配置修改等写操作已关闭。</div>
+
+
+
+
+  
+
+
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-name">国有企业价值管理<br>风控模型平台</div>
+      <div class="brand-sub">V1.0 · VALUE RISK MODEL</div>
+    </div>
+    <nav class="nav">
+      
+      
+        
+        
+        
+          <div class="nav-group">总览</div>
+          
+            <a href="index.html" class="on" title="风险驾驶舱">
+              <i class="dot"></i><span>风险驾驶舱</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">监管对象</div>
+          
+            <a href="enterprises.html" class="" title="企业档案">
+              <i class="dot"></i><span>企业档案</span>
+            </a>
+          
+            <a href="equity.html" class="" title="股权穿透">
+              <i class="dot"></i><span>股权穿透</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">口径与模型</div>
+          
+            <a href="indicators.html" class="" title="价值指标">
+              <i class="dot"></i><span>价值指标</span>
+            </a>
+          
+            <a href="models.html" class="" title="风控模型">
+              <i class="dot"></i><span>风控模型</span>
+            </a>
+          
+            <a href="runs.html" class="" title="模型测算">
+              <i class="dot"></i><span>模型测算</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">预警与处置</div>
+          
+            <a href="alerts.html" class="" title="预警管理">
+              <i class="dot"></i><span>预警管理</span>
+            </a>
+          
+            <a href="disposals.html" class="" title="处置闭环">
+              <i class="dot"></i><span>处置闭环</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">评价与报告</div>
+          
+            <a href="value.html" class="" title="价值评估">
+              <i class="dot"></i><span>价值评估</span>
+            </a>
+          
+            <a href="reports.html" class="" title="报告中心">
+              <i class="dot"></i><span>报告中心</span>
+            </a>
+          
+            <a href="maturity.html" class="" title="成熟度评价">
+              <i class="dot"></i><span>成熟度评价</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">数据底座</div>
+          
+            <a href="themes.html" class="" title="数据主题">
+              <i class="dot"></i><span>数据主题</span>
+            </a>
+          
+            <a href="knowledge.html" class="" title="制度知识库">
+              <i class="dot"></i><span>制度知识库</span>
+            </a>
+          
+        
+      
+        
+        
+        
+          <div class="nav-group">系统</div>
+          
+            <a href="system-users.html" class="" title="系统管理">
+              <i class="dot"></i><span>系统管理</span>
+            </a>
+          
+        
+      
+    </nav>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="page-title">风险驾驶舱</div>
+      <div class="spacer"></div>
+      <div class="meta">报告期 2025-09</div>
+      <div class="user">
+        <div class="avatar">系</div>
+        <div>
+          <div>系统管理员</div>
+          <div style="font-size:11px;color:var(--text-3)">
+            系统管理员
+          </div>
+        </div>
+        <a href="system-profile.html" style="margin-left:6px">个人中心</a>
+        <a href="index.html" style="color:var(--text-3);margin-left:4px">退出</a>
+      </div>
+    </div>
+    <div class="content">
+      
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-body" style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
+    <form class="form-row" method="get" data-autosubmit>
+      <label style="font-size:12px;color:var(--text-2)">报告期</label>
+      <select class="input" name="period" style="width:120px">
+        
+        <option value="2024-06" >2024-06</option>
+        
+        <option value="2024-09" >2024-09</option>
+        
+        <option value="2024-12" >2024-12</option>
+        
+        <option value="2025-03" >2025-03</option>
+        
+        <option value="2025-06" >2025-06</option>
+        
+        <option value="2025-09" selected>2025-09</option>
+        
+      </select>
+      <span class="chip"><i class="sd" style="background:var(--green)"></i>数据口径：集团合并口径</span>
+      <span class="chip"><i class="sd" style="background:var(--blue)"></i>模型版本：V1.0</span>
+      <span class="chip"><i class="sd" style="background:var(--orange)"></i>预警准确率 100.0%</span>
+    </form>
+    <div class="spacer" style="flex:1"></div>
+    <a class="btn" href="reports.html">生成运行报告</a>
+    <a class="btn primary" href="models.html">前往模型库</a>
+  </div>
+</div>
+
+
+<div class="grid g5" style="margin-bottom:14px">
+  <div class="card kpi accent">
+    <div class="label">在营企业</div>
+    <div class="value">67<small>户</small></div>
+    <div class="foot">覆盖 15 个行业门类</div>
+  </div>
+  <div class="card kpi red">
+    <div class="label">重大风险企业</div>
+    <div class="value">60<small>条在办</small></div>
+    <div class="foot">红色预警须 3 个工作日内反馈</div>
+  </div>
+  <div class="card kpi orange">
+    <div class="label">预警事件</div>
+    <div class="value">393<small>条</small></div>
+    <div class="foot">在办 328，已关闭 65</div>
+  </div>
+  <div class="card kpi purple">
+    <div class="label">启用风控模型</div>
+    <div class="value">26<small>个</small></div>
+    <div class="foot">覆盖财务、产权、投资、采购等十大领域</div>
+  </div>
+  <div class="card kpi green">
+    <div class="label">集团平均价值得分</div>
+    <div class="value">49.81<small>分</small></div>
+    <div class="foot">平均资产负债率 64.11%</div>
+  </div>
+</div>
+
+<div class="grid" style="grid-template-columns:1.55fr 1fr;margin-bottom:14px">
+  
+  <div class="card">
+    <div class="card-head">
+      <h3>企业风险等级分布</h3>
+      <span class="sub">按企业档案当前等级统计</span>
+      <div class="spacer"></div>
+      <a href="enterprises.html" style="font-size:12px">查看企业清单 →</a>
+    </div>
+    <div class="card-body">
+      
+      
+      <div class="hbar">
+        <div class="name">重大风险</div>
+        <div class="track">
+          <i style="width:43.3%;background:#dc2626"></i>
+        </div>
+        <div class="val">29 户</div>
+      </div>
+      
+      <div class="hbar">
+        <div class="name">较大风险</div>
+        <div class="track">
+          <i style="width:41.8%;background:#ea580c"></i>
+        </div>
+        <div class="val">28 户</div>
+      </div>
+      
+      <div class="hbar">
+        <div class="name">一般风险</div>
+        <div class="track">
+          <i style="width:14.9%;background:#d97706"></i>
+        </div>
+        <div class="val">10 户</div>
+      </div>
+      
+      <div class="hbar">
+        <div class="name">关注提示</div>
+        <div class="track">
+          <i style="width:0.0%;background:#2563eb"></i>
+        </div>
+        <div class="val">0 户</div>
+      </div>
+      
+      <div class="hbar">
+        <div class="name">正常</div>
+        <div class="track">
+          <i style="width:0.0%;background:#16a34a"></i>
+        </div>
+        <div class="val">0 户</div>
+      </div>
+      
+      <div style="display:flex;gap:18px;margin-top:16px;padding-top:14px;border-top:1px solid var(--border);font-size:12px;color:var(--text-2)">
+        <div>等级判定：模型分值 85 以上为红色，70—85 橙色，50—70 黄色，25—50 蓝色</div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="card">
+    <div class="card-head">
+      <h3>预警状态构成</h3>
+      <div class="spacer"></div>
+      <a href="alerts.html" style="font-size:12px">预警台账 →</a>
+    </div>
+    <div class="card-body">
+      
+      
+      <div class="hbar">
+        <div class="name">处置中</div>
+        <div class="track">
+          <i style="width:16.5%;background:#ea580c"></i>
+        </div>
+        <div class="val">65</div>
+      </div>
+      
+      <div class="hbar">
+        <div class="name">已关闭</div>
+        <div class="track">
+          <i style="width:16.5%;background:#16a34a"></i>
+        </div>
+        <div class="val">65</div>
+      </div>
+      
+      <div class="hbar">
+        <div class="name">已确认</div>
+        <div class="track">
+          <i style="width:16.8%;background:#7c3aed"></i>
+        </div>
+        <div class="val">66</div>
+      </div>
+      
+      <div class="hbar">
+        <div class="name">待确认</div>
+        <div class="track">
+          <i style="width:50.1%;background:#2563eb"></i>
+        </div>
+        <div class="val">197</div>
+      </div>
+      
+      <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--border)">
+        <div class="kv" style="grid-template-columns:110px 1fr">
+          <dt>逾期未办结</dt><dd><b style="color:var(--red)">0</b> 条</dd>
+          <dt>平均办理天数</dt><dd>0.0 天</dd>
+          <dt>在办处置任务</dt><dd>131 项</dd>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="grid" style="grid-template-columns:1fr 1.55fr;margin-bottom:14px">
+  
+  <div class="card">
+    <div class="card-head">
+      <h3>模型命中趋势</h3>
+      <span class="sub">按报告期</span>
+    </div>
+    <div class="card-body">
+      
+      <div class="cols">
+        
+        <div class="col">
+          <div class="v">157</div>
+          <i style="height:60.4%"></i>
+          <div class="lab">25-06</div>
+        </div>
+        
+        <div class="col">
+          <div class="v">260</div>
+          <i style="height:100.0%"></i>
+          <div class="lab">25-09</div>
+        </div>
+        
+      </div>
+      <div style="margin-top:10px;font-size:11.5px;color:var(--text-3);text-align:center">
+        柱高表示该期命中企业户次，共 2 个报告期
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="card">
+    <div class="card-head">
+      <h3>重点领域预警分布</h3>
+      <span class="sub">按模型所属领域统计</span>
+    </div>
+    <div class="card-body">
+      
+      
+      <div class="hbar">
+        <div class="name">会计领域</div>
+        <div class="track">
+          <i style="width:100.0%"></i>
+        </div>
+        <div class="val">115 条</div>
+      </div>
+      
+      <div class="hbar">
+        <div class="name">财务领域</div>
+        <div class="track">
+          <i style="width:98.3%"></i>
+        </div>
+        <div class="val">113 条</div>
+      </div>
+      
+      <div class="hbar">
+        <div class="name">投资领域</div>
+        <div class="track">
+          <i style="width:69.6%"></i>
+        </div>
+        <div class="val">80 条</div>
+      </div>
+      
+      <div class="hbar">
+        <div class="name">采购与供应链领域</div>
+        <div class="track">
+          <i style="width:63.5%"></i>
+        </div>
+        <div class="val">73 条</div>
+      </div>
+      
+      <div class="hbar">
+        <div class="name">合同管理领域</div>
+        <div class="track">
+          <i style="width:6.1%"></i>
+        </div>
+        <div class="val">7 条</div>
+      </div>
+      
+      <div class="hbar">
+        <div class="name">金融风险领域</div>
+        <div class="track">
+          <i style="width:2.6%"></i>
+        </div>
+        <div class="val">3 条</div>
+      </div>
+      
+      <div class="hbar">
+        <div class="name">薪酬分配领域</div>
+        <div class="track">
+          <i style="width:0.9%"></i>
+        </div>
+        <div class="val">1 条</div>
+      </div>
+      
+      <div class="hbar">
+        <div class="name">境外经营领域</div>
+        <div class="track">
+          <i style="width:0.9%"></i>
+        </div>
+        <div class="val">1 条</div>
+      </div>
+      
+      
+    </div>
+  </div>
+</div>
+
+
+<div class="card" style="margin-bottom:14px">
+  <div class="card-head">
+    <h3>风险热力图：领域 × 等级</h3>
+    <span class="sub">数值为涉及企业户数</span>
+    <div class="spacer"></div>
+    <span class="badge red">红色 重大</span>
+    <span class="badge orange">橙色 较大</span>
+    <span class="badge yellow">黄色 一般</span>
+    <span class="badge blue">蓝色 关注</span>
+  </div>
+  <div class="card-body tight">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th style="width:180px">监管领域</th>
+          <th class="num">重大风险</th>
+          <th class="num">较大风险</th>
+          <th class="num">一般风险</th>
+          <th class="num">关注提示</th>
+          <th class="num">涉及企业合计</th>
+          <th style="width:180px">风险集中度</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+        
+        <tr>
+          <td><b>财务领域</b></td>
+          
+          <td class="num">
+            
+              <span class="badge red">12</span>
+            
+          </td>
+          
+          <td class="num">
+            
+              <span class="badge orange">24</span>
+            
+          </td>
+          
+          <td class="num">
+            
+              <span class="badge yellow">22</span>
+            
+          </td>
+          
+          <td class="num">
+            
+              <span class="badge blue">62</span>
+            
+          </td>
+          
+          <td class="num"><b>170</b></td>
+          <td>
+            <div class="bar"><i style="width:100.0%"></i></div>
+          </td>
+        </tr>
+        
+        
+        <tr>
+          <td><b>会计领域</b></td>
+          
+          <td class="num">
+            
+              <span class="badge red">6</span>
+            
+          </td>
+          
+          <td class="num">
+            
+              <span class="badge orange">17</span>
+            
+          </td>
+          
+          <td class="num">
+            
+              <span class="badge yellow">29</span>
+            
+          </td>
+          
+          <td class="num">
+            
+              <span class="badge blue">62</span>
+            
+          </td>
+          
+          <td class="num"><b>114</b></td>
+          <td>
+            <div class="bar"><i style="width:67.1%"></i></div>
+          </td>
+        </tr>
+        
+        
+        <tr>
+          <td><b>投资领域</b></td>
+          
+          <td class="num">
+            <span style="color:var(--text-3)">—</span>
+          </td>
+          
+          <td class="num">
+            
+              <span class="badge orange">26</span>
+            
+          </td>
+          
+          <td class="num">
+            
+              <span class="badge yellow">12</span>
+            
+          </td>
+          
+          <td class="num">
+            
+              <span class="badge blue">67</span>
+            
+          </td>
+          
+          <td class="num"><b>107</b></td>
+          <td>
+            <div class="bar"><i style="width:62.9%"></i></div>
+          </td>
+        </tr>
+        
+        
+        <tr>
+          <td><b>采购与供应链领域</b></td>
+          
+          <td class="num">
+            
+              <span class="badge red">15</span>
+            
+          </td>
+          
+          <td class="num">
+            <span style="color:var(--text-3)">—</span>
+          </td>
+          
+          <td class="num">
+            
+              <span class="badge yellow">15</span>
+            
+          </td>
+          
+          <td class="num">
+            
+              <span class="badge blue">52</span>
+            
+          </td>
+          
+          <td class="num"><b>82</b></td>
+          <td>
+            <div class="bar"><i style="width:48.2%"></i></div>
+          </td>
+        </tr>
+        
+        
+        <tr>
+          <td><b>金融风险领域</b></td>
+          
+          <td class="num">
+            <span style="color:var(--text-3)">—</span>
+          </td>
+          
+          <td class="num">
+            
+              <span class="badge orange">1</span>
+            
+          </td>
+          
+          <td class="num">
+            <span style="color:var(--text-3)">—</span>
+          </td>
+          
+          <td class="num">
+            
+              <span class="badge blue">26</span>
+            
+          </td>
+          
+          <td class="num"><b>39</b></td>
+          <td>
+            <div class="bar"><i style="width:22.9%"></i></div>
+          </td>
+        </tr>
+        
+        
+        <tr>
+          <td><b>合同管理领域</b></td>
+          
+          <td class="num">
+            <span style="color:var(--text-3)">—</span>
+          </td>
+          
+          <td class="num">
+            <span style="color:var(--text-3)">—</span>
+          </td>
+          
+          <td class="num">
+            
+              <span class="badge yellow">5</span>
+            
+          </td>
+          
+          <td class="num">
+            
+              <span class="badge blue">23</span>
+            
+          </td>
+          
+          <td class="num"><b>28</b></td>
+          <td>
+            <div class="bar"><i style="width:16.5%"></i></div>
+          </td>
+        </tr>
+        
+        
+        <tr>
+          <td><b>薪酬分配领域</b></td>
+          
+          <td class="num">
+            <span style="color:var(--text-3)">—</span>
+          </td>
+          
+          <td class="num">
+            <span style="color:var(--text-3)">—</span>
+          </td>
+          
+          <td class="num">
+            <span style="color:var(--text-3)">—</span>
+          </td>
+          
+          <td class="num">
+            
+              <span class="badge blue">23</span>
+            
+          </td>
+          
+          <td class="num"><b>23</b></td>
+          <td>
+            <div class="bar"><i style="width:13.5%"></i></div>
+          </td>
+        </tr>
+        
+        
+        <tr>
+          <td><b>境外经营领域</b></td>
+          
+          <td class="num">
+            <span style="color:var(--text-3)">—</span>
+          </td>
+          
+          <td class="num">
+            <span style="color:var(--text-3)">—</span>
+          </td>
+          
+          <td class="num">
+            
+              <span class="badge yellow">1</span>
+            
+          </td>
+          
+          <td class="num">
+            
+              <span class="badge blue">12</span>
+            
+          </td>
+          
+          <td class="num"><b>13</b></td>
+          <td>
+            <div class="bar"><i style="width:7.6%"></i></div>
+          </td>
+        </tr>
+        
+        
+        <tr>
+          <td><b>产权领域</b></td>
+          
+          <td class="num">
+            <span style="color:var(--text-3)">—</span>
+          </td>
+          
+          <td class="num">
+            <span style="color:var(--text-3)">—</span>
+          </td>
+          
+          <td class="num">
+            <span style="color:var(--text-3)">—</span>
+          </td>
+          
+          <td class="num">
+            
+              <span class="badge blue">3</span>
+            
+          </td>
+          
+          <td class="num"><b>3</b></td>
+          <td>
+            <div class="bar"><i style="width:1.8%"></i></div>
+          </td>
+        </tr>
+        
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="grid g2" style="margin-bottom:14px">
+  
+  <div class="card">
+    <div class="card-head">
+      <h3>高风险企业清单</h3>
+      <span class="sub">按最高模型分值排序</span>
+      <div class="spacer"></div>
+      <a href="index.html" style="font-size:12px">全部 →</a>
+    </div>
+    <div class="card-body tight">
+      <table class="tbl">
+        <thead><tr><th>企业</th><th>涉及模型</th><th class="num">分值</th><th>等级</th><th></th></tr></thead>
+        <tbody>
+          
+          <tr>
+            <td><a href="enterprises.html">电力开发第三层投资平台有限公司</a>
+              <div class="mono" style="font-size:11px">SEG01-01-S3</div></td>
+            <td class="mono" style="font-size:11px">M01,M03,M04,M06,M07,M08,M09,M10,M11,M12,M14,M15,M16,M18,M19,M20,M23,M24,M25,M26</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td><a class="btn sm" href="equity.html">穿透</a></td>
+          </tr>
+          
+          <tr>
+            <td><a href="enterprises.html">电力开发第五层投资平台有限公司</a>
+              <div class="mono" style="font-size:11px">SEG01-01-S5</div></td>
+            <td class="mono" style="font-size:11px">M01,M03,M04,M06,M07,M08,M10,M11,M12,M14,M15,M16,M18,M19,M20,M23,M24,M25,M26</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td><a class="btn sm" href="equity.html">穿透</a></td>
+          </tr>
+          
+          <tr>
+            <td><a href="enterprises.html">新能源投资第二层投资平台有限公司</a>
+              <div class="mono" style="font-size:11px">SEG01-02-S2</div></td>
+            <td class="mono" style="font-size:11px">M01,M03,M04,M07,M08,M12,M16,M19,M20,M21,M24,M26</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td><a class="btn sm" href="equity.html">穿透</a></td>
+          </tr>
+          
+          <tr>
+            <td><a href="enterprises.html">新能源投资第五层投资平台有限公司</a>
+              <div class="mono" style="font-size:11px">SEG01-02-S5</div></td>
+            <td class="mono" style="font-size:11px">M01,M03,M04,M06,M07,M09,M10,M11,M14,M15,M16,M18,M19,M20,M23,M24,M25,M26</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td><a class="btn sm" href="equity.html">穿透</a></td>
+          </tr>
+          
+          <tr>
+            <td><a href="enterprises.html">燃气销售第二层投资平台有限公司</a>
+              <div class="mono" style="font-size:11px">SEG01-03-S2</div></td>
+            <td class="mono" style="font-size:11px">M01,M03,M04,M06,M07,M09,M10,M11,M12,M14,M15,M16,M18,M19,M20,M23,M24,M25,M26</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td><a class="btn sm" href="equity.html">穿透</a></td>
+          </tr>
+          
+          <tr>
+            <td><a href="enterprises.html">燃气销售第四层投资平台有限公司</a>
+              <div class="mono" style="font-size:11px">SEG01-03-S4</div></td>
+            <td class="mono" style="font-size:11px">M02,M04,M06,M07,M09,M10,M11,M14,M15,M16,M18,M19,M20,M23,M24,M25,M26</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td><a class="btn sm" href="equity.html">穿透</a></td>
+          </tr>
+          
+          <tr>
+            <td><a href="enterprises.html">精细化工第二层投资平台有限公司</a>
+              <div class="mono" style="font-size:11px">SEG02-01-S2</div></td>
+            <td class="mono" style="font-size:11px">M01,M02,M03,M04,M07,M08,M16,M19,M22,M23,M24,M26</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td><a class="btn sm" href="equity.html">穿透</a></td>
+          </tr>
+          
+          <tr>
+            <td><a href="enterprises.html">精细化工第六层投资平台有限公司</a>
+              <div class="mono" style="font-size:11px">SEG02-01-S6</div></td>
+            <td class="mono" style="font-size:11px">M01,M03,M04,M06,M07,M09,M10,M11,M14,M15,M16,M18,M19,M20,M22,M23,M24,M25,M26</td>
+            <td class="num"><b>100.0</b></td>
+            <td><span class="badge red">重大风险</span></td>
+            <td><a class="btn sm" href="equity.html">穿透</a></td>
+          </tr>
+          
+          
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  
+  <div class="card">
+    <div class="card-head">
+      <h3>最新预警</h3>
+      <div class="spacer"></div>
+      <a href="alerts.html" style="font-size:12px">全部 →</a>
+    </div>
+    <div class="card-body tight">
+      <table class="tbl">
+        <thead><tr><th>编号</th><th>企业</th><th>模型</th><th>等级</th><th>状态</th></tr></thead>
+        <tbody>
+          
+          <tr>
+            <td class="mono" style="font-size:11px"><a href="alerts.html">A202612098701F8</a></td>
+            <td>示范海外能源有限公司</td>
+            <td>收入成本不匹配</td>
+            <td><span class="badge orange">较大风险</span></td>
+            <td><span style="font-size:12px;color:var(--text-2)">待确认</span></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11px"><a href="alerts.html">A20261209F35353</a></td>
+            <td>示范检验检测有限公司</td>
+            <td>收入成本不匹配</td>
+            <td><span class="badge orange">较大风险</span></td>
+            <td><span style="font-size:12px;color:var(--text-2)">已关闭</span></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11px"><a href="alerts.html">A202612096D834F</a></td>
+            <td>示范资产管理有限公司</td>
+            <td>收入成本不匹配</td>
+            <td><span class="badge orange">较大风险</span></td>
+            <td><span style="font-size:12px;color:var(--text-2)">待确认</span></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11px"><a href="alerts.html">A202612092203C4</a></td>
+            <td>示范融资租赁有限公司</td>
+            <td>收入成本不匹配</td>
+            <td><span class="badge orange">较大风险</span></td>
+            <td><span style="font-size:12px;color:var(--text-2)">已确认</span></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11px"><a href="alerts.html">A202612097DB388</a></td>
+            <td>示范股权投资有限公司</td>
+            <td>收入成本不匹配</td>
+            <td><span class="badge orange">较大风险</span></td>
+            <td><span style="font-size:12px;color:var(--text-2)">待确认</span></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11px"><a href="alerts.html">A20261209C7A861</a></td>
+            <td>重工机械第五层投资平台有限公…</td>
+            <td>收入成本不匹配</td>
+            <td><span class="badge orange">较大风险</span></td>
+            <td><span style="font-size:12px;color:var(--text-2)">待确认</span></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11px"><a href="alerts.html">A20261209122F5F</a></td>
+            <td>示范精细化工有限公司</td>
+            <td>收入成本不匹配</td>
+            <td><span class="badge orange">较大风险</span></td>
+            <td><span style="font-size:12px;color:var(--text-2)">处置中</span></td>
+          </tr>
+          
+          <tr>
+            <td class="mono" style="font-size:11px"><a href="alerts.html">A202612097C8FAD</a></td>
+            <td>示范股权投资有限公司</td>
+            <td>合同履约异常</td>
+            <td><span class="badge yellow">一般风险</span></td>
+            <td><span style="font-size:12px;color:var(--text-2)">已确认</span></td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+
+<div class="card">
+  <div class="card-head">
+    <h3>行业分布与价值水平</h3>
+    <span class="sub">按企业数量降序，均分为该行业企业价值得分平均值</span>
+  </div>
+  <div class="card-body">
+    <div class="grid g4">
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:12px">
+        <div style="font-size:12.5px;font-weight:600">能源电力</div>
+        <div style="display:flex;align-items:baseline;gap:6px;margin-top:8px">
+          <b style="font-size:20px">18</b>
+          <span style="font-size:11.5px;color:var(--text-3)">户</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="badge blue">均分 49.67</span>
+        </div>
+        <div class="bar" style="margin-top:9px">
+          <i style="width:49.67%"></i>
+        </div>
+      </div>
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:12px">
+        <div style="font-size:12.5px;font-weight:600">建筑施工</div>
+        <div style="display:flex;align-items:baseline;gap:6px;margin-top:8px">
+          <b style="font-size:20px">10</b>
+          <span style="font-size:11.5px;color:var(--text-3)">户</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="badge blue">均分 54.31</span>
+        </div>
+        <div class="bar" style="margin-top:9px">
+          <i style="width:54.31%"></i>
+        </div>
+      </div>
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:12px">
+        <div style="font-size:12.5px;font-weight:600">石油化工</div>
+        <div style="display:flex;align-items:baseline;gap:6px;margin-top:8px">
+          <b style="font-size:20px">8</b>
+          <span style="font-size:11.5px;color:var(--text-3)">户</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="badge blue">均分 48.89</span>
+        </div>
+        <div class="bar" style="margin-top:9px">
+          <i style="width:48.89%"></i>
+        </div>
+      </div>
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:12px">
+        <div style="font-size:12.5px;font-weight:600">装备制造</div>
+        <div style="display:flex;align-items:baseline;gap:6px;margin-top:8px">
+          <b style="font-size:20px">6</b>
+          <span style="font-size:11.5px;color:var(--text-3)">户</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="badge blue">均分 46.93</span>
+        </div>
+        <div class="bar" style="margin-top:9px">
+          <i style="width:46.93%"></i>
+        </div>
+      </div>
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:12px">
+        <div style="font-size:12.5px;font-weight:600">金融服务</div>
+        <div style="display:flex;align-items:baseline;gap:6px;margin-top:8px">
+          <b style="font-size:20px">3</b>
+          <span style="font-size:11.5px;color:var(--text-3)">户</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="badge blue">均分 47.76</span>
+        </div>
+        <div class="bar" style="margin-top:9px">
+          <i style="width:47.76%"></i>
+        </div>
+      </div>
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:12px">
+        <div style="font-size:12.5px;font-weight:600">环保水务</div>
+        <div style="display:flex;align-items:baseline;gap:6px;margin-top:8px">
+          <b style="font-size:20px">3</b>
+          <span style="font-size:11.5px;color:var(--text-3)">户</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="badge blue">均分 51.45</span>
+        </div>
+        <div class="bar" style="margin-top:9px">
+          <i style="width:51.45%"></i>
+        </div>
+      </div>
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:12px">
+        <div style="font-size:12.5px;font-weight:600">文化旅游</div>
+        <div style="display:flex;align-items:baseline;gap:6px;margin-top:8px">
+          <b style="font-size:20px">3</b>
+          <span style="font-size:11.5px;color:var(--text-3)">户</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="badge blue">均分 50.11</span>
+        </div>
+        <div class="bar" style="margin-top:9px">
+          <i style="width:50.11%"></i>
+        </div>
+      </div>
+      
+      <div style="border:1px solid var(--border);border-radius:6px;padding:12px">
+        <div style="font-size:12.5px;font-weight:600">商贸物流</div>
+        <div style="display:flex;align-items:baseline;gap:6px;margin-top:8px">
+          <b style="font-size:20px">3</b>
+          <span style="font-size:11.5px;color:var(--text-3)">户</span>
+          <div class="spacer" style="flex:1"></div>
+          <span class="badge blue">均分 47.81</span>
+        </div>
+        <div class="bar" style="margin-top:9px">
+          <i style="width:47.81%"></i>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+    </div>
+  </div>
+</div>
+<script src="static/js/app.js"></script>
+
+<script>
+  // 驾驶舱打开后拉取一次待办提示，用于提示条展示
+  fetch("/api/notifications", { credentials: "same-origin" })
+    .then(r => r.json())
+    .then(res => {
+      if (!res.ok) return;
+      const d = res.data;
+      if (d.open_alerts > 0) {
+        console.log("待确认预警：" + d.open_alerts + " 条，在办处置任务：" + d.open_disposals + " 项");
+      }
+    })
+    .catch(() => {});
+</script>
+
+</body>
+</html>
